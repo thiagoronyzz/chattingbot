@@ -311,7 +311,7 @@ tests/
 ```bash
 .venv/bin/python tests/test_engine.py    # 19 testes (inclui gradiente por diferenças finitas)
 .venv/bin/python tests/test_system.py    # 33 testes (inclui 100 sementes × 16 geradores)
-.venv/bin/python tests/test_server.py    # 13 testes (função pura, socket, WSGI, Vercel)
+.venv/bin/python tests/test_server.py    # 14 testes (função pura, socket, WSGI, Vercel)
 ```
 
 Os testes de gradiente comparam cada derivada analítica com diferenças finitas
