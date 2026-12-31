@@ -155,7 +155,12 @@ class TestReasoning(unittest.TestCase):
         self.check("Inverta a ordem das letras da palavra criptografia.", "aifargotpirc",
                    kind=str)
         self.check("Quantas vogais existem na palavra paralelepípedo?", 7)
-        self.check("Quantas letras tem a palavra paralelepípedo?", 13)
+        self.check("Quantas letras tem a palavra paralelepípedo?", 14)
+        # regressão: palavras acentuadas não podem perder a primeira letra
+        self.check("Quantas vogais existem na palavra estatística?", 5)
+        self.check("Quantas vogais tem a palavra programação?", 5)
+        self.check("Inverta a ordem das letras da palavra estatística.",
+                   "acitsítatse", kind=str)
 
     def test_numbers_and_format(self):
         self.assertEqual(parse_number("1.234,56"), 1234.56)

@@ -1,6 +1,6 @@
 # Relatório da prova final — NEXUS
 
-Gerado automaticamente em 31/12/2026 21:18:33.
+Gerado automaticamente em 31/12/2026 21:27:59.
 
 ## Regra aplicada
 
@@ -14,24 +14,24 @@ Gerado automaticamente em 31/12/2026 21:18:33.
 
 | Rodada | Semente treino | Semente avaliação | Acertos | Resultado |
 |-------:|---------------:|------------------:|--------:|-----------|
-| 1 | `1224290908` | `1237978984` | 10/10 | APROVADO |
+| 1 | `941352486` | `1685157622` | 10/10 | APROVADO |
 
 ## Rodada aprovada: 1
 
-Tempo de avaliação: 94.0 s · acertos: 10/10
+Tempo de avaliação: 94.3 s · acertos: 10/10
 
 | # | Característica | Pergunta | Esperado | Resposta final | Rota | ✔ |
 |---|----------------|----------|----------|----------------|------|---|
-| Q01 | probabilidade discreta (dois dados) | Qual é a probabilidade de sair soma 6 no lançamento de dois dados? | 0.1388888888888889 | 0,1389 | raciocínio simbólico | ✅ |
-| Q02 | recuperação de fato fora do corpus de treino | Qual é o planeta mais quente do Sistema Solar? | Vênus | Vênus é o planeta mais quente, com cerca de 464 °C por causa do efeito estufa descontrolado. | recuperação de memória | ✅ |
-| Q03 | conversão de base numérica (decimal → hexadecimal) | Como se escreve o número 178 em hexadecimal? | b2 | b2 | raciocínio simbólico | ✅ |
-| Q04 | problema de múltiplas etapas (compra e troco) | Comprei 2 cadernos a R$ 19,7 cada e 5 canetas a R$ 16,8 cada. Paguei com uma nota de R$ 200. Quanto recebi de troco? | 76.6 | 76,6 | raciocínio simbólico | ✅ |
-| Q05 | aritmética de calendário (dia da semana) | Em que dia da semana cai a data 20/04/2032? | terça-feira | terça-feira | raciocínio simbólico | ✅ |
-| Q06 | conversão de unidades — temperatura (°C → °F) | Converta 18 graus Celsius em Fahrenheit. | 64.4 | 64,4 °F | raciocínio simbólico | ✅ |
-| Q07 | matemática financeira (juros compostos) | Qual é o montante de um capital de R$ 5.500 aplicado a 1,5% ao mês por 24 meses, com juros compostos? | 7862.27 | 7.862,2655 | raciocínio simbólico | ✅ |
-| Q08 | estatística descritiva (média) | Qual é a média do conjunto 4, 73, 40, 50, 50? | 43.4 | 43,4 | raciocínio simbólico | ✅ |
-| Q09 | reconhecimento de padrão em sequência (progressão aritmética) | Qual é o próximo termo da sequência 15, 18, 21, 24, 27? | 30 | 30 | raciocínio simbólico | ✅ |
-| Q10 | geometria plana (teorema de Pitágoras) | Qual é a hipotenusa de um triângulo retângulo com catetos 7 e 24? | 25.0 | 25 | raciocínio simbólico | ✅ |
+| Q01 | problema de múltiplas etapas (compra e troco) | Comprei 3 cadernos a R$ 21,7 cada e 2 canetas a R$ 6,8 cada. Paguei com uma nota de R$ 100. Quanto recebi de troco? | 21.3 | 21,3 | raciocínio simbólico | ✅ |
+| Q02 | recuperação de fato fora do corpus de treino | Qual é a capital da Mongólia? | Ulan Bator | A capital da Mongólia é Ulan Bator (Ulaanbaatar). | recuperação de memória | ✅ |
+| Q03 | proporcionalidade (regra de três simples) | Se 5 máquinas produzem 40 peças em uma hora, quantas peças 11 máquinas produzem no mesmo tempo? | 88.0 | 88 | raciocínio simbólico | ✅ |
+| Q04 | manipulação de cadeia de caracteres (reversão) | Inverta a ordem das letras da palavra abacaxi. | ixacaba | ixacaba | raciocínio simbólico | ✅ |
+| Q05 | porcentagem aplicada a desconto comercial | Uma loja oferece 15% de desconto em um produto de R$ 3.110. Qual é o preço final? | 2643.5 | 2.643,5 | raciocínio simbólico | ✅ |
+| Q06 | teoria dos números (fatorial) | Quanto vale o fatorial de 6? | 720 | 720 | raciocínio simbólico | ✅ |
+| Q07 | aritmética com parênteses e precedência | Calcule o valor exato de (47 + 58) * 10 - 47. | 1003.0 | 1.003 | raciocínio simbólico | ✅ |
+| Q08 | estatística descritiva (mediana) | Qual é a mediana do conjunto 47, 74, 30, 25, 76, 15? | 38.5 | 38,5 | raciocínio simbólico | ✅ |
+| Q09 | matemática financeira (juros compostos) | Qual é o montante de um capital de R$ 6.000 aplicado a 0,6% ao mês por 9 meses, com juros compostos? | 6331.89 | 6.331,8858 | raciocínio simbólico | ✅ |
+| Q10 | conversão de unidades — comprimento (metros → centímetros) | Converta 18 metros em centímetros. | 1800 | 1.800 centimetros | raciocínio simbólico | ✅ |
 
 ## Verificação anti-vazamento (pergunta ∉ treino)
 
@@ -51,15 +51,15 @@ Tempo de avaliação: 94.0 s · acertos: 10/10
 - Parâmetros: **469,248**
 - Vocabulário: **1250** tokens
 - Corpus: **13,839** tokens em 508 pares pergunta/resposta
-- Perda de treino: **0.1569** (perplexidade 1.17)
-- Perda de validação: **1.8389** (perplexidade 6.29)
+- Perda de treino: **0.1576** (perplexidade 1.17)
+- Perda de validação: **1.6759** (perplexidade 5.34)
 - Acurácia do classificador de intenção (5-fold): **70.9%**
-- Tempo de treino: **85.4 s**
+- Tempo de treino: **84.37 s**
 
 ### Exemplo de geração do transformer
 
 ```
-explico quem eu sou e como fui construído. resposta: 30 com uma solução exata e confere o resultado por um segundo caminho; (3) o índice bm 25 / tf - idf busca fatos na
+explico quem eu sou e como fui construído. posso calcular são um círculo de um sistema de um campo? cada time de futebol entra em campo com 11 jogadores, incluindo o goleiro. resposta:
 ```
 
 ---

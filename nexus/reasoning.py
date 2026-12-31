@@ -326,9 +326,11 @@ UNIT_TABLES = {"comprimento": LENGTH, "massa": MASS, "volume": VOLUME,
 # --------------------------------------------------------------------------- #
 
 
-def solve_arithmetic(q: str) -> Optional[Solution]:
+def solve_arithmetic(q: str, allow_percent: bool = False) -> Optional[Solution]:
     ql = norm(q)
-    if not re.search(r"\d", ql) or "%" in ql:
+    if not re.search(r"\d", ql):
+        return None
+    if "%" in ql and not allow_percent:
         return None                      # porcentagem tem solver próprio
     expr = extract_expression(ql)
     if not expr:
@@ -1129,7 +1131,12 @@ def solve_text(q: str) -> Optional[Solution]:
                   r"[\"\']?([^\"\']+?)[\"\']?\s*[?.!]*$", ql)
     if m:
         kind = m.group(1)
-        body = q[-len(m.group(2)):].strip().rstrip(" ?.!\"\'") if m.group(2) else ""
+        # usa o intervalo exato do match sobre o texto original (o normalizado
+        # pode ter comprimento diferente quando há acentos compostos)
+        if len(ql) == len(q):
+            body = q[m.start(2):m.end(2)].strip().rstrip(" ?.!\"\'")
+        else:
+            body = m.group(2).strip().rstrip(" ?.!\"\'")
         if not body:
             return None
         words = re.findall(r"[a-zà-ÿ]+", body, re.IGNORECASE)
@@ -1216,6 +1223,14 @@ SOLVERS = [
 
 def solve(question: str) -> Optional[Solution]:
     """Tenta todos os solvers; devolve o primeiro que produz resultado."""
+    ql = norm(question)
+    # expressão mista com porcentagem embutida, ex.: "2^10 + 24% de 500"
+    if "%" in ql:
+        rest = re.sub(r"\d\s*(?:%|por cento)\s*(?:de|do|da)\s*", "", ql)
+        if re.search(r"[0-9)]\s*[+\-*/^]\s*[0-9(]", rest):
+            sol = solve_arithmetic(question, allow_percent=True)
+            if sol is not None:
+                return sol
     for solver in SOLVERS:
         try:
             sol = solver(question)

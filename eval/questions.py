@@ -317,8 +317,15 @@ def q_knowledge(rng: random.Random) -> Dict:
 def q_word_problem(rng: random.Random) -> Dict:
     n1, p1 = rng.randint(2, 6), rng.randrange(450, 3200, 10) / 100
     n2, p2 = rng.randint(2, 5), rng.randrange(250, 1900, 10) / 100
-    paid = float(rng.choice([50, 100, 150, 200]))
     total = n1 * p1 + n2 * p2
+    # a nota precisa cobrir a compra: escolhe o menor valor comercial acima do total
+    notas = [50, 100, 150, 200, 250, 300]
+    paid = next((float(v) for v in notas if v > total + 1), None)
+    while paid is None:                     # reduz a compra até caber em uma nota
+        n1 = max(2, n1 - 1)
+        n2 = max(1, n2 - 1)
+        total = n1 * p1 + n2 * p2
+        paid = next((float(v) for v in notas if v > total + 1), None)
     change = round(paid - total, 2)
     return {
         "characteristic": "problema de múltiplas etapas (compra e troco)",
