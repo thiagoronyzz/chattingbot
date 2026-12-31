@@ -1,0 +1,135 @@
+{
+  "saudacao": [
+    "oi", "olá", "bom dia", "boa tarde", "boa noite", "e aí, tudo bem?", "oi, tudo bem com você?",
+    "olá, preciso de ajuda", "hey", "opa, boa noite"
+  ],
+  "despedida": [
+    "tchau", "até logo", "até mais", "falou", "boa noite, até amanhã", "encerrar conversa",
+    "obrigado, até mais", "adeus", "nos vemos depois"
+  ],
+  "agradecimento": [
+    "obrigado", "muito obrigado", "valeu", "agradeço", "obrigado pela ajuda",
+    "gratidão", "valeu mesmo", "muito obrigada"
+  ],
+  "identidade": [
+    "quem é você?", "qual é o seu nome?", "você é um robô?", "o que é você?",
+    "se apresente", "qual a sua identidade?", "você é humano?", "como você se chama?"
+  ],
+  "capacidade": [
+    "o que você sabe fazer?", "quais são suas habilidades?", "como você pode me ajudar?",
+    "o que você consegue calcular?", "quais assuntos você domina?", "me mostre o que sabe",
+    "quais tipos de pergunta você responde?", "para que você serve?"
+  ],
+  "aritmetica": [
+    "quanto é 347 + 289?", "calcule 45 * 12", "quanto é 900 dividido por 7",
+    "resolva (12 + 8) * 3 - 10", "quanto vale 2 elevado a 10",
+    "qual a raiz quadrada de 144", "calcule 125 - 87 + 42", "quanto é 15 x 15",
+    "faça a conta 4321 + 8765", "quanto dá 88 dividido por 4"
+  ],
+  "porcentagem": [
+    "quanto é 15% de 240?", "qual o desconto de 20% em 350?", "calcule 30% de 90",
+    "quanto fica 480 com desconto de 12%", "qual o aumento de 15% sobre 1200",
+    "quanto é 7,5% de 8000", "se um produto de 250 sofre desconto de 10%, qual o preço final?",
+    "qual a variação percentual de 80 para 100", "quanto é 5% de 2000"
+  ],
+  "unidades": [
+    "converter 12 km em milhas", "quantos gramas tem 2,5 kg", "quantos mililitros tem 3,5 litros",
+    "converter 25 graus celsius em fahrenheit", "quantos minutos tem 2 horas",
+    "2,5 km em metros", "quantas libras tem 10 kg", "converter 100 km/h em m/s",
+    "quantos bytes tem 1 mb", "75 fahrenheit em celsius"
+  ],
+  "datas": [
+    "quantos dias entre 10/01/2024 e 05/03/2024", "que dia da semana foi 15/03/2024",
+    "que data será 45 dias após 01/02/2025", "quantas semanas entre 01/01/2024 e 01/04/2024",
+    "que dia da semana cai 25/12/2026", "que data foi 30 dias antes de 15/06/2025",
+    "qual a diferença de dias entre 2023-11-20 e 2024-02-10", "que dia da semana será 01/01/2030"
+  ],
+  "estatistica": [
+    "qual a média de 4, 8, 15, 16, 23, 42", "qual a mediana de 3, 7, 9, 12, 15",
+    "qual o desvio padrão de 2, 4, 4, 4, 5, 5, 7, 9", "qual a moda de 2, 3, 3, 5, 7",
+    "qual a variância de 4, 6, 8", "qual a amplitude de 3, 19, 7", "qual o máximo de 12, 45, 7, 89",
+    "qual a soma de 1, 2, 3, 4, 5", "qual o mínimo de 8, 3, 11"
+  ],
+  "teoria_numeros": [
+    "347 é primo", "qual o mdc de 84 e 126", "qual o mmc de 12 e 18", "qual o fatorial de 7",
+    "qual o 12 termo da sequência de fibonacci", "qual a soma dos dígitos de 98765",
+    "qual a fatoração prima de 360", "quantos divisores tem 36", "97 é um número primo",
+    "calcule o máximo divisor comum entre 48 e 180"
+  ],
+  "sequencia": [
+    "qual o próximo termo da sequência 2, 5, 8, 11", "qual o próximo número de 3, 6, 12, 24",
+    "continue a sequência 1, 4, 9, 16", "qual o próximo termo de 5, 10, 20, 40",
+    "qual o número seguinte em 2, 4, 6, 8", "complete a sequência 10, 7, 4, 1",
+    "qual o próximo elemento de 1, 1, 2, 3, 5, 8", "descubra o próximo termo de 100, 90, 80, 70"
+  ],
+  "juros": [
+    "juros compostos de 1000 a 2% ao mês por 6 meses", "juros simples de 5000 a 1,5% ao mês por 8 meses",
+    "qual o montante de um capital de 2000 a 1% ao mês por 12 meses",
+    "quanto rende 3000 a 0,5% ao mês em 24 meses com juros compostos",
+    "calcule os juros de um empréstimo de 10000 a 3% ao mês por 10 meses",
+    "capital de 1500 a 2% ao mês por 3 meses, juros compostos"
+  ],
+  "combinatoria": [
+    "quantas combinações de 3 entre 10", "quantos arranjos de 2 entre 8",
+    "qual a probabilidade de tirar soma 7 com dois dados",
+    "qual a probabilidade de sair pelo menos 2 caras em 4 moedas",
+    "permutações de 6", "quantas combinações de 5 entre 12", "probabilidade de soma 9 com dois dados"
+  ],
+  "base": [
+    "converter 45 para binário", "converta 255 para hexadecimal", "101101 em decimal",
+    "45 em binário", "qual o valor de 77 em hexadecimal", "transforme 1000 para octal",
+    "0001 em decimal", "converter 200 para binário"
+  ],
+  "relogio": [
+    "que horas serão 3h45 depois das 22h20", "que horas são 2h30 depois de 23h45",
+    "que horas eram 5 horas antes de 14h10", "somar 1h20 a 20h50",
+    "que horas dá 90 minutos depois de 23h30", "que horas serão 4 horas depois das 21h"
+  ],
+  "geometria": [
+    "qual a área de um círculo de raio 5", "qual a hipotenusa de catetos 3 e 4",
+    "qual o volume de um cubo de aresta 4", "qual a área de um retângulo de 7 por 9",
+    "qual o perímetro de um quadrado de lado 6", "qual o volume de uma esfera de raio 3",
+    "qual a área de um triângulo de base 10 e altura 6",
+    "qual o comprimento de uma circunferência de raio 4"
+  ],
+  "regra_de_tres": [
+    "se 4 impressoras imprimem 28 páginas, quantas páginas 10 impressoras imprimem",
+    "se 3 operários produzem 12 peças, quantas peças 7 operários produzem",
+    "se 5 kg de arroz custam 40 reais, quanto custam 8 kg",
+    "se 2 máquinas fazem 60 peças, quantas fazem 5 máquinas",
+    "se 6 pessoas consomem 24 litros, quantos litros 9 pessoas consomem",
+    "se 4 caminhões transportam 32 toneladas, quantas toneladas 10 caminhões transportam"
+  ],
+  "problema": [
+    "comprei 3 cadernos a 12,50 cada e 2 canetas a 4,25 cada, paguei com 100, quanto de troco",
+    "comprei 2 livros a 45,90 cada, quanto paguei no total",
+    "paguei 3 camisetas a 29,90 cada com uma nota de 100, qual o troco",
+    "comprei 4 kg de carne a 32,50 o quilo, quanto gastei",
+    "quantos reais gastei comprando 5 canetas a 3,20 e 2 blocos a 7,50"
+  ],
+  "texto": [
+    "inverta a palavra computador", "quantas vogais tem a palavra programação",
+    "quantas letras tem a palavra paralelepípedo", "essa palavra é palíndromo: arara",
+    "coloque a palavra brasil em maiúsculas", "quantas consoantes tem a palavra desenvolvimento",
+    "quantas palavras tem a frase o rato roeu a roupa"
+  ],
+  "ordenacao": [
+    "ordene os números 34, 7, 21, 90, 15", "coloque em ordem crescente 8, 3, 12, 1",
+    "ordene de forma decrescente 5, 9, 2, 7", "classifique os valores 45, 12, 78, 23",
+    "coloque em ordem 100, 20, 3, 55, 41"
+  ],
+  "conhecimento": [
+    "qual é a capital do brasil", "quem escreveu dom casmurro", "qual é o maior planeta do sistema solar",
+    "qual é a velocidade da luz", "quantas copas do mundo o brasil venceu", "o que é inflação",
+    "qual é o rio mais extenso do mundo", "quem pintou a mona lisa", "o que é o teste de turing",
+    "qual é a fórmula química da água", "qual é o maior oceano do mundo", "o que é fotossíntese"
+  ],
+  "ajuda": [
+    "como usar você", "me ajude", "preciso de ajuda", "como faço uma pergunta",
+    "quais comandos você aceita", "me ensine a usar"
+  ],
+  "elogio": [
+    "você é muito bom", "gostei da resposta", "excelente", "muito bom mesmo",
+    "você é inteligente", "resposta perfeita"
+  ]
+}

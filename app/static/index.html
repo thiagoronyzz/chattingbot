@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>NEXUS — Assistente de IA</title>
+<link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">N</div>
+      <div>
+        <h1>NEXUS</h1>
+        <p>Assistente de IA local</p>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>Motor</h2>
+      <dl id="stats" class="kv">
+        <div><dt>Modelo</dt><dd id="s-model">—</dd></div>
+        <div><dt>Parâmetros</dt><dd id="s-params">—</dd></div>
+        <div><dt>Vocabulário</dt><dd id="s-vocab">—</dd></div>
+        <div><dt>Perplexidade (val)</dt><dd id="s-ppl">—</dd></div>
+        <div><dt>Docs na memória</dt><dd id="s-docs">—</dd></div>
+        <div><dt>Acurácia intenção (5-fold)</dt><dd id="s-intent">—</dd></div>
+      </dl>
+    </div>
+
+    <div class="panel">
+      <h2>Decodificação</h2>
+      <label class="slider">
+        <span>Temperatura <b id="t-val">0.70</b></span>
+        <input id="temperature" type="range" min="0.1" max="1.5" step="0.05" value="0.7" />
+      </label>
+      <label class="slider">
+        <span>Top-p <b id="p-val">0.92</b></span>
+        <input id="top-p" type="range" min="0.1" max="1" step="0.01" value="0.92" />
+      </label>
+      <p class="hint">Esses parâmetros só afetam respostas geradas pelo transformer; cálculos e memória são determinísticos.</p>
+    </div>
+
+    <div class="panel suggestions">
+      <h2>Experimente</h2>
+      <button data-q="Quanto é 15% de 2480?">15% de 2480</button>
+      <button data-q="Converta 42 km em milhas">42 km em milhas</button>
+      <button data-q="Que dia da semana foi 15/03/2024?">dia da semana de uma data</button>
+      <button data-q="Qual a média de 12, 18, 24, 30?">média de uma lista</button>
+      <button data-q="Juros compostos de R$ 2500 a 1,2% ao mês por 12 meses">juros compostos</button>
+      <button data-q="Qual é a capital da Islândia?">fato fora do treino</button>
+    </div>
+  </aside>
+
+  <main class="chat">
+    <header class="topbar">
+      <div>
+        <h2>Conversa</h2>
+        <p id="status">conectando ao motor…</p>
+      </div>
+      <button id="clear" class="ghost">Limpar</button>
+    </header>
+
+    <section id="messages" class="messages">
+      <div class="msg bot">
+        <div class="avatar bot">N</div>
+        <div class="bubble">
+          <p><strong>Olá, eu sou o NEXUS.</strong> Fui construído do zero: transformer em NumPy com atenção multi-cabeça,
+          classificador softmax de intenção, recuperação BM25/TF-IDF e um motor simbólico com verificação dupla.</p>
+          <p>Pergunte qualquer cálculo, conversão, data, estatística ou fato — cada resposta vem com o traço de probabilidades.</p>
+        </div>
+      </div>
+    </section>
+
+    <form id="composer" class="composer">
+      <textarea id="input" rows="1" placeholder="Pergunte algo… (Enter envia, Shift+Enter quebra linha)"></textarea>
+      <button type="submit" id="send" aria-label="Enviar">➤</button>
+    </form>
+  </main>
+
+  <aside class="inspector">
+    <div class="panel">
+      <h2>Traço cognitivo</h2>
+      <p class="hint" id="inspector-hint">Envie uma pergunta para ver as probabilidades calculadas em tempo real.</p>
+      <div id="inspector-body"></div>
+    </div>
+  </aside>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

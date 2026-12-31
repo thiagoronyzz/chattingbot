@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "note": "Fatos de retenção (held-out): NUNCA entram no corpus de treino do modelo de linguagem. Só existem no índice de recuperação, para provar que a memória do sistema responde a fatos que o modelo nunca viu.",
+  "entries": [
+    {"topic": "geografia", "question": "Qual é a capital da Islândia?", "answer": "A capital da Islândia é Reykjavík, a cidade mais ao norte do mundo entre as capitais de países soberanos.", "short": "Reykjavík", "keywords": ["islandia", "capital", "reykjavik"]},
+    {"topic": "literatura", "question": "Quem escreveu o livro A Revolução dos Bichos?", "answer": "A Revolução dos Bichos (Animal Farm, 1945) foi escrita por George Orwell.", "short": "George Orwell", "keywords": ["revolucao", "bichos", "orwell", "livro"]},
+    {"topic": "astronomia", "question": "Qual planeta é conhecido como planeta vermelho?", "answer": "Marte é conhecido como planeta vermelho por causa do óxido de ferro em sua superfície.", "short": "Marte", "keywords": ["marte", "planeta", "vermelho"]},
+    {"topic": "quimica", "question": "Qual é o metal que é líquido à temperatura ambiente?", "answer": "O mercúrio é o único metal líquido à temperatura ambiente, usado em termômetros antigos.", "short": "mercúrio", "keywords": ["metal", "liquido", "mercurio"]},
+    {"topic": "geografia", "question": "Qual é a capital do Quênia?", "answer": "A capital do Quênia é Nairóbi, a maior cidade da África Oriental.", "short": "Nairóbi", "keywords": ["quenia", "capital", "nairobi"]},
+    {"topic": "historia", "question": "Em que ano o homem pisou na Lua pela primeira vez?", "answer": "O homem pisou na Lua em 1969, na missão Apollo 11, com Neil Armstrong e Buzz Aldrin.", "short": "1969", "keywords": ["lua", "1969", "apollo", "armstrong"]},
+    {"topic": "geografia", "question": "Qual é o menor país do mundo em área?", "answer": "O menor país do mundo é a Cidade do Vaticano, com cerca de 0,44 km².", "short": "Vaticano", "keywords": ["menor", "pais", "vaticano"]},
+    {"topic": "geografia", "question": "Qual é o lago mais profundo do mundo?", "answer": "O lago Baikal, na Rússia, é o mais profundo do mundo, com 1.642 metros.", "short": "Baikal", "keywords": ["lago", "profundo", "baikal"]},
+    {"topic": "ciencia", "question": "Qual é a unidade de potência no Sistema Internacional?", "answer": "A unidade de potência no SI é o watt (W), igual a um joule por segundo.", "short": "watt", "keywords": ["potencia", "unidade", "watt"]},
+    {"topic": "economia", "question": "Qual é a moeda oficial do Reino Unido?", "answer": "A moeda oficial do Reino Unido é a libra esterlina (GBP).", "short": "libra esterlina", "keywords": ["moeda", "reino", "unido", "libra"]},
+    {"topic": "saude", "question": "Quem descobriu a penicilina?", "answer": "Alexander Fleming descobriu a penicilina em 1928, abrindo a era dos antibióticos.", "short": "Alexander Fleming", "keywords": ["penicilina", "fleming", "antibiotico"]},
+    {"topic": "geografia", "question": "Qual é a capital do Marrocos?", "answer": "A capital do Marrocos é Rabat, enquanto Casablanca é a maior cidade do país.", "short": "Rabat", "keywords": ["marrocos", "capital", "rabat"]},
+    {"topic": "ciencia", "question": "Qual instrumento mede a pressão atmosférica?", "answer": "O barômetro mede a pressão atmosférica; foi inventado por Evangelista Torricelli em 1643.", "short": "barômetro", "keywords": ["pressao", "atmosferica", "barometro"]},
+    {"topic": "geografia", "question": "Qual é a montanha mais alta da América do Sul?", "answer": "O Aconcágua, na Argentina, é a montanha mais alta da América do Sul, com 6.961 metros.", "short": "Aconcágua", "keywords": ["montanha", "alta", "america", "sul", "aconcagua"]},
+    {"topic": "biologia", "question": "Qual é o maior peixe do mundo?", "answer": "O tubarão-baleia é o maior peixe do mundo, podendo medir até 18 metros.", "short": "tubarão-baleia", "keywords": ["maior", "peixe", "tubarao", "baleia"]},
+    {"topic": "arte", "question": "Quem compôs a Nona Sinfonia?", "answer": "A Nona Sinfonia foi composta por Ludwig van Beethoven e estreou em 1824.", "short": "Beethoven", "keywords": ["nona", "sinfonia", "beethoven"]},
+    {"topic": "quimica", "question": "Qual é o elemento químico de símbolo Au?", "answer": "O símbolo Au representa o ouro, do latim aurum, de número atômico 79.", "short": "ouro", "keywords": ["elemento", "simbolo", "ouro", "au"]},
+    {"topic": "geografia", "question": "Qual é o maior vulcão ativo do mundo?", "answer": "O Mauna Loa, no Havaí, é o maior vulcão ativo do mundo em volume.", "short": "Mauna Loa", "keywords": ["maior", "vulcao", "ativo", "mauna", "loa"]},
+    {"topic": "geografia", "question": "Qual é o deserto mais quente do mundo?", "answer": "O Saara é o deserto quente mais extenso do mundo, com cerca de 9 milhões de km².", "short": "Saara", "keywords": ["deserto", "quente", "saara"]},
+    {"topic": "geografia", "question": "Qual é a capital da Mongólia?", "answer": "A capital da Mongólia é Ulan Bator (Ulaanbaatar).", "short": "Ulan Bator", "keywords": ["mongolia", "capital", "ulan", "bator"]},
+    {"topic": "tecnologia", "question": "Qual linguagem de programação foi criada por James Gosling?", "answer": "James Gosling criou a linguagem Java na Sun Microsystems, lançada em 1995.", "short": "Java", "keywords": ["linguagem", "gosling", "java"]},
+    {"topic": "biologia", "question": "Quantos ossos tem o corpo humano adulto?", "answer": "O corpo humano adulto tem 206 ossos; o bebê nasce com cerca de 300, que se fundem.", "short": "206", "keywords": ["ossos", "corpo", "humano", "206"]},
+    {"topic": "geografia", "question": "Qual país tem o formato de uma bota?", "answer": "A Itália tem o formato de uma bota na Península Itálica.", "short": "Itália", "keywords": ["pais", "formato", "bota", "italia"]},
+    {"topic": "ciencia", "question": "Qual é o planeta mais quente do Sistema Solar?", "answer": "Vênus é o planeta mais quente, com cerca de 464 °C por causa do efeito estufa descontrolado.", "short": "Vênus", "keywords": ["planeta", "quente", "venus"]}
+  ]
+}
