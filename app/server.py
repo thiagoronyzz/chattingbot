@@ -28,7 +28,7 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from typing import Tuple
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -144,6 +144,13 @@ def respond(method: str, target: str, body: bytes = b"") -> Tuple[int, str, byte
                           "platform": "vercel" if os.environ.get("VERCEL") else "local"})
         if path == "/api/stats":
             return api_stats()
+        if path == "/api/chat":
+            # Atalho somente-leitura para testes manuais no navegador/curl:
+            # GET /api/chat?message=...&temperature=0.7&top_p=0.92&max_tokens=48
+            query = {k: v[0] for k, v in parse_qs(urlparse(target).query).items() if v}
+            if not str(query.get("message", "")).strip():
+                return _error("informe ?message=... (ou use POST com JSON)", 400)
+            return api_chat(json.dumps(query, ensure_ascii=False).encode("utf-8"))
         if path == "/favicon.ico":
             return 204, "text/plain; charset=utf-8", b""
         return _error("não encontrado", 404)

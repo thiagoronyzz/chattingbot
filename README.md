@@ -165,22 +165,40 @@ Como funciona:
 
    ```bash
    curl https://SEU-PROJETO.vercel.app/api/health
-   # {"status":"ok", ... "model_loaded":false, "platform":"vercel"}
+   # {"status":"ok", ..., "model_loaded":true, "platform":"vercel"}
+
+   # atalho GET (bom para testar no navegador, sem corpo JSON)
+   curl "https://SEU-PROJETO.vercel.app/api/chat?message=Quanto%20%C3%A9%2018%25%20de%203450%3F"
+
+   # caminho normal da interface
    curl -X POST https://SEU-PROJETO.vercel.app/api/chat \
      -H 'Content-Type: application/json' -d '{"message":"Quanto é 18% de 3450?"}'
    ```
+
+### Deploy de referência
+
+| Item | Valor |
+|---|---|
+| URL de produção | <https://nexus-chattingbot.vercel.app> |
+| Projeto | `nexus-chattingbot` (`prj_kcXdAXp6qNF86QG2Jcva1kKfW0JM`) |
+| Região / runtime | `iad1`, Python 3.12 (detecção automática) |
+| Saúde | `GET /api/health` → `{"status":"ok","model_loaded":true,"platform":"vercel"}` |
 
 ### O que já está configurado no `vercel.json`
 
 | Chave | Valor | Por quê |
 |---|---|---|
-| `runtime` | `python3.12` | o código usa `X \| None` (≥3.10) |
 | `memory` | 1024 MB | folga para NumPy + pesos |
 | `maxDuration` | 30 s | primeira chamada inclui cold start (~0,5 s) |
-| `includeFiles` | `artifacts/`, `data/`, `nexus/`, `app/` | o build do Python rastreia imports, mas não arquivos lidos em runtime |
+| `includeFiles` | `"{artifacts,data,nexus,app}/**"` (string glob) | o build do Python rastreia imports, mas não arquivos lidos em runtime |
 | `headers` | cache 1 h em `/static/*` | assets imutáveis no CDN |
 
 `.vercelignore` mantém fora do upload `.venv/`, `tests/`, `eval/`, `docs/`.
+
+> **Duas armadilhas já resolvidas** (ambas quebravam o build, não o código):
+> `includeFiles` precisa ser **string** de glob, não lista; e `runtime` dentro de
+> `functions` não aceita `"python3.12"` (erro `invalid_function_runtime`) — a
+> versão do Python vem da detecção automática do framework `python`.
 
 ### Limites do plano gratuito que importam aqui
 

@@ -11,6 +11,7 @@ import subprocess
 import sys
 import threading
 import unittest
+from urllib.parse import quote
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -71,6 +72,15 @@ class TestRespond(unittest.TestCase):
         data = json.loads(body)
         self.assertEqual(data["route"], "raciocínio simbólico")
         self.assertIn("621", data["text"])
+
+    def test_chat_via_get_query(self):
+        """Atalho GET: mesma resposta do POST, sem corpo JSON."""
+        status, _, body = respond(
+            "GET", "/api/chat?message=" + quote("Quanto é 18% de 3450?"))
+        self.assertEqual(status, 200)
+        self.assertIn("621", json.loads(body)["text"])
+        self.assertEqual(respond("GET", "/api/chat")[0], 400)
+        self.assertEqual(respond("GET", "/api/chat?message=")[0], 400)
 
     def test_static_and_index(self):
         status, ctype, body = respond("GET", "/")
