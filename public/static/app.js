@@ -138,16 +138,23 @@ async function ask(text) {
   sendEl.disabled = true;
   const t0 = performance.now();
   try {
-    const res = await fetch("/api/chat", {
+    const params = {
+      message: text,
+      temperature: Number(tempEl.value),
+      top_p: Number(topPEl.value),
+      max_tokens: 48,
+    };
+    let res = await fetch("/api/chat", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        message: text,
-        temperature: Number(tempEl.value),
-        top_p: Number(topPEl.value),
-        max_tokens: 48,
-      }),
+      body: JSON.stringify(params),
     });
+    if (!res.ok) {
+      // 2ª via: se a função recusar o corpo JSON (proxy/host que não repassa
+      // POST), a mesma pergunta vai por GET na query string.
+      const qs = new URLSearchParams(params);
+      res = await fetch(`/api/chat?${qs}`);
+    }
     const data = await res.json();
     const elapsed = ((performance.now() - t0) / 1000).toFixed(2);
     loading.remove();
