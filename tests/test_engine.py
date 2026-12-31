@@ -140,13 +140,24 @@ class TestTransformer(unittest.TestCase):
         _, loss1 = model.forward(tokens, targets)
         self.assertLess(loss1, loss0)
 
-    def test_save_load_roundtrip(self, path="/tmp/nexus_test_model.npz"):
+    def test_save_load_roundtrip_float32(self, path="/tmp/nexus_test_model32.npz"):
+        """Padrão de produção: float32 (metade do tamanho, erro ~1e-7)."""
         model = self._tiny()
         model.save(path)
         m2 = self._tiny(seed=99)
         m2.load(path)
         tokens = np.array([[1, 2, 3, 4]])
-        np.testing.assert_allclose(model.forward(tokens)[0], m2.forward(tokens)[0])
+        np.testing.assert_allclose(model.forward(tokens)[0], m2.forward(tokens)[0],
+                                   atol=1e-4, rtol=1e-5)
+
+    def test_save_load_roundtrip_float64(self, path="/tmp/nexus_test_model64.npz"):
+        model = self._tiny()
+        model.save(path, dtype="float64")
+        m2 = self._tiny(seed=99)
+        m2.load(path)
+        tokens = np.array([[1, 2, 3, 4]])
+        np.testing.assert_allclose(model.forward(tokens)[0], m2.forward(tokens)[0],
+                                   rtol=1e-12, atol=1e-12)
 
 
 class TestOptim(unittest.TestCase):

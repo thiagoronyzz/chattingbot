@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import json
 import math
+import os
 import time
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -34,6 +35,20 @@ from .sampling import Sampler
 from .tokenizer import BOT, EOS, USER, Tokenizer
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+
+# Em ambientes serverless (Vercel, Lambda) o cold start não pode treinar:
+# o treino leva ~85 s e estouraria o timeout da função. Nesses ambientes os
+# artefatos precisam estar versionados no repositório.
+SERVERLESS = bool(os.environ.get("VERCEL") or os.environ.get("AWS_LAMBDA_FUNCTION_NAME")
+                  or os.environ.get("NEXUS_NO_TRAIN"))
+
+
+def _missing_artifacts_error(paths) -> RuntimeError:
+    return RuntimeError(
+        "Artefatos do modelo ausentes (" + ", ".join(str(p) for p in paths) + "). "
+        "Neste ambiente não é possível treinar sob demanda: rode "
+        "`python -m nexus.train` e versione a pasta artifacts/ antes do deploy "
+        "(nexus_model.npz, vocab.json, intent_model.json, train_metrics.json).")
 
 PERSONA_INTENTS = {"saudacao", "despedida", "agradecimento", "identidade",
                    "capacidade", "ajuda", "elogio"}
@@ -98,6 +113,8 @@ class Nexus:
         path = ARTIFACT_DIR / "intent_model.json"
         if path.exists():
             return SoftmaxIntentClassifier.load(path)
+        if SERVERLESS:
+            raise _missing_artifacts_error([path])
         return SoftmaxIntentClassifier.from_intents_file(DATA_DIR / "intents.json",
                                                          l2=3e-4, lr=0.1, epochs=400)
 
@@ -114,6 +131,8 @@ class Nexus:
         if self._model is not None:
             return
         if not (self.checkpoint.exists() and self.vocab_path.exists()):
+            if SERVERLESS:
+                raise _missing_artifacts_error([self.checkpoint, self.vocab_path])
             from .train import train
             train(seed=self.seed, quiet=True)
         self._tokenizer = Tokenizer.load(self.vocab_path)

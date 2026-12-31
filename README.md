@@ -31,6 +31,9 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 A interface aceita `PORT`/`HOST` por variável de ambiente e escuta em
 `0.0.0.0`, pronta para proxying (previews, containers, VPS).
 
+**Deploy:** `vercel.json` já configurado (funções Python + estático no CDN) —
+veja [Deploy no Vercel](#deploy-no-vercel) e [outros hosts](#outros-hosts).
+
 ---
 
 ## O que ele faz
@@ -107,6 +110,102 @@ o que ela faz bem:
 
 ---
 
+## Deploy no Vercel
+
+O projeto foi adaptado para o modelo serverless do Vercel sem perder o modo
+local. A estrutura é a mesma nos dois casos — muda apenas quem serve o HTML:
+
+```
+public/index.html          → servido pelo CDN (estático, sem função)
+public/static/*            → CSS/JS pelo CDN
+api/chat.py                → função Python  POST /api/chat
+api/stats.py               → função Python  GET  /api/stats
+api/health.py              → função Python  GET  /api/health
+vercel.json                → runtime, memória, timeout e includeFiles
+artifacts/                 → pesos versionados (obrigatório no serverless)
+```
+
+Como funciona:
+
+* **`app/server.py::respond()`** é a lógica pura de rotas, compartilhada pelo
+  servidor local (`ThreadingHTTPServer`), pelo adaptador **WSGI**
+  (`wsgi_app` — Railway, Render, Gunicorn) e pelas funções do Vercel, que
+  apenas reexportam a classe `Handler` (`from app.server import Handler as handler`).
+* Os pesos ficam **versionados** em `artifacts/` (≈5,3 MB). Em serverless o
+  treino de 85 s não caberia no cold start, então `nexus/agent.py` detecta
+  `VERCEL`/`AWS_LAMBDA_FUNCTION_NAME`/`NEXUS_NO_TRAIN` e, se faltar artefato,
+  falha na hora com mensagem explícita em vez de tentar treinar.
+* Checkpoint salvo em **float32** (metade do tamanho, erro ~1e-7); a inferência
+  converte para float64.
+
+### Passo a passo
+
+1. **Treine e versione os artefatos** (uma vez, ou quando mudar o corpus):
+
+   ```bash
+   .venv/bin/python -m nexus.train
+   git add artifacts/nexus_model.npz artifacts/vocab.json \
+           artifacts/intent_model.json artifacts/train_metrics.json
+   git commit -m "atualiza artefatos do modelo"
+   ```
+
+2. **Importe o repositório no Vercel** (Dashboard → *Add New… → Project* →
+   `thiagoronyzz/chattingbot`). Não escolha framework: o `vercel.json` já
+   define tudo. Cada push em `main` gera deploy automático.
+
+3. **Ou use a CLI**, sem conectar o Git:
+
+   ```bash
+   npm i -g vercel
+   vercel            # preview
+   vercel --prod     # produção
+   ```
+
+4. **Confira depois do deploy:**
+
+   ```bash
+   curl https://SEU-PROJETO.vercel.app/api/health
+   # {"status":"ok", ... "model_loaded":false, "platform":"vercel"}
+   curl -X POST https://SEU-PROJETO.vercel.app/api/chat \
+     -H 'Content-Type: application/json' -d '{"message":"Quanto é 18% de 3450?"}'
+   ```
+
+### O que já está configurado no `vercel.json`
+
+| Chave | Valor | Por quê |
+|---|---|---|
+| `runtime` | `python3.12` | o código usa `X \| None` (≥3.10) |
+| `memory` | 1024 MB | folga para NumPy + pesos |
+| `maxDuration` | 30 s | primeira chamada inclui cold start (~0,5 s) |
+| `includeFiles` | `artifacts/`, `data/`, `nexus/`, `app/` | o build do Python rastreia imports, mas não arquivos lidos em runtime |
+| `headers` | cache 1 h em `/static/*` | assets imutáveis no CDN |
+
+`.vercelignore` mantém fora do upload `.venv/`, `tests/`, `eval/`, `docs/`.
+
+### Limites do plano gratuito que importam aqui
+
+* função serverless tem **timeout** (padrão curto; ajustado para 30 s) e
+  **memória** limitada — o NEXUS consome ~150 MB;
+* o **filesystem é somente-leitura** — por isso os pesos vão no repositório;
+* *cold start* recarrega NumPy + 5,3 MB de artefatos (~0,5 s); instâncias
+  quentes reaproveitam o motor em memória;
+* uso comercial exige plano pago (termos do Vercel Hobby).
+
+## Outros hosts
+
+O mesmo código roda em qualquer lugar com Python 3.10+:
+
+```bash
+# container / VPS / Render / Railway — servidor persistente
+python -m app.server                      # 0.0.0.0:$PORT
+
+# Gunicorn via WSGI (sem função serverless)
+gunicorn "app.server:wsgi_app" -b 0.0.0.0:8000
+```
+
+Nesses ambientes os artefatos são opcionais: se `artifacts/` não existir, o
+sistema treina sozinho no primeiro request (~85 s).
+
 ## A prova final (regra pedida, aplicada ao pé da letra)
 
 `eval/gauntlet.py`:
@@ -169,8 +268,13 @@ nexus/
   train.py       laço de treino + persistência
   agent.py       orquestração e traço cognitivo
 app/
-  server.py      HTTP da biblioteca padrão, 0.0.0.0
-  static/        interface (HTML/CSS/JS puros)
+  server.py      lógica HTTP pura + Handler (stdlib) + adaptador WSGI
+public/          estático servido pelo CDN no Vercel
+  index.html     interface
+  static/        CSS e JS
+api/             funções serverless do Vercel (reexportam Handler)
+vercel.json      runtime, memória, timeout e includeFiles
+artifacts/       pesos treinados (versionados — exigidos no serverless)
 eval/
   reference.py   oráculos independentes
   questions.py   gerador de perguntas inéditas (16 características)
@@ -187,8 +291,9 @@ tests/
 ## Testes
 
 ```bash
-.venv/bin/python tests/test_engine.py    # 18 testes (inclui gradiente por diferenças finitas)
+.venv/bin/python tests/test_engine.py    # 19 testes (inclui gradiente por diferenças finitas)
 .venv/bin/python tests/test_system.py    # 33 testes (inclui 100 sementes × 16 geradores)
+.venv/bin/python tests/test_server.py    # 13 testes (função pura, socket, WSGI, Vercel)
 ```
 
 Os testes de gradiente comparam cada derivada analítica com diferenças finitas

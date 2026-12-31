@@ -1,5 +1,9 @@
 __pycache__/
 *.pyc
 .venv/
-artifacts/
-*.npz
+.vercel/
+
+# Artefatos treinados: versionados de propósito — o deploy serverless não pode
+# treinar no cold start. Só o relatório da prova fica fora (o resumo legível
+# está em docs/REPORT.md).
+artifacts/gauntlet_report.json

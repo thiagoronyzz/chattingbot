@@ -219,8 +219,14 @@ class TransformerLM:
         return float(np.sqrt(sum(float(np.sum(v.astype(np.float64) ** 2))
                                  for v in self.params.values())))
 
-    def save(self, path) -> None:
-        np.savez_compressed(path, **self.params)
+    def save(self, path, dtype: str = "float32") -> None:
+        """Salva os pesos comprimidos (float32 por padrão: metade do tamanho).
+
+        A inferência roda em float64 — `load` converte de volta. A perda de
+        precisão (~1e-7 relativo) é irrelevante para amostragem e perplexidade,
+        e reduz o peso do repositório e do cold start serverless.
+        """
+        np.savez_compressed(path, **{k: v.astype(dtype) for k, v in self.params.items()})
 
     def load(self, path) -> None:
         data = np.load(path)

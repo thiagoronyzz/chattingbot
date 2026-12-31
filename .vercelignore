@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+tests/
+eval/
+docs/
+Makefile
+artifacts/gauntlet_report.json

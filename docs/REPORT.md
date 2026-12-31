@@ -1,6 +1,6 @@
 # Relatório da prova final — NEXUS
 
-Gerado automaticamente em 31/12/2026 21:27:59.
+Gerado automaticamente em 31/12/2026 21:49:23.
 
 ## Regra aplicada
 
@@ -14,24 +14,24 @@ Gerado automaticamente em 31/12/2026 21:27:59.
 
 | Rodada | Semente treino | Semente avaliação | Acertos | Resultado |
 |-------:|---------------:|------------------:|--------:|-----------|
-| 1 | `941352486` | `1685157622` | 10/10 | APROVADO |
+| 1 | `2087137580` | `1494753209` | 10/10 | APROVADO |
 
 ## Rodada aprovada: 1
 
-Tempo de avaliação: 94.3 s · acertos: 10/10
+Tempo de avaliação: 94.5 s · acertos: 10/10
 
 | # | Característica | Pergunta | Esperado | Resposta final | Rota | ✔ |
 |---|----------------|----------|----------|----------------|------|---|
-| Q01 | problema de múltiplas etapas (compra e troco) | Comprei 3 cadernos a R$ 21,7 cada e 2 canetas a R$ 6,8 cada. Paguei com uma nota de R$ 100. Quanto recebi de troco? | 21.3 | 21,3 | raciocínio simbólico | ✅ |
-| Q02 | recuperação de fato fora do corpus de treino | Qual é a capital da Mongólia? | Ulan Bator | A capital da Mongólia é Ulan Bator (Ulaanbaatar). | recuperação de memória | ✅ |
-| Q03 | proporcionalidade (regra de três simples) | Se 5 máquinas produzem 40 peças em uma hora, quantas peças 11 máquinas produzem no mesmo tempo? | 88.0 | 88 | raciocínio simbólico | ✅ |
-| Q04 | manipulação de cadeia de caracteres (reversão) | Inverta a ordem das letras da palavra abacaxi. | ixacaba | ixacaba | raciocínio simbólico | ✅ |
-| Q05 | porcentagem aplicada a desconto comercial | Uma loja oferece 15% de desconto em um produto de R$ 3.110. Qual é o preço final? | 2643.5 | 2.643,5 | raciocínio simbólico | ✅ |
-| Q06 | teoria dos números (fatorial) | Quanto vale o fatorial de 6? | 720 | 720 | raciocínio simbólico | ✅ |
-| Q07 | aritmética com parênteses e precedência | Calcule o valor exato de (47 + 58) * 10 - 47. | 1003.0 | 1.003 | raciocínio simbólico | ✅ |
-| Q08 | estatística descritiva (mediana) | Qual é a mediana do conjunto 47, 74, 30, 25, 76, 15? | 38.5 | 38,5 | raciocínio simbólico | ✅ |
-| Q09 | matemática financeira (juros compostos) | Qual é o montante de um capital de R$ 6.000 aplicado a 0,6% ao mês por 9 meses, com juros compostos? | 6331.89 | 6.331,8858 | raciocínio simbólico | ✅ |
-| Q10 | conversão de unidades — comprimento (metros → centímetros) | Converta 18 metros em centímetros. | 1800 | 1.800 centimetros | raciocínio simbólico | ✅ |
+| Q01 | proporcionalidade (regra de três simples) | Se 9 máquinas produzem 63 peças em uma hora, quantas peças 8 máquinas produzem no mesmo tempo? | 56.0 | 56 | raciocínio simbólico | ✅ |
+| Q02 | recuperação de fato fora do corpus de treino | Qual é a capital da Islândia? | Reykjavík | A capital da Islândia é Reykjavík, a cidade mais ao norte do mundo entre as capitais de países soberanos. | recuperação de memória | ✅ |
+| Q03 | geometria plana (área do círculo) | Qual é a área de um círculo de raio 6? | 113.09733552923255 | 113,0973 | raciocínio simbólico | ✅ |
+| Q04 | estatística descritiva (mediana) | Qual é a mediana do conjunto 46, 30, 51, 3, 7, 37, 55? | 37.0 | 37 | raciocínio simbólico | ✅ |
+| Q05 | reconhecimento de padrão em sequência (progressão aritmética) | Qual é o próximo termo da sequência 7, 13, 19, 25, 31? | 37 | 37 | raciocínio simbólico | ✅ |
+| Q06 | conversão de base numérica (decimal → hexadecimal) | Como se escreve o número 695 em hexadecimal? | 2b7 | 2b7 | raciocínio simbólico | ✅ |
+| Q07 | conversão de unidades — comprimento (metros → centímetros) | Converta 18 metros em centímetros. | 1800 | 1.800 centimetros | raciocínio simbólico | ✅ |
+| Q08 | porcentagem aplicada a desconto comercial | Uma loja oferece 27,5% de desconto em um produto de R$ 3.510. Qual é o preço final? | 2544.75 | 2.544,75 | raciocínio simbólico | ✅ |
+| Q09 | aritmética com parênteses e precedência | Calcule o valor exato de (159 + 71) * 12 - 159. | 2601.0 | 2.601 | raciocínio simbólico | ✅ |
+| Q10 | teoria dos números (fatorial) | Quanto vale o fatorial de 10? | 3628800 | 3.628.800 | raciocínio simbólico | ✅ |
 
 ## Verificação anti-vazamento (pergunta ∉ treino)
 
@@ -51,15 +51,15 @@ Tempo de avaliação: 94.3 s · acertos: 10/10
 - Parâmetros: **469,248**
 - Vocabulário: **1250** tokens
 - Corpus: **13,839** tokens em 508 pares pergunta/resposta
-- Perda de treino: **0.1576** (perplexidade 1.17)
-- Perda de validação: **1.6759** (perplexidade 5.34)
+- Perda de treino: **0.1509** (perplexidade 1.16)
+- Perda de validação: **1.9974** (perplexidade 7.37)
 - Acurácia do classificador de intenção (5-fold): **70.9%**
-- Tempo de treino: **84.37 s**
+- Tempo de treino: **85.96 s**
 
 ### Exemplo de geração do transformer
 
 ```
-explico quem eu sou e como fui construído. posso calcular são um círculo de um sistema de um campo? cada time de futebol entra em campo com 11 jogadores, incluindo o goleiro. resposta:
+eu sou e como fui construído. posso calcular? a qualquer coisa. manda a pergunta.458 (1899) a pergunta. manda o pergunta. manda a pergunta. exemplos: dois horas de
 ```
 
 ---
