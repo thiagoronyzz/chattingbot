@@ -225,6 +225,10 @@ async function loadStats() {
     document.getElementById("s-vocab").textContent = fmt(s.vocab);
     document.getElementById("s-ppl").textContent = tr.val_perplexity ? tr.val_perplexity.toFixed(2) : "—";
     document.getElementById("s-docs").textContent = `${s.knowledge_docs} + ${s.heldout_docs}`;
+    if (s.fact_entities) {
+      document.getElementById("s-facts").textContent =
+        `${fmt(s.fact_entities)} ent. / ${fmt(s.fact_total)} fatos`;
+    }
     document.getElementById("s-intent").textContent = tr.intent_cv_accuracy
       ? `${(tr.intent_cv_accuracy * 100).toFixed(1)}%` : "—";
     statusEl.textContent = `online · ${s.intents} intenções · ${fmt(s.params)} parâmetros`;
