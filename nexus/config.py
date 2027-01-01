@@ -23,8 +23,8 @@ class ModelConfig:
     """Configuração do transformer decoder."""
 
     vocab_size: int = 0          # preenchido após construir o vocabulário
-    d_model: int = 96            # dimensão dos embeddings
-    n_layers: int = 2            # blocos transformer
+    d_model: int = 128           # dimensão dos embeddings
+    n_layers: int = 3            # blocos transformer
     n_heads: int = 4             # cabeças de atenção (d_head = 24)
     d_ff_mult: int = 4           # feed-forward = d_model * d_ff_mult
     max_seq_len: int = 64        # comprimento de contexto
@@ -47,17 +47,17 @@ class ModelConfig:
 
 @dataclass
 class TrainConfig:
-    batch_size: int = 16
-    steps: int = 420
-    lr: float = 3e-3
+    batch_size: int = 24
+    steps: int = 1200
+    lr: float = 2.5e-3
     min_lr_ratio: float = 0.08
-    warmup_steps: int = 40
+    warmup_steps: int = 100
     weight_decay: float = 0.01
     grad_clip: float = 1.0
     beta1: float = 0.9
     beta2: float = 0.999
     eps: float = 1e-8
-    eval_every: int = 60
+    eval_every: int = 100
     seed: int = 0
 
     def to_dict(self) -> dict:

@@ -1,0 +1,768 @@
+{
+ "categoria": "brasil",
+ "entidades": [
+  {
+   "n": "Acre",
+   "t": "estado brasileiro",
+   "al": [
+    "ac"
+   ],
+   "a": {
+    "capital": "Rio Branco",
+    "regiao": "Norte",
+    "sigla": "AC",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Alagoas",
+   "t": "estado brasileiro",
+   "al": [
+    "al"
+   ],
+   "a": {
+    "capital": "Maceió",
+    "regiao": "Nordeste",
+    "sigla": "AL",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Amapá",
+   "t": "estado brasileiro",
+   "al": [
+    "ap"
+   ],
+   "a": {
+    "capital": "Macapá",
+    "regiao": "Norte",
+    "sigla": "AP",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Amazonas",
+   "t": "estado brasileiro",
+   "al": [
+    "am"
+   ],
+   "a": {
+    "capital": "Manaus",
+    "regiao": "Norte",
+    "sigla": "AM",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Bahia",
+   "t": "estado brasileiro",
+   "al": [
+    "ba"
+   ],
+   "a": {
+    "capital": "Salvador",
+    "regiao": "Nordeste",
+    "sigla": "BA",
+    "pais": "Brasil",
+    "descrição": "estado brasileiro do Nordeste, capital Salvador, famoso pelo acarajé, pelo axé e pelo carnaval"
+   }
+  },
+  {
+   "n": "Ceará",
+   "t": "estado brasileiro",
+   "al": [
+    "ce"
+   ],
+   "a": {
+    "capital": "Fortaleza",
+    "regiao": "Nordeste",
+    "sigla": "CE",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Distrito Federal",
+   "t": "estado brasileiro",
+   "al": [
+    "df"
+   ],
+   "a": {
+    "capital": "Brasília",
+    "regiao": "Centro-Oeste",
+    "sigla": "DF",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Espírito Santo",
+   "t": "estado brasileiro",
+   "al": [
+    "es"
+   ],
+   "a": {
+    "capital": "Vitória",
+    "regiao": "Sudeste",
+    "sigla": "ES",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Goiás",
+   "t": "estado brasileiro",
+   "al": [
+    "go"
+   ],
+   "a": {
+    "capital": "Goiânia",
+    "regiao": "Centro-Oeste",
+    "sigla": "GO",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Maranhão",
+   "t": "estado brasileiro",
+   "al": [
+    "ma"
+   ],
+   "a": {
+    "capital": "São Luís",
+    "regiao": "Nordeste",
+    "sigla": "MA",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Mato Grosso",
+   "t": "estado brasileiro",
+   "al": [
+    "mt"
+   ],
+   "a": {
+    "capital": "Cuiabá",
+    "regiao": "Centro-Oeste",
+    "sigla": "MT",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Mato Grosso do Sul",
+   "t": "estado brasileiro",
+   "al": [
+    "ms"
+   ],
+   "a": {
+    "capital": "Campo Grande",
+    "regiao": "Centro-Oeste",
+    "sigla": "MS",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Minas Gerais",
+   "t": "estado brasileiro",
+   "al": [
+    "mg"
+   ],
+   "a": {
+    "capital": "Belo Horizonte",
+    "regiao": "Sudeste",
+    "sigla": "MG",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Pará",
+   "t": "estado brasileiro",
+   "al": [
+    "pa"
+   ],
+   "a": {
+    "capital": "Belém",
+    "regiao": "Norte",
+    "sigla": "PA",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Paraíba",
+   "t": "estado brasileiro",
+   "al": [
+    "pb"
+   ],
+   "a": {
+    "capital": "João Pessoa",
+    "regiao": "Nordeste",
+    "sigla": "PB",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Paraná",
+   "t": "estado brasileiro",
+   "al": [
+    "pr"
+   ],
+   "a": {
+    "capital": "Curitiba",
+    "regiao": "Sul",
+    "sigla": "PR",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Pernambuco",
+   "t": "estado brasileiro",
+   "al": [
+    "pe"
+   ],
+   "a": {
+    "capital": "Recife",
+    "regiao": "Nordeste",
+    "sigla": "PE",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Piauí",
+   "t": "estado brasileiro",
+   "al": [
+    "pi"
+   ],
+   "a": {
+    "capital": "Teresina",
+    "regiao": "Nordeste",
+    "sigla": "PI",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Rio de Janeiro",
+   "t": "estado brasileiro",
+   "al": [
+    "rj"
+   ],
+   "a": {
+    "capital": "Rio de Janeiro",
+    "regiao": "Sudeste",
+    "sigla": "RJ",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Rio Grande do Norte",
+   "t": "estado brasileiro",
+   "al": [
+    "rn"
+   ],
+   "a": {
+    "capital": "Natal",
+    "regiao": "Nordeste",
+    "sigla": "RN",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Rio Grande do Sul",
+   "t": "estado brasileiro",
+   "al": [
+    "rs"
+   ],
+   "a": {
+    "capital": "Porto Alegre",
+    "regiao": "Sul",
+    "sigla": "RS",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Rondônia",
+   "t": "estado brasileiro",
+   "al": [
+    "ro"
+   ],
+   "a": {
+    "capital": "Porto Velho",
+    "regiao": "Norte",
+    "sigla": "RO",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Roraima",
+   "t": "estado brasileiro",
+   "al": [
+    "rr"
+   ],
+   "a": {
+    "capital": "Boa Vista",
+    "regiao": "Norte",
+    "sigla": "RR",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Santa Catarina",
+   "t": "estado brasileiro",
+   "al": [
+    "sc"
+   ],
+   "a": {
+    "capital": "Florianópolis",
+    "regiao": "Sul",
+    "sigla": "SC",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "São Paulo",
+   "t": "estado brasileiro",
+   "al": [
+    "sp",
+    "terra da garoa"
+   ],
+   "a": {
+    "capital": "São Paulo",
+    "regiao": "Sudeste",
+    "sigla": "SP",
+    "pais": "Brasil",
+    "apelido": "Terra da Garoa",
+    "descrição": "estado do Sudeste do Brasil, capital São Paulo, o mais populoso do país"
+   }
+  },
+  {
+   "n": "Sergipe",
+   "t": "estado brasileiro",
+   "al": [
+    "se"
+   ],
+   "a": {
+    "capital": "Aracaju",
+    "regiao": "Nordeste",
+    "sigla": "SE",
+    "pais": "Brasil",
+    "posicao": "menor estado do Brasil em extensão territorial",
+    "descrição": "menor estado do Brasil em extensão territorial, com cerca de 21,9 mil km², capital Aracaju"
+   }
+  },
+  {
+   "n": "Tocantins",
+   "t": "estado brasileiro",
+   "al": [
+    "to"
+   ],
+   "a": {
+    "capital": "Palmas",
+    "regiao": "Norte",
+    "sigla": "TO",
+    "pais": "Brasil"
+   }
+  },
+  {
+   "n": "Amazônia",
+   "al": [
+    "floresta amazônica",
+    "amazonia"
+   ],
+   "a": {
+    "local": "América do Sul (Brasil e países vizinhos)",
+    "descrição": "maior floresta tropical do mundo, com cerca de 5,5 milhões de km², abrigando a maior biodiversidade do planeta"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Cerrado",
+   "al": [
+    "cerrado brasileiro"
+   ],
+   "a": {
+    "local": "Brasil central",
+    "descrição": "savana brasileira, segunda maior formação vegetal do país em área, considerada a savana com maior biodiversidade do mundo"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Caatinga",
+   "al": [
+    "caatinga brasileira"
+   ],
+   "a": {
+    "local": "semiárido do Nordeste brasileiro",
+    "descrição": "único bioma exclusivamente brasileiro, de vegetação xerófila adaptada à seca"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Mata Atlântica",
+   "al": [
+    "mata atlantica",
+    "floresta atlântica"
+   ],
+   "a": {
+    "local": "litoral do Brasil",
+    "descrição": "floresta tropical úmida que cobre a faixa litorânea, do Rio Grande do Norte ao Rio Grande do Sul"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Pantanal",
+   "al": [
+    "pantanal mato-grossense"
+   ],
+   "a": {
+    "local": "Mato Grosso e Mato Grosso do Sul",
+    "descrição": "maior planície alagável do mundo, com cerca de 150 mil km² no Brasil"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Pampa",
+   "al": [
+    "pampa",
+    "pampas",
+    "bioma pampa"
+   ],
+   "a": {
+    "local": "Rio Grande do Sul",
+    "descrição": "vegetação de campos do sul do Brasil, também chamada de campos sulinos"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Rio Amazonas",
+   "al": [
+    "rio amazonas",
+    "rio mais extenso",
+    "amazonas"
+   ],
+   "a": {
+    "local": "Amazônia, desembocando no Atlântico",
+    "descrição": "rio mais extenso e mais caudaloso do mundo, com cerca de 6.992 km, na América do Sul"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio São Francisco",
+   "al": [
+    "velho chico",
+    "são francisco",
+    "rio sao francisco"
+   ],
+   "a": {
+    "local": "da Serra da Canastra (MG) até Alagoas e Sergipe",
+    "descrição": "rio perene de 2.863 km, chamado de Velho Chico, essencial para o abastecimento do semiárido"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Tietê",
+   "al": [
+    "rio tiete",
+    "tiête"
+   ],
+   "a": {
+    "local": "São Paulo e interior paulista",
+    "descrição": "rio paulista de 1.136 km, que corta a capital e segue para o interior até o Paraná"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Paraná",
+   "al": [
+    "rio parana",
+    "parana"
+   ],
+   "a": {
+    "local": "da confluência do Paranaíba e Rio Grande até o Prata",
+    "descrição": "rio de 4.880 km que forma a bacia do Paraná e abriga Itaipu"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Doce",
+   "al": [
+    "rio doce"
+   ],
+   "a": {
+    "local": "Minas Gerais até o Espírito Santo",
+    "descrição": "rio de 853 km marcado pelo rompimento da barragem de Mariana em 2015"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Cristo Redentor",
+   "al": [
+    "cristo redentor",
+    "corcovado"
+   ],
+   "a": {
+    "local": "Rio de Janeiro (morro do Corcovado)",
+    "altura": "38 metros com o pedestal (30 metros a estátua)",
+    "inauguração": "1931",
+    "descrição": "estátua de Jesus Cristo em concreto e pedra-sabão, um dos símbolos do Brasil e uma das Sete Maravilhas do Mundo Moderno"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Estátua da Liberdade",
+   "al": [
+    "estatua da liberdade",
+    "statue of liberty"
+   ],
+   "a": {
+    "local": "Nova York, Estados Unidos",
+    "altura": "93 metros com o pedestal",
+    "inauguração": "1886",
+    "descrição": "presente da França aos Estados Unidos, obra de Frédéric Auguste Bartholdi com estrutura de Gustave Eiffel"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Torre Eiffel",
+   "al": [
+    "torre eiffel",
+    "eiffel"
+   ],
+   "a": {
+    "local": "Paris, França",
+    "altura": "330 metros (com antenas)",
+    "inauguração": "1889",
+    "descrição": "torre de ferro construída por Gustave Eiffel para a Exposição Universal de 1889"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Cristo de mármore no Andes (Cristo Redentor dos Andes)",
+   "al": [
+    "cristo redentor dos andes"
+   ],
+   "a": {
+    "local": "fronteira entre Argentina e Chile",
+    "descrição": "monumento de 1904 que celebra a paz entre Argentina e Chile"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Muro das Lamentações",
+   "al": [
+    "muro das lamentacoes"
+   ],
+   "a": {
+    "local": "Jerusalém",
+    "descrição": "remanescente do segundo templo de Jerusalém, local sagrado do judaísmo"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Coliseu",
+   "al": [
+    "coliseu de roma",
+    "coliseu"
+   ],
+   "a": {
+    "local": "Roma, Itália",
+    "inauguração": "80",
+    "descrição": "anfiteatro romano com capacidade para cerca de 50 mil espectadores"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Machu Picchu",
+   "al": [
+    "machu picchu",
+    "machu picchu"
+   ],
+   "a": {
+    "local": "Peru, próximidades de Cusco",
+    "descrição": "cidade inca do século XV, situada a 2.430 metros de altitude nos Andes"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Pirâmide de Gizé (Quéops)",
+   "al": [
+    "pirâmide de quéops",
+    "pirâmide de gize",
+    "piramide de queops",
+    "grande pirâmide"
+   ],
+   "a": {
+    "local": "Gizé, Egito",
+    "altura": "146 metros na origem (138 hoje)",
+    "descrição": "maior das pirâmides do Egito e única das Sete Maravilhas do Mundo Antigo que resiste"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Muralha da China",
+   "al": [
+    "muralha da china",
+    "grande muralha"
+   ],
+   "a": {
+    "local": "norte da China",
+    "comprimento": "cerca de 21.196 km somando todos os trechos",
+    "descrição": "conjunto de fortificações construídas ao longo de séculos para proteger a China de invasões"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Petra",
+   "al": [
+    "petra"
+   ],
+   "a": {
+    "local": "Jordânia",
+    "descrição": "cidade esculpida em rocha pelos nabateus, capital de seu reino"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Taj Mahal",
+   "al": [
+    "taj mahal"
+   ],
+   "a": {
+    "local": "Agra, Índia",
+    "inauguração": "1653",
+    "descrição": "mausoléu de mármore branco mandado construir pelo imperador Shah Jahan em memória da esposa"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Chichén Itzá",
+   "al": [
+    "chichen itza"
+   ],
+   "a": {
+    "local": "península de Iucatã, México",
+    "descrição": "cidade maia com a pirâmide de Kukulcán, uma das Sete Maravilhas do Mundo Moderno"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Independência do Brasil",
+   "al": [
+    "independencia do brasil",
+    "7 de setembro",
+    "ipiranga",
+    "grito do ipiranga"
+   ],
+   "a": {
+    "data": "7 de setembro de 1822",
+    "local": "SP, às margens do riacho Ipiranga",
+    "descrição": "dom Pedro I proclamou a independência do Brasil de Portugal"
+   },
+   "t": "evento"
+  },
+  {
+   "n": "Proclamação da República",
+   "al": [
+    "proclamacao da republica",
+    "15 de novembro"
+   ],
+   "a": {
+    "data": "15 de novembro de 1889",
+    "local": "Rio de Janeiro",
+    "descrição": "marechal Deodoro da Fonseca proclamou a República, encerrando o Império"
+   },
+   "t": "evento"
+  },
+  {
+   "n": "Abolição da escravatura",
+   "al": [
+    "abolicao da escravatura",
+    "lei aurea",
+    "13 de maio",
+    "abolição"
+   ],
+   "a": {
+    "data": "13 de maio de 1888",
+    "local": "Rio de Janeiro",
+    "descrição": "princesa Isabel assinou a Lei Áurea, abolindo a escravidão no Brasil"
+   },
+   "t": "evento"
+  },
+  {
+   "n": "Descobrimento do Brasil",
+   "al": [
+    "descobrimento do brasil",
+    "chegada dos portugueses",
+    "22 de abril",
+    "cabral"
+   ],
+   "a": {
+    "data": "22 de abril de 1500",
+    "local": "Porto Seguro, Bahia",
+    "descrição": "Pedro Álvares Cabral chegou ao litoral brasileiro"
+   },
+   "t": "evento"
+  },
+  {
+   "n": "Inconfidência Mineira",
+   "al": [
+    "inconfidencia mineira",
+    "tiradentes"
+   ],
+   "a": {
+    "data": "1789",
+    "local": "Vila Rica, Minas Gerais",
+    "descrição": "conspiração separatista mineira que teve Tiradentes como mártir"
+   },
+   "t": "evento"
+  },
+  {
+   "n": "Revolução Farroupilha",
+   "al": [
+    "revolucao farroupilha",
+    "farrapos"
+   ],
+   "a": {
+    "data": "1835 a 1845",
+    "local": "Rio Grande do Sul",
+    "descrição": "revolta republicana gaúcha que durou dez anos"
+   },
+   "t": "evento"
+  },
+  {
+   "n": "Semana de Arte Moderna",
+   "al": [
+    "semana de arte moderna",
+    "1922"
+   ],
+   "a": {
+    "data": "fevereiro de 1922",
+    "local": "Theatro Municipal de São Paulo",
+    "descrição": "marco do modernismo brasileiro, com Mário de Andrade, Oswald de Andrade e Anita Malfatti"
+   },
+   "t": "evento"
+  },
+  {
+   "n": "Ditadura Militar no Brasil",
+   "al": [
+    "ditadura militar",
+    "regime militar",
+    "golpe de 1964"
+   ],
+   "a": {
+    "data": "1964 a 1985",
+    "local": "Brasil",
+    "descrição": "regime militar iniciado com o golpe de 31 de março de 1964 e encerrado com a posse de José Sarney"
+   },
+   "t": "evento"
+  },
+  {
+   "n": "Constituição de 1988",
+   "al": [
+    "constituicao de 1988",
+    "constituição cidadã"
+   ],
+   "a": {
+    "data": "5 de outubro de 1988",
+    "local": "Brasília",
+    "descrição": "constituição cidadã que marcou a redemocratização do Brasil"
+   },
+   "t": "evento"
+  }
+ ]
+}

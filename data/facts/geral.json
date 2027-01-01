@@ -1,0 +1,2218 @@
+{
+ "categoria": "geral",
+ "entidades": [
+  {
+   "n": "Fêmur",
+   "al": [
+    "femur",
+    "osso mais longo",
+    "osso da coxa"
+   ],
+   "a": {
+    "local": "coxa",
+    "descrição": "osso mais longo e mais forte do corpo humano, com cerca de 26% da altura da pessoa"
+   },
+   "t": "osso"
+  },
+  {
+   "n": "Estribo",
+   "al": [
+    "osso mais curto",
+    "menor osso"
+   ],
+   "a": {
+    "local": "ouvido médio",
+    "descrição": "menor osso do corpo humano, com cerca de 3 milímetros"
+   },
+   "t": "osso"
+  },
+  {
+   "n": "Pele",
+   "al": [
+    "maior orgao do corpo"
+   ],
+   "a": {
+    "descrição": "maior órgão do corpo humano, com cerca de 2 m² e três camadas (epiderme, derme e hipoderme)"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Fígado",
+   "al": [
+    "figado"
+   ],
+   "a": {
+    "descrição": "maior órgão interno do corpo, responsável pelo metabolismo e pela desintoxicação"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Coração",
+   "al": [
+    "coracao"
+   ],
+   "a": {
+    "descrição": "bombeia o sangue pelo corpo com quatro cavidades: dois átrios e dois ventrículos"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Pulmão",
+   "al": [
+    "pulmao"
+   ],
+   "a": {
+    "descrição": "responsável pela troca gasosa: inspira oxigênio e elimina gás carbônico"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Pâncreas",
+   "al": [
+    "pancreas"
+   ],
+   "a": {
+    "produz": "insulina e enzimas digestivas",
+    "descrição": "glândula que produz insulina (pelas ilhotas de Langerhans) e suco pancreático"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Rim",
+   "al": [
+    "rins"
+   ],
+   "a": {
+    "descrição": "filtra o sangue e produz urina; cada pessoa tem dois"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Cérebro",
+   "al": [
+    "cerebro"
+   ],
+   "a": {
+    "descrição": "centro do sistema nervoso, com cerca de 86 bilhões de neurônios"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Estômago",
+   "al": [
+    "estomago"
+   ],
+   "a": {
+    "descrição": "digere os alimentos com ácido clorídrico e enzimas"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Intestino delgado",
+   "al": [
+    "intestino"
+   ],
+   "a": {
+    "comprimento": "cerca de 6 a 7 metros",
+    "descrição": "local principal de absorção dos nutrientes"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Esqueleto humano",
+   "al": [
+    "ossos",
+    "quantos ossos"
+   ],
+   "a": {
+    "descrição": "conjunto de 206 ossos no adulto e cerca de 300 no recém-nascido",
+    "numero_ossos": "206",
+    "numero_ossos_bebe": "300"
+   },
+   "t": "sistema"
+  },
+  {
+   "n": "Sangue",
+   "al": [
+    "sangue"
+   ],
+   "a": {
+    "descrição": "tecido líquido com plasma, hemácias, leucócitos e plaquetas"
+   },
+   "t": "tecido"
+  },
+  {
+   "n": "Insulina",
+   "al": [
+    "insulina"
+   ],
+   "a": {
+    "produtor": "pâncreas",
+    "descrição": "hormônio que regula a glicose no sangue, descoberto em 1921"
+   },
+   "t": "hormônio"
+  },
+  {
+   "n": "DNA",
+   "al": [
+    "dna",
+    "ácido desoxirribonucleico"
+   ],
+   "a": {
+    "descrição": "ácido desoxirribonucleico, guarda a informação genética em dupla hélice"
+   },
+   "t": "molécula"
+  },
+  {
+   "n": "Hemoglobina",
+   "al": [
+    "hemoglobina"
+   ],
+   "a": {
+    "descrição": "proteína das hemácias que transporta o oxigênio"
+   },
+   "t": "proteína"
+  },
+  {
+   "n": "Coração humano (cavidades)",
+   "al": [
+    "cavidades do coração"
+   ],
+   "a": {
+    "numero": "4",
+    "descrição": "o coração tem quatro cavidades: dois átrios e dois ventrículos"
+   },
+   "t": "órgão"
+  },
+  {
+   "n": "Vitamina C",
+   "al": [
+    "vitamina c"
+   ],
+   "a": {
+    "descrição": "ácido ascórbico, previne o escorbuto e está em frutas cítricas"
+   },
+   "t": "vitamina"
+  },
+  {
+   "n": "Cálcio",
+   "al": [
+    "calcio"
+   ],
+   "a": {
+    "descrição": "mineral essencial para ossos e dentes, presente no leite e derivados"
+   },
+   "t": "mineral"
+  },
+  {
+   "n": "Célula",
+   "al": [
+    "celula"
+   ],
+   "a": {
+    "descrição": "menor unidade viva do corpo, com membrana, citoplasma e núcleo"
+   },
+   "t": "estrutura"
+  },
+  {
+   "n": "Baleia-azul",
+   "al": [
+    "baleia azul",
+    "maior mamífero",
+    "maior animal"
+   ],
+   "a": {
+    "habitat": "oceanos",
+    "descrição": "maior animal do mundo e maior mamífero, com até 30 metros e 150 toneladas"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Elefante-africano",
+   "al": [
+    "elefante africano",
+    "maior animal terrestre",
+    "elefante"
+   ],
+   "a": {
+    "habitat": "África",
+    "descrição": "maior animal terrestre, com até 4 metros de altura e 6 toneladas"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Girafa",
+   "al": [
+    "girafa",
+    "animal mais alto"
+   ],
+   "a": {
+    "habitat": "África",
+    "descrição": "animal mais alto do mundo, com até 5,8 metros de altura"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Guepardo",
+   "al": [
+    "chita",
+    "animal mais rápido"
+   ],
+   "a": {
+    "habitat": "África",
+    "descrição": "animal terrestre mais rápido, alcançando 110 km/h"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Polvo",
+   "al": [
+    "polvo"
+   ],
+   "a": {
+    "habitat": "oceanos",
+    "descrição": "molusco com oito braços e três corações, sangue azulado por hemocianina"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Camaleão",
+   "al": [
+    "camaleao"
+   ],
+   "a": {
+    "habitat": "África e Ásia",
+    "descrição": "réptil conhecido por mudar de cor e mover os olhos de forma independente"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Tubarão-branco",
+   "al": [
+    "tubarao branco",
+    "tubarao"
+   ],
+   "a": {
+    "habitat": "oceanos",
+    "descrição": "grande predador marinho que detecta eletricidade e sangue a longa distância"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Orca",
+   "al": [
+    "baleia assassina",
+    "orca"
+   ],
+   "a": {
+    "habitat": "oceanos",
+    "descrição": "baleia dentada conhecida como baleia-assassina, com até 9 metros"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Panda-gigante",
+   "al": [
+    "panda"
+   ],
+   "a": {
+    "habitat": "China",
+    "descrição": "urso que se alimenta quase só de bambu, símbolo da conservação"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Beija-flor",
+   "al": [
+    "beija flor",
+    "colibri"
+   ],
+   "a": {
+    "habitat": "Américas",
+    "descrição": "menor ave do mundo, com até 1.200 batimentos cardíacos por minuto"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Avestruz",
+   "al": [
+    "avestruz",
+    "maior ave"
+   ],
+   "a": {
+    "habitat": "África",
+    "descrição": "maior ave do mundo, que não voa e corre até 70 km/h"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Pinguim-imperador",
+   "al": [
+    "pinguim"
+   ],
+   "a": {
+    "habitat": "Antártida",
+    "descrição": "maior pinguim, que choca o ovo sobre os pés no inverno antártico"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Tartaruga-gigante",
+   "al": [
+    "tartaruga"
+   ],
+   "a": {
+    "habitat": "Galápagos",
+    "descrição": "pode viver mais de 100 anos, foi estudada por Darwin"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Abelha",
+   "al": [
+    "abelha"
+   ],
+   "a": {
+    "descrição": "inseto polinizador que produz mel e se comunica por dança"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Formiga",
+   "al": [
+    "formiga"
+   ],
+   "a": {
+    "descrição": "inseto social que sustenta até 50 vezes o próprio peso"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Morcego",
+   "al": [
+    "morcego"
+   ],
+   "a": {
+    "descrição": "único mamífero capaz de voo verdadeiro, usa ecolocalização"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Golfinho",
+   "al": [
+    "golfinho"
+   ],
+   "a": {
+    "descrição": "mamífero marinho inteligente que usa sonar natural e vive em grupos"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Cavalo-marinho",
+   "al": [
+    "cavalo marinho"
+   ],
+   "a": {
+    "descrição": "peixe em que o macho é quem engravida e choca os filhotes"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Estrela-do-mar",
+   "al": [
+    "estrela do mar"
+   ],
+   "a": {
+    "descrição": "equinoderme com cinco braços que regenera partes perdidas"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Coruja",
+   "al": [
+    "coruja"
+   ],
+   "a": {
+    "descrição": "ave noturna com visão e audição apuradas, símbolo de sabedoria"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Matilha",
+   "al": [
+    "coletivo de cães",
+    "coletivo de caes"
+   ],
+   "a": {
+    "descrição": "coletivo de cães e de lobos"
+   },
+   "t": "coletivo"
+  },
+  {
+   "n": "Alcateia",
+   "al": [
+    "alcateia"
+   ],
+   "a": {
+    "descrição": "coletivo de lobos"
+   },
+   "t": "coletivo"
+  },
+  {
+   "n": "Cardume",
+   "al": [
+    "cardume"
+   ],
+   "a": {
+    "descrição": "coletivo de peixes"
+   },
+   "t": "coletivo"
+  },
+  {
+   "n": "Manada",
+   "al": [
+    "manada"
+   ],
+   "a": {
+    "descrição": "coletivo de bois, elefantes e cavalos"
+   },
+   "t": "coletivo"
+  },
+  {
+   "n": "Enxame",
+   "al": [
+    "enxame"
+   ],
+   "a": {
+    "descrição": "coletivo de abelhas e insetos"
+   },
+   "t": "coletivo"
+  },
+  {
+   "n": "Missão Apollo 11",
+   "al": [
+    "apollo 11",
+    "primeiro homem na lua",
+    "pisar na lua",
+    "primeiro a pisar na lua",
+    "chegada do homem a lua"
+   ],
+   "a": {
+    "data": "20 de julho de 1969",
+    "tripulação": "Neil Armstrong, Buzz Aldrin e Michael Collins",
+    "descrição": "primeira missão a pousar na Lua; Neil Armstrong foi o primeiro homem a pisar na Lua e Buzz Aldrin o segundo"
+   },
+   "t": "missão espacial"
+  },
+  {
+   "n": "Neil Armstrong",
+   "al": [
+    "armstrong"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1930",
+    "morte": "2012",
+    "descrição": "primeiro ser humano a pisar na Lua, em 20 de julho de 1969"
+   },
+   "t": "astronauta"
+  },
+  {
+   "n": "Buzz Aldrin",
+   "al": [
+    "aldrin"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1930",
+    "descrição": "segundo homem a pisar na Lua, na Apollo 11"
+   },
+   "t": "astronauta"
+  },
+  {
+   "n": "Yuri Gagarin",
+   "al": [
+    "gagarin",
+    "primeiro no espaço",
+    "primeira pessoa no espaço"
+   ],
+   "a": {
+    "nacionalidade": "União Soviética",
+    "nascimento": "1934",
+    "morte": "1968",
+    "descrição": "primeiro ser humano a viajar ao espaço, na Vostok 1, em 12 de abril de 1961"
+   },
+   "t": "cosmonauta"
+  },
+  {
+   "n": "Valentina Tereshkova",
+   "al": [
+    "tereshkova"
+   ],
+   "a": {
+    "nacionalidade": "União Soviética",
+    "nascimento": "1937",
+    "descrição": "primeira mulher a viajar ao espaço, em 1963"
+   },
+   "t": "cosmonauta"
+  },
+  {
+   "n": "Vostok 1",
+   "al": [
+    "vostok"
+   ],
+   "a": {
+    "data": "12 de abril de 1961",
+    "descrição": "missão que levou Yuri Gagarin ao espaço e completou uma órbita em 108 minutos"
+   },
+   "t": "missão espacial"
+  },
+  {
+   "n": "Sputnik 1",
+   "al": [
+    "sputnik"
+   ],
+   "a": {
+    "data": "4 de outubro de 1957",
+    "descrição": "primeiro satélite artificial da história, lançado pela União Soviética"
+   },
+   "t": "satélite"
+  },
+  {
+   "n": "Telescópio espacial Hubble",
+   "al": [
+    "hubble"
+   ],
+   "a": {
+    "data": "1990",
+    "órbita": "540 km",
+    "descrição": "telescópio orbital que revolucionou a astronomia com imagens do universo profundo"
+   },
+   "t": "telescópio"
+  },
+  {
+   "n": "Telescópio James Webb",
+   "al": [
+    "james webb",
+    "jwst"
+   ],
+   "a": {
+    "data": "2021",
+    "órbita": "1,5 milhão de km",
+    "descrição": "telescópio infravermelho no ponto de Lagrange L2, lançado em 25 de dezembro de 2021"
+   },
+   "t": "telescópio"
+  },
+  {
+   "n": "Foguete Saturno V",
+   "al": [
+    "saturno v",
+    "saturn v"
+   ],
+   "a": {
+    "altura": "110,6 metros",
+    "descrição": "foguete que levou as missões Apollo à Lua, o mais potente já operado"
+   },
+   "t": "foguete"
+  },
+  {
+   "n": "Programa Apollo",
+   "al": [
+    "apollo"
+   ],
+   "a": {
+    "data": "1961 a 1972",
+    "descrição": "programa da NASA com seis pousos tripulados na Lua"
+   },
+   "t": "programa"
+  },
+  {
+   "n": "Voyager 1",
+   "al": [
+    "voyager"
+   ],
+   "a": {
+    "data": "1977",
+    "descrição": "sonda que se tornou o objeto humano mais distante, no espaço interestelar"
+   },
+   "t": "sonda"
+  },
+  {
+   "n": "Sistema Solar (planetas)",
+   "al": [
+    "quantos planetas"
+   ],
+   "a": {
+    "numero": "8",
+    "descrição": "oito planetas: Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno"
+   },
+   "t": "sistema"
+  },
+  {
+   "n": "Cinturão de Kuiper",
+   "al": [
+    "kuiper"
+   ],
+   "a": {
+    "local": "além de Netuno",
+    "descrição": "faixa de corpos gelados que orbita o Sol além de Netuno, onde está Plutão"
+   },
+   "t": "região"
+  },
+  {
+   "n": "Estação Espacial Internacional (órbita)",
+   "al": [
+    "iss orbita"
+   ],
+   "a": {
+    "altitude": "408 km",
+    "descrição": "dá uma volta na Terra a cada 90 minutos, a 28.000 km/h"
+   },
+   "t": "estação"
+  },
+  {
+   "n": "Piano",
+   "al": [
+    "piano",
+    "teclas do piano"
+   ],
+   "a": {
+    "numero": "88",
+    "descrição": "instrumento de teclas com 88 teclas (52 brancas e 36 pretas) no modelo padrão"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Violino",
+   "al": [
+    "violino",
+    "cordas do violino"
+   ],
+   "a": {
+    "numero": "4",
+    "descrição": "instrumento de cordas friccionadas com quatro cordas: sol, ré, lá e mi"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Violão",
+   "al": [
+    "violao"
+   ],
+   "a": {
+    "numero": "6",
+    "descrição": "instrumento de seis cordas, muito usado na música popular brasileira"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Guitarra",
+   "al": [
+    "guitarra"
+   ],
+   "a": {
+    "numero": "6",
+    "descrição": "instrumento de seis cordas amplificado, base do rock"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Contrabaixo",
+   "al": [
+    "baixo"
+   ],
+   "a": {
+    "numero": "4",
+    "descrição": "instrumento de quatro cordas, o mais grave da família do violino"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Harpa",
+   "al": [
+    "harpa"
+   ],
+   "a": {
+    "numero": "47",
+    "descrição": "instrumento de 47 cordas dedilhadas, símbolo da Irlanda"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Flauta transversal",
+   "al": [
+    "flauta"
+   ],
+   "a": {
+    "descrição": "instrumento de sopro de madeira, sem palheta, com chaves"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Saxofone",
+   "al": [
+    "saxofone"
+   ],
+   "a": {
+    "descrição": "instrumento de sopro criado por Adolphe Sax em 1846"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Bateria",
+   "al": [
+    "bateria"
+   ],
+   "a": {
+    "descrição": "conjunto de tambores e pratos tocado com baquetas"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "As Quatro Estações",
+   "al": [
+    "quatro estacoes"
+   ],
+   "a": {
+    "autor": "Antonio Vivaldi",
+    "ano": "1725",
+    "descrição": "conjunto de quatro concertos para violino que descrevem a primavera, o verão, o outono e o inverno"
+   },
+   "t": "obra musical"
+  },
+  {
+   "n": "Antonio Vivaldi",
+   "al": [
+    "vivaldi"
+   ],
+   "a": {
+    "nacionalidade": "Itália",
+    "nascimento": "1678",
+    "morte": "1741",
+    "descrição": "compositor barroco veneziano, autor de As Quatro Estações"
+   },
+   "t": "compositor"
+  },
+  {
+   "n": "Johann Sebastian Bach (música)",
+   "al": [
+    "bach"
+   ],
+   "a": {
+    "nacionalidade": "Alemanha",
+    "nascimento": "1685",
+    "morte": "1750",
+    "descrição": "autor das Suites para violoncelo e do Cravo Bem Temperado"
+   },
+   "t": "compositor"
+  },
+  {
+   "n": "Georg Friedrich Händel",
+   "al": [
+    "handel",
+    "haendel"
+   ],
+   "a": {
+    "nacionalidade": "Alemanha (naturalizado inglês)",
+    "nascimento": "1685",
+    "morte": "1759",
+    "descrição": "autor do Messias, com o Aleluia"
+   },
+   "t": "compositor"
+  },
+  {
+   "n": "Nona Sinfonia",
+   "al": [
+    "nona sinfonia",
+    "hino a alegria",
+    "ode a alegria"
+   ],
+   "a": {
+    "autor": "Ludwig van Beethoven",
+    "ano": "1824",
+    "descrição": "sinfonia com o Hino à Alegria, composta quando Beethoven já estava surdo"
+   },
+   "t": "obra musical"
+  },
+  {
+   "n": "Batalha de Waterloo",
+   "al": [
+    "waterloo"
+   ],
+   "a": {
+    "data": "18 de junho de 1815",
+    "local": "Bélgica",
+    "descrição": "derrota definitiva de Napoleão Bonaparte diante dos exércitos britânico e prussiano"
+   },
+   "t": "batalha"
+  },
+  {
+   "n": "Batalha de Hastings",
+   "al": [
+    "hastings"
+   ],
+   "a": {
+    "data": "1066",
+    "local": "Inglaterra",
+    "descrição": "Guilherme, o Conquistador, venceu Haroldo II e iniciou a dinastia normanda"
+   },
+   "t": "batalha"
+  },
+  {
+   "n": "Batalha de Stalingrado",
+   "al": [
+    "stalingrado"
+   ],
+   "a": {
+    "data": "1942 a 1943",
+    "local": "União Soviética",
+    "descrição": "ponto de virada da Segunda Guerra na Europa, com a rendição alemã"
+   },
+   "t": "batalha"
+  },
+  {
+   "n": "Dia D",
+   "al": [
+    "dia d",
+    "normandia"
+   ],
+   "a": {
+    "data": "6 de junho de 1944",
+    "local": "Normandia, França",
+    "descrição": "desembarque aliado que abriu a frente ocidental na Segunda Guerra"
+   },
+   "t": "batalha"
+  },
+  {
+   "n": "Batalha de Gettysburg",
+   "al": [
+    "gettysburg"
+   ],
+   "a": {
+    "data": "1863",
+    "local": "Estados Unidos",
+    "descrição": "maior batalha da Guerra Civil Americana"
+   },
+   "t": "batalha"
+  },
+  {
+   "n": "Batalha de Termópilas",
+   "al": [
+    "termopilas",
+    "300 espartanos"
+   ],
+   "a": {
+    "data": "480 a.C.",
+    "local": "Grécia",
+    "descrição": "resistência de 300 espartanos de Leônidas contra os persas"
+   },
+   "t": "batalha"
+  },
+  {
+   "n": "Batalha de Maratona",
+   "al": [
+    "maratona"
+   ],
+   "a": {
+    "data": "490 a.C.",
+    "local": "Grécia",
+    "descrição": "vitória ateniense sobre os persas, origem da corrida de maratona"
+   },
+   "t": "batalha"
+  },
+  {
+   "n": "Batalha de Canudos",
+   "al": [
+    "canudos",
+    "guerra de canudos"
+   ],
+   "a": {
+    "data": "1896 a 1897",
+    "local": "Bahia",
+    "descrição": "conflito entre o Exército e os seguidores de Antônio Conselheiro"
+   },
+   "t": "batalha"
+  },
+  {
+   "n": "Guerra do Paraguai",
+   "al": [
+    "guerra do paraguai",
+    "guerra da triplice alianca"
+   ],
+   "a": {
+    "data": "1864 a 1870",
+    "local": "América do Sul",
+    "descrição": "conflito da Tríplice Aliança (Brasil, Argentina e Uruguai) contra o Paraguai"
+   },
+   "t": "guerra"
+  },
+  {
+   "n": "Guerra de Canudos (livro)",
+   "al": [
+    "os sertoes"
+   ],
+   "a": {
+    "autor": "Euclides da Cunha",
+    "ano": "1902",
+    "descrição": "relatada em Os Sertões"
+   },
+   "t": "livro"
+  },
+  {
+   "n": "Vulcão Vesúvio",
+   "al": [
+    "vesuvio",
+    "vesúvio"
+   ],
+   "a": {
+    "local": "Itália, perto de Nápoles",
+    "altura": "1.281 metros",
+    "descrição": "vulcão que soterrou Pompeia e Herculano no ano 79, na erupção descrita por Plínio"
+   },
+   "t": "vulcão"
+  },
+  {
+   "n": "Pompeia",
+   "al": [
+    "pompeia"
+   ],
+   "a": {
+    "local": "Itália",
+    "descrição": "cidade romana soterrada pela erupção do Vesúvio em 79 d.C."
+   },
+   "t": "cidade antiga"
+  },
+  {
+   "n": "Vulcão Krakatoa",
+   "al": [
+    "krakatoa"
+   ],
+   "a": {
+    "local": "Indonésia",
+    "descrição": "erupção catastrófica em 1883, uma das mais violentas da história"
+   },
+   "t": "vulcão"
+  },
+  {
+   "n": "Monte Santa Helena",
+   "al": [
+    "santa helena"
+   ],
+   "a": {
+    "local": "Estados Unidos",
+    "descrição": "erupção de 1980 no estado de Washington"
+   },
+   "t": "vulcão"
+  },
+  {
+   "n": "Tratado de Versalhes",
+   "al": [
+    "versalhes"
+   ],
+   "a": {
+    "data": "28 de junho de 1919",
+    "local": "França",
+    "descrição": "tratado que encerrou oficialmente a Primeira Guerra Mundial e impôs punições à Alemanha"
+   },
+   "t": "tratado"
+  },
+  {
+   "n": "Tratado de Roma",
+   "al": [
+    "tratado de roma"
+   ],
+   "a": {
+    "data": "1957",
+    "descrição": "criou a Comunidade Econômica Europeia, embrião da União Europeia"
+   },
+   "t": "tratado"
+  },
+  {
+   "n": "Muro de Berlim",
+   "al": [
+    "muro de berlim"
+   ],
+   "a": {
+    "data": "1961 a 1989",
+    "local": "Berlim",
+    "comprimento": "155 km",
+    "descrição": "muro que dividiu Berlim durante a Guerra Fria e caiu em 9 de novembro de 1989"
+   },
+   "t": "construção"
+  },
+  {
+   "n": "Sagrada Família",
+   "al": [
+    "sagrada familia"
+   ],
+   "a": {
+    "local": "Barcelona, Espanha",
+    "arquiteto": "Antoni Gaudí",
+    "início": "1882",
+    "descrição": "obra inacabada de Gaudí, com torres que chegam a 172 metros"
+   },
+   "t": "basílica"
+  },
+  {
+   "n": "Antoni Gaudí",
+   "al": [
+    "gaudi"
+   ],
+   "a": {
+    "nacionalidade": "Espanha",
+    "nascimento": "1852",
+    "morte": "1926",
+    "descrição": "arquiteto modernista catalão, autor da Sagrada Família e do Parque Güell"
+   },
+   "t": "arquiteto"
+  },
+  {
+   "n": "Oscar Niemeyer",
+   "al": [
+    "niemeyer"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1907",
+    "morte": "2012",
+    "descrição": "arquiteto das curvas de concreto, autor de Brasília com Lúcio Costa"
+   },
+   "t": "arquiteto"
+  },
+  {
+   "n": "Lúcio Costa",
+   "al": [
+    "lucio costa"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1902",
+    "morte": "1998",
+    "descrição": "autor do plano piloto de Brasília"
+   },
+   "t": "arquiteto"
+  },
+  {
+   "n": "Le Corbusier",
+   "al": [
+    "le corbusier"
+   ],
+   "a": {
+    "nacionalidade": "Suíça (naturalizado francês)",
+    "nascimento": "1887",
+    "morte": "1965",
+    "descrição": "pioneiro da arquitetura moderna e da unidade de habitação"
+   },
+   "t": "arquiteto"
+  },
+  {
+   "n": "Frank Lloyd Wright",
+   "al": [
+    "frank lloyd wright",
+    "wright"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1867",
+    "morte": "1959",
+    "descrição": "arquiteto da Casa da Cascata e do Museu Guggenheim"
+   },
+   "t": "arquiteto"
+  },
+  {
+   "n": "Zaha Hadid",
+   "al": [
+    "zaha hadid"
+   ],
+   "a": {
+    "nacionalidade": "Iraque (naturalizada britânica)",
+    "nascimento": "1950",
+    "morte": "2016",
+    "descrição": "primeira mulher a receber o Prêmio Pritzker, em 2004"
+   },
+   "t": "arquiteta"
+  },
+  {
+   "n": "As Duas Fridas",
+   "al": [
+    "duas fridas"
+   ],
+   "a": {
+    "autor": "Frida Kahlo",
+    "ano": "1939",
+    "local": "Museu de Arte Moderna do México",
+    "descrição": "autorretrato duplo que representa suas duas heranças"
+   },
+   "t": "pintura"
+  },
+  {
+   "n": "Frida Kahlo",
+   "al": [
+    "frida kahlo"
+   ],
+   "a": {
+    "nacionalidade": "México",
+    "nascimento": "1907",
+    "morte": "1954",
+    "descrição": "pintora surrealista mexicana de autorretratos, casada com Diego Rivera"
+   },
+   "t": "pintora"
+  },
+  {
+   "n": "Diego Rivera",
+   "al": [
+    "diego rivera"
+   ],
+   "a": {
+    "nacionalidade": "México",
+    "nascimento": "1886",
+    "morte": "1957",
+    "descrição": "muralista mexicano, marido de Frida Kahlo"
+   },
+   "t": "pintor"
+  },
+  {
+   "n": "As Meninas",
+   "al": [
+    "meninas"
+   ],
+   "a": {
+    "autor": "Diego Velázquez",
+    "ano": "1656",
+    "local": "Museu do Prado, Madri",
+    "descrição": "retrato da corte de Filipe IV, obra-prima do barroco espanhol"
+   },
+   "t": "pintura"
+  },
+  {
+   "n": "Capela Sistina",
+   "al": [
+    "capela sistina",
+    "teto da capela sistina"
+   ],
+   "a": {
+    "local": "Vaticano",
+    "arquiteto": "Giovanni dei Dolci",
+    "descrição": "teto pintado por Michelangelo entre 1508 e 1512, com A Criação de Adão"
+   },
+   "t": "capela"
+  },
+  {
+   "n": "Museu do Louvre",
+   "al": [
+    "louvre",
+    "museu do louvre"
+   ],
+   "a": {
+    "local": "Paris, França",
+    "inauguração": "1793",
+    "descrição": "maior museu de arte do mundo, onde está a Mona Lisa"
+   },
+   "t": "museu"
+  },
+  {
+   "n": "Museu do Prado",
+   "al": [
+    "prado"
+   ],
+   "a": {
+    "local": "Madri, Espanha",
+    "inauguração": "1819",
+    "descrição": "principal museu espanhol, com Velázquez e Goya"
+   },
+   "t": "museu"
+  },
+  {
+   "n": "Rio Sena",
+   "al": [
+    "sena",
+    "senna"
+   ],
+   "a": {
+    "local": "França",
+    "comprimento": "777 km",
+    "atravessa": "Paris",
+    "descrição": "rio que corta Paris e deságua no canal da Mancha"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Tâmisa",
+   "al": [
+    "tamisa",
+    "tâmisa",
+    "thames"
+   ],
+   "a": {
+    "local": "Inglaterra",
+    "comprimento": "346 km",
+    "atravessa": "Londres",
+    "descrição": "rio que atravessa Londres, com a Torre de Londres em sua margem"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Tejo",
+   "al": [
+    "tejo"
+   ],
+   "a": {
+    "local": "Espanha e Portugal",
+    "comprimento": "1.007 km",
+    "atravessa": "Lisboa",
+    "descrição": "rio que banha Lisboa e deságua no Atlântico"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Tibre",
+   "al": [
+    "tibre"
+   ],
+   "a": {
+    "local": "Itália",
+    "atravessa": "Roma",
+    "descrição": "rio que atravessa Roma, ligado à fundação da cidade"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Danúbio",
+   "al": [
+    "danubio"
+   ],
+   "a": {
+    "local": "Europa Central e Oriental",
+    "comprimento": "2.850 km",
+    "descrição": "rio que atravessa dez países, de Viena a Budapeste até o mar Negro"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Mississipi",
+   "al": [
+    "mississipi",
+    "mississippi"
+   ],
+   "a": {
+    "local": "Estados Unidos",
+    "comprimento": "3.766 km",
+    "descrição": "principal rio dos Estados Unidos, junto do Missouri"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Ganges",
+   "al": [
+    "ganges"
+   ],
+   "a": {
+    "local": "Índia",
+    "comprimento": "2.525 km",
+    "descrição": "rio sagrado do hinduísmo, que banha Varanasi"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Rio Yangtzé",
+   "al": [
+    "yangtze",
+    "yangtse"
+   ],
+   "a": {
+    "local": "China",
+    "comprimento": "6.300 km",
+    "descrição": "maior rio da Ásia, com a usina de Três Gargantas"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Canal do Panamá",
+   "al": [
+    "canal do panama"
+   ],
+   "a": {
+    "local": "Panamá",
+    "inauguração": "15 de agosto de 1914",
+    "comprimento": "82 km",
+    "liga": "Oceano Atlântico e Oceano Pacífico",
+    "descrição": "canal que liga o Atlântico ao Pacífico e encurtou a rota marítima entre os oceanos"
+   },
+   "t": "canal"
+  },
+  {
+   "n": "Canal de Suez",
+   "al": [
+    "suez"
+   ],
+   "a": {
+    "local": "Egito",
+    "inauguração": "1869",
+    "comprimento": "193 km",
+    "liga": "Mar Mediterrâneo e Mar Vermelho",
+    "descrição": "canal que liga o Mediterrâneo ao mar Vermelho, separando África e Ásia"
+   },
+   "t": "canal"
+  },
+  {
+   "n": "Estreito de Gibraltar",
+   "al": [
+    "gibraltar",
+    "estreito de gibraltar"
+   ],
+   "a": {
+    "local": "entre Espanha e Marrocos",
+    "descrição": "estreito que separa a Europa da África e liga o Atlântico ao Mediterrâneo"
+   },
+   "t": "estreito"
+  },
+  {
+   "n": "Estreito de Bering",
+   "al": [
+    "bering",
+    "estreito de bering"
+   ],
+   "a": {
+    "local": "entre Ásia e América",
+    "descrição": "estreito que separa a Ásia da América e liga o Ártico ao Pacífico"
+   },
+   "t": "estreito"
+  },
+  {
+   "n": "Mar Mediterrâneo",
+   "al": [
+    "mediterraneo",
+    "mar mediterraneo"
+   ],
+   "a": {
+    "local": "entre Europa, África e Ásia",
+    "área": "cerca de 2,5 milhões de km²",
+    "descrição": "mar que separa a Europa da África e banha 21 países"
+   },
+   "t": "mar"
+  },
+  {
+   "n": "Mar Vermelho",
+   "al": [
+    "mar vermelho"
+   ],
+   "a": {
+    "local": "entre África e Ásia",
+    "descrição": "mar alongado ligado ao Mediterrâneo pelo canal de Suez"
+   },
+   "t": "mar"
+  },
+  {
+   "n": "Mar Morto",
+   "al": [
+    "mar morto"
+   ],
+   "a": {
+    "local": "entre Israel e Jordânia",
+    "descrição": "o ponto mais baixo da superfície terrestre e o mais salgado, onde ninguém afunda"
+   },
+   "t": "mar"
+  },
+  {
+   "n": "Linha do Equador",
+   "al": [
+    "linha do equador",
+    "equador geografico"
+   ],
+   "a": {
+    "descrição": "linha imaginária que divide a Terra em hemisférios Norte e Sul, cruzando Brasil, Equador e Quênia"
+   },
+   "t": "linha imaginária"
+  },
+  {
+   "n": "Trópico de Capricórnio",
+   "al": [
+    "capricornio",
+    "tropico de capricornio"
+   ],
+   "a": {
+    "descrição": "paralelo ao sul do Equador que cruza o Brasil perto de São Paulo"
+   },
+   "t": "linha imaginária"
+  },
+  {
+   "n": "Trópico de Câncer",
+   "al": [
+    "cancer",
+    "tropico de cancer"
+   ],
+   "a": {
+    "descrição": "paralelo ao norte do Equador que cruza o México e o Egito"
+   },
+   "t": "linha imaginária"
+  },
+  {
+   "n": "Meridiano de Greenwich",
+   "al": [
+    "greenwich"
+   ],
+   "a": {
+    "descrição": "meridiano de referência, divide a Terra em leste e oeste e marca o fuso zero"
+   },
+   "t": "linha imaginária"
+  },
+  {
+   "n": "Escala de Mohs",
+   "al": [
+    "mohs",
+    "escala de mohs",
+    "dureza dos minerais"
+   ],
+   "a": {
+    "descrição": "escala de dureza dos minerais, de 1 (talco) a 10 (diamante)"
+   },
+   "t": "escala"
+  },
+  {
+   "n": "Escala Richter",
+   "al": [
+    "richter"
+   ],
+   "a": {
+    "descrição": "mede a magnitude dos terremotos de forma logarítmica"
+   },
+   "t": "escala"
+  },
+  {
+   "n": "Escala Beaufort",
+   "al": [
+    "beaufort"
+   ],
+   "a": {
+    "descrição": "mede a intensidade dos ventos em 12 graus"
+   },
+   "t": "escala"
+  },
+  {
+   "n": "Escala Celsius",
+   "al": [
+    "celsius"
+   ],
+   "a": {
+    "descrição": "escala de temperatura em que a água congela a 0 °C e ferve a 100 °C"
+   },
+   "t": "escala"
+  },
+  {
+   "n": "Monte Urais",
+   "al": [
+    "urais",
+    "montes urais"
+   ],
+   "a": {
+    "local": "Rússia",
+    "comprimento": "cerca de 2.500 km",
+    "descrição": "cordilheira que separa a Europa da Ásia"
+   },
+   "t": "cordilheira"
+  },
+  {
+   "n": "Monte Fuji (Japão)",
+   "al": [
+    "fuji san"
+   ],
+   "a": {
+    "local": "Japão",
+    "altura": "3.776 metros",
+    "descrição": "vulcão mais alto do Japão e símbolo do país"
+   },
+   "t": "montanha"
+  },
+  {
+   "n": "Rio Nilo (Egito)",
+   "al": [
+    "nilo"
+   ],
+   "a": {
+    "local": "África",
+    "comprimento": "6.650 km",
+    "atravessa": "Cairo",
+    "descrição": "rio associado à civilização egípcia, que deságua no Mediterrâneo formando o delta"
+   },
+   "t": "rio"
+  },
+  {
+   "n": "Água",
+   "al": [
+    "agua",
+    "formula da agua"
+   ],
+   "a": {
+    "fórmula": "H2O",
+    "descrição": "molécula de dois átomos de hidrogênio e um de oxigênio, ferve a 100 °C ao nível do mar"
+   },
+   "t": "substância"
+  },
+  {
+   "n": "Gás carbônico",
+   "al": [
+    "co2",
+    "dioxido de carbono",
+    "gas carbonico",
+    "gás carbônico"
+   ],
+   "a": {
+    "fórmula": "CO2",
+    "descrição": "dióxido de carbono, absorvido pelas plantas na fotossíntese e emitido na respiração"
+   },
+   "t": "gás"
+  },
+  {
+   "n": "Oxigênio",
+   "al": [
+    "oxigenio"
+   ],
+   "a": {
+    "símbolo": "O",
+    "numero_atomico": "8",
+    "descrição": "gás essencial à respiração, cerca de 21% do ar"
+   },
+   "t": "elemento químico"
+  },
+  {
+   "n": "Nitrogênio",
+   "al": [
+    "nitrogenio",
+    "gas mais abundante no ar"
+   ],
+   "a": {
+    "símbolo": "N",
+    "numero_atomico": "7",
+    "descrição": "gás mais abundante na atmosfera, com cerca de 78% do ar"
+   },
+   "t": "elemento químico"
+  },
+  {
+   "n": "Hidrogênio",
+   "al": [
+    "hidrogenio",
+    "elemento 1"
+   ],
+   "a": {
+    "símbolo": "H",
+    "numero_atomico": "1",
+    "descrição": "elemento mais leve e primeiro da tabela periódica"
+   },
+   "t": "elemento químico"
+  },
+  {
+   "n": "Mercúrio (metal)",
+   "al": [
+    "mercurio metal",
+    "metal liquido"
+   ],
+   "a": {
+    "símbolo": "Hg",
+    "numero_atomico": "80",
+    "descrição": "único metal líquido à temperatura ambiente, usado em termômetros antigos"
+   },
+   "t": "elemento químico"
+  },
+  {
+   "n": "Ouro",
+   "al": [
+    "ouro"
+   ],
+   "a": {
+    "símbolo": "Au",
+    "numero_atomico": "79",
+    "descrição": "metal nobre amarelo, símbolo Au do latim aurum"
+   },
+   "t": "elemento químico"
+  },
+  {
+   "n": "Prata",
+   "al": [
+    "prata"
+   ],
+   "a": {
+    "símbolo": "Ag",
+    "numero_atomico": "47",
+    "descrição": "metal nobre, o melhor condutor de eletricidade"
+   },
+   "t": "elemento químico"
+  },
+  {
+   "n": "Ferro",
+   "al": [
+    "ferro"
+   ],
+   "a": {
+    "símbolo": "Fe",
+    "numero_atomico": "26",
+    "descrição": "metal base do aço, essencial à hemoglobina"
+   },
+   "t": "elemento químico"
+  },
+  {
+   "n": "Oxigênio (gás)",
+   "al": [
+    "o2"
+   ],
+   "a": {
+    "símbolo": "O",
+    "numero_atomico": "8",
+    "descrição": "gás vital para a respiração aeróbica"
+   },
+   "t": "elemento químico"
+  },
+  {
+   "n": "Fotossíntese",
+   "al": [
+    "fotossintese"
+   ],
+   "a": {
+    "descrição": "processo em que plantas usam luz, água e gás carbônico para produzir glicose e oxigênio"
+   },
+   "t": "processo"
+  },
+  {
+   "n": "Elétron",
+   "al": [
+    "eletron"
+   ],
+   "a": {
+    "descrição": "partícula do átomo com carga negativa, descoberta por J. J. Thomson em 1897"
+   },
+   "t": "partícula"
+  },
+  {
+   "n": "Próton",
+   "al": [
+    "proton"
+   ],
+   "a": {
+    "descrição": "partícula do núcleo atômico com carga positiva"
+   },
+   "t": "partícula"
+  },
+  {
+   "n": "Nêutron",
+   "al": [
+    "neutron"
+   ],
+   "a": {
+    "descrição": "partícula do núcleo sem carga elétrica, descoberta por Chadwick em 1932"
+   },
+   "t": "partícula"
+  },
+  {
+   "n": "Ohm",
+   "al": [
+    "ohms"
+   ],
+   "a": {
+    "descrição": "unidade de resistência elétrica no Sistema Internacional"
+   },
+   "t": "unidade"
+  },
+  {
+   "n": "Ampère",
+   "al": [
+    "ampere",
+    "amperes"
+   ],
+   "a": {
+    "descrição": "unidade de corrente elétrica no Sistema Internacional"
+   },
+   "t": "unidade"
+  },
+  {
+   "n": "Volt",
+   "al": [
+    "volts"
+   ],
+   "a": {
+    "descrição": "unidade de tensão elétrica, o volt"
+   },
+   "t": "unidade"
+  },
+  {
+   "n": "Watt",
+   "al": [
+    "watts"
+   ],
+   "a": {
+    "descrição": "unidade de potência no Sistema Internacional"
+   },
+   "t": "unidade"
+  },
+  {
+   "n": "Joule",
+   "al": [
+    "joules"
+   ],
+   "a": {
+    "descrição": "unidade de energia no Sistema Internacional"
+   },
+   "t": "unidade"
+  },
+  {
+   "n": "Newton (unidade)",
+   "al": [
+    "newton unidade"
+   ],
+   "a": {
+    "descrição": "unidade de força no Sistema Internacional"
+   },
+   "t": "unidade"
+  },
+  {
+   "n": "Barômetro",
+   "al": [
+    "barometro"
+   ],
+   "a": {
+    "descrição": "instrumento que mede a pressão atmosférica, inventado por Torricelli em 1643"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Termômetro",
+   "al": [
+    "termometro"
+   ],
+   "a": {
+    "descrição": "instrumento que mede a temperatura"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Higrômetro",
+   "al": [
+    "higrometro"
+   ],
+   "a": {
+    "descrição": "instrumento que mede a umidade do ar"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Bússola (instrumento)",
+   "al": [
+    "bussola"
+   ],
+   "a": {
+    "descrição": "aponta o norte magnético e orienta navegadores"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Microscópio (instrumento)",
+   "al": [
+    "microscopio"
+   ],
+   "a": {
+    "descrição": "amplia objetos minúsculos para observação"
+   },
+   "t": "instrumento"
+  },
+  {
+   "n": "Zeus",
+   "al": [
+    "zeus"
+   ],
+   "a": {
+    "mitologia": "grega",
+    "descrição": "deus do céu e do trovão, senhor do Olimpo"
+   },
+   "t": "deus"
+  },
+  {
+   "n": "Poseidon",
+   "al": [
+    "poseidon",
+    "netuno"
+   ],
+   "a": {
+    "mitologia": "grega",
+    "descrição": "deus dos mares e dos terremotos, irmão de Zeus"
+   },
+   "t": "deus"
+  },
+  {
+   "n": "Atena",
+   "al": [
+    "atena",
+    "minerva"
+   ],
+   "a": {
+    "mitologia": "grega",
+    "descrição": "deusa da sabedoria e da guerra estratégica, nasceu da cabeça de Zeus"
+   },
+   "t": "deusa"
+  },
+  {
+   "n": "Afrodite",
+   "al": [
+    "afrodite",
+    "venus deusa"
+   ],
+   "a": {
+    "mitologia": "grega",
+    "descrição": "deusa do amor e da beleza, equivalente a Vênus"
+   },
+   "t": "deusa"
+  },
+  {
+   "n": "Apolo",
+   "al": [
+    "apolo"
+   ],
+   "a": {
+    "mitologia": "grega",
+    "descrição": "deus do sol, da música e da profecia"
+   },
+   "t": "deus"
+  },
+  {
+   "n": "Hércules",
+   "al": [
+    "hercules"
+   ],
+   "a": {
+    "mitologia": "grega",
+    "descrição": "herói dos doze trabalhos, filho de Zeus"
+   },
+   "t": "herói"
+  },
+  {
+   "n": "Odin",
+   "al": [
+    "odin"
+   ],
+   "a": {
+    "mitologia": "nórdica",
+    "descrição": "pai de todos, deus da sabedoria e da guerra na mitologia nórdica"
+   },
+   "t": "deus"
+  },
+  {
+   "n": "Thor",
+   "al": [
+    "thor"
+   ],
+   "a": {
+    "mitologia": "nórdica",
+    "descrição": "deus do trovão, dono do martelo Mjolnir"
+   },
+   "t": "deus"
+  },
+  {
+   "n": "Exu",
+   "al": [
+    "exu"
+   ],
+   "a": {
+    "mitologia": "afro-brasileira",
+    "descrição": "orixá mensageiro e guardião dos caminhos"
+   },
+   "t": "orixá"
+  },
+  {
+   "n": "Iemanjá",
+   "al": [
+    "iemanja"
+   ],
+   "a": {
+    "mitologia": "afro-brasileira",
+    "descrição": "orixá das águas salgadas, rainha do mar"
+   },
+   "t": "orixá"
+  },
+  {
+   "n": "Brasília",
+   "al": [
+    "brasilia"
+   ],
+   "a": {
+    "capital de": "Brasil",
+    "inauguração": "21 de abril de 1960",
+    "população": "cerca de 3 milhões de habitantes",
+    "descrição": "capital federal planejada por Lúcio Costa e Oscar Niemeyer, Patrimônio da Humanidade"
+   },
+   "t": "cidade"
+  },
+  {
+   "n": "Salvador",
+   "al": [
+    "salvador"
+   ],
+   "a": {
+    "capital de": "Bahia",
+    "fundação": "29 de março de 1549",
+    "descrição": "primeira capital do Brasil, fundada por Tomé de Sousa, conhecida pela cultura afro-brasileira"
+   },
+   "t": "cidade"
+  },
+  {
+   "n": "Rio de Janeiro",
+   "al": [
+    "rio de janeiro",
+    "cidade maravilhosa"
+   ],
+   "a": {
+    "capital de": "Rio de Janeiro",
+    "fundação": "1 de março de 1565",
+    "descrição": "cidade maravilhosa, capital do Brasil de 1763 a 1960, com o Cristo Redentor e o Pão de Açúcar"
+   },
+   "t": "cidade"
+  },
+  {
+   "n": "São Paulo (cidade)",
+   "al": [
+    "sao paulo cidade"
+   ],
+   "a": {
+    "capital de": "São Paulo",
+    "fundação": "25 de janeiro de 1554",
+    "população": "cerca de 11 milhões de habitantes",
+    "descrição": "maior cidade do Brasil e a mais populosa da América do Sul"
+   },
+   "t": "cidade"
+  },
+  {
+   "n": "Pão de Açúcar",
+   "al": [
+    "pao de acucar"
+   ],
+   "a": {
+    "local": "Rio de Janeiro",
+    "altura": "396 metros",
+    "descrição": "morro granítico acessado por bondinho desde 1912"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Pelourinho",
+   "al": [
+    "pelourinho"
+   ],
+   "a": {
+    "local": "Salvador, Bahia",
+    "descrição": "centro histórico colonial, Patrimônio Mundial da UNESCO"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Fernando de Noronha",
+   "al": [
+    "fernando de noronha"
+   ],
+   "a": {
+    "local": "Pernambuco",
+    "descrição": "arquipélago de 21 ilhas, Patrimônio Natural da Humanidade"
+   },
+   "t": "arquipélago"
+  },
+  {
+   "n": "Cataratas do Iguaçu (Brasil)",
+   "al": [
+    "iguacu parana"
+   ],
+   "a": {
+    "local": "Paraná",
+    "descrição": "275 quedas no rio Iguaçu, Patrimônio Natural da Humanidade"
+   },
+   "t": "queda"
+  },
+  {
+   "n": "Pantanal (Brasil)",
+   "al": [
+    "pantanal brasileiro"
+   ],
+   "a": {
+    "local": "Mato Grosso e Mato Grosso do Sul",
+    "descrição": "maior planície alagável do planeta, com jacarés, capivaras e araras"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Capivara",
+   "al": [
+    "capivara"
+   ],
+   "a": {
+    "descrição": "maior roedor do mundo, comum nas margens de rios brasileiros"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Arara",
+   "al": [
+    "arara"
+   ],
+   "a": {
+    "descrição": "ave colorida da Amazônia e do Pantanal, ameaçada pelo tráfico"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Tucano",
+   "al": [
+    "tucano"
+   ],
+   "a": {
+    "descrição": "ave de bico grande e colorido das florestas tropicais"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Real",
+   "al": [
+    "real brasileiro",
+    "moeda do brasil"
+   ],
+   "a": {
+    "descrição": "moeda oficial do Brasil desde 1994, com o Plano Real"
+   },
+   "t": "moeda"
+  },
+  {
+   "n": "Cruzeiro",
+   "al": [
+    "cruzeiro moeda"
+   ],
+   "a": {
+    "descrição": "moeda brasileira usada antes do real, em várias versões"
+   },
+   "t": "moeda"
+  },
+  {
+   "n": "Ordem e Progresso",
+   "al": [
+    "ordem e progresso"
+   ],
+   "a": {
+    "descrição": "lema da bandeira do Brasil, inspirado no positivismo de Auguste Comte"
+   },
+   "t": "lema"
+  },
+  {
+   "n": "Hino Nacional",
+   "al": [
+    "hino nacional"
+   ],
+   "a": {
+    "autor": "letra de Joaquim Osório Duque-Estrada e música de Francisco Manuel da Silva",
+    "descrição": "hino oficial do Brasil, com letra de 1909"
+   },
+   "t": "hino"
+  },
+  {
+   "n": "Bandeira do Brasil",
+   "al": [
+    "bandeira do brasil"
+   ],
+   "a": {
+    "descrição": "verde, amarela, azul e branca, com 27 estrelas que representam os estados e o DF"
+   },
+   "t": "símbolo"
+  },
+  {
+   "n": "Tenochtitlan",
+   "al": [
+    "tenochtitlan"
+   ],
+   "a": {
+    "povo": "astecas (mexicas)",
+    "fundação": "1325",
+    "local": "lago Texcoco, atual Cidade do México",
+    "descrição": "capital do império asteca, fundada pelos mexicas em 1325 e destruída por Cortés em 1521"
+   },
+   "t": "cidade antiga"
+  },
+  {
+   "n": "Astecas",
+   "al": [
+    "asteca",
+    "mexicas",
+    "mexica"
+   ],
+   "a": {
+    "povo": "astecas",
+    "local": "México central",
+    "descrição": "civilização mesoamericana que fundou Tenochtitlan em 1325 e foi derrotada por Hernán Cortés em 1521"
+   },
+   "t": "civilização"
+  },
+  {
+   "n": "Incas",
+   "al": [
+    "inca",
+    "império inca"
+   ],
+   "a": {
+    "local": "Andes, América do Sul",
+    "descrição": "civilização andina que construiu Machu Picchu no século XV, com capital em Cusco"
+   },
+   "t": "civilização"
+  },
+  {
+   "n": "Machu Picchu (civilização)",
+   "al": [
+    "machu picchu inca"
+   ],
+   "a": {
+    "povo": "incas",
+    "local": "Peru",
+    "descrição": "cidade inca do século XV, redescoberta por Hiram Bingham em 1911"
+   },
+   "t": "sítio arqueológico"
+  },
+  {
+   "n": "Maias",
+   "al": [
+    "maia",
+    "império maia"
+   ],
+   "a": {
+    "local": "Mesoamérica",
+    "descrição": "civilização que desenvolveu escrita e astronomia, com cidades como Tikal e Chichén Itzá"
+   },
+   "t": "civilização"
+  },
+  {
+   "n": "Marie Curie (primeira Nobel)",
+   "al": [
+    "primeira mulher a receber um premio nobel",
+    "primeira mulher a ganhar um nobel",
+    "primeira mulher nobel"
+   ],
+   "a": {
+    "descrição": "Marie Curie foi a primeira mulher a ganhar um Prêmio Nobel, em 1903 (Física), e a única pessoa com dois Nobéis em áreas diferentes"
+   },
+   "t": "feito"
+  },
+  {
+   "n": "Primeiro voo espacial",
+   "al": [
+    "primeira pessoa a viajar ao espaco",
+    "primeiro homem no espaco",
+    "primeiro ser humano no espaco"
+   ],
+   "a": {
+    "data": "12 de abril de 1961",
+    "descrição": "Yuri Gagarin foi o primeiro ser humano a viajar ao espaço, a bordo da Vostok 1"
+   },
+   "t": "feito"
+  },
+  {
+   "n": "Primeiro pouso na Lua",
+   "al": [
+    "primeira pessoa a pisar na lua",
+    "primeiro homem a pisar na lua"
+   ],
+   "a": {
+    "data": "20 de julho de 1969",
+    "descrição": "Neil Armstrong foi a primeira pessoa a pisar na Lua, na missão Apollo 11"
+   },
+   "t": "feito"
+  }
+ ]
+}

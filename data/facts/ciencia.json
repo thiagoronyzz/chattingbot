@@ -1,0 +1,2420 @@
+{
+ "categoria": "ciencia",
+ "entidades": [
+  {
+   "n": "Hidrogênio",
+   "t": "elemento químico",
+   "al": [
+    "hidrogênio"
+   ],
+   "a": {
+    "simbolo": "H",
+    "numero_atomico": "1",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Hélio",
+   "t": "elemento químico",
+   "al": [
+    "hélio"
+   ],
+   "a": {
+    "simbolo": "He",
+    "numero_atomico": "2",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Lítio",
+   "t": "elemento químico",
+   "al": [
+    "lítio"
+   ],
+   "a": {
+    "simbolo": "Li",
+    "numero_atomico": "3",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Berílio",
+   "t": "elemento químico",
+   "al": [
+    "berílio"
+   ],
+   "a": {
+    "simbolo": "Be",
+    "numero_atomico": "4",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Boro",
+   "t": "elemento químico",
+   "al": [
+    "boro"
+   ],
+   "a": {
+    "simbolo": "B",
+    "numero_atomico": "5",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Carbono",
+   "t": "elemento químico",
+   "al": [
+    "carbono"
+   ],
+   "a": {
+    "simbolo": "C",
+    "numero_atomico": "6",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Nitrogênio",
+   "t": "elemento químico",
+   "al": [
+    "nitrogênio"
+   ],
+   "a": {
+    "simbolo": "N",
+    "numero_atomico": "7",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Oxigênio",
+   "t": "elemento químico",
+   "al": [
+    "oxigênio"
+   ],
+   "a": {
+    "simbolo": "O",
+    "numero_atomico": "8",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Flúor",
+   "t": "elemento químico",
+   "al": [
+    "flúor"
+   ],
+   "a": {
+    "simbolo": "F",
+    "numero_atomico": "9",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Neônio",
+   "t": "elemento químico",
+   "al": [
+    "neônio"
+   ],
+   "a": {
+    "simbolo": "Ne",
+    "numero_atomico": "10",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Sódio",
+   "t": "elemento químico",
+   "al": [
+    "sódio"
+   ],
+   "a": {
+    "simbolo": "Na",
+    "numero_atomico": "11",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Magnésio",
+   "t": "elemento químico",
+   "al": [
+    "magnésio"
+   ],
+   "a": {
+    "simbolo": "Mg",
+    "numero_atomico": "12",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Alumínio",
+   "t": "elemento químico",
+   "al": [
+    "alumínio"
+   ],
+   "a": {
+    "simbolo": "Al",
+    "numero_atomico": "13",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Silício",
+   "t": "elemento químico",
+   "al": [
+    "silício"
+   ],
+   "a": {
+    "simbolo": "Si",
+    "numero_atomico": "14",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Fósforo",
+   "t": "elemento químico",
+   "al": [
+    "fósforo"
+   ],
+   "a": {
+    "simbolo": "P",
+    "numero_atomico": "15",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Enxofre",
+   "t": "elemento químico",
+   "al": [
+    "enxofre"
+   ],
+   "a": {
+    "simbolo": "S",
+    "numero_atomico": "16",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Cloro",
+   "t": "elemento químico",
+   "al": [
+    "cloro"
+   ],
+   "a": {
+    "simbolo": "Cl",
+    "numero_atomico": "17",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Argônio",
+   "t": "elemento químico",
+   "al": [
+    "argônio"
+   ],
+   "a": {
+    "simbolo": "Ar",
+    "numero_atomico": "18",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Potássio",
+   "t": "elemento químico",
+   "al": [
+    "potássio"
+   ],
+   "a": {
+    "simbolo": "K",
+    "numero_atomico": "19",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Cálcio",
+   "t": "elemento químico",
+   "al": [
+    "cálcio"
+   ],
+   "a": {
+    "simbolo": "Ca",
+    "numero_atomico": "20",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Escândio",
+   "t": "elemento químico",
+   "al": [
+    "escândio"
+   ],
+   "a": {
+    "simbolo": "Sc",
+    "numero_atomico": "21",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Titânio",
+   "t": "elemento químico",
+   "al": [
+    "titânio"
+   ],
+   "a": {
+    "simbolo": "Ti",
+    "numero_atomico": "22",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Vanádio",
+   "t": "elemento químico",
+   "al": [
+    "vanádio"
+   ],
+   "a": {
+    "simbolo": "V",
+    "numero_atomico": "23",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Cromo",
+   "t": "elemento químico",
+   "al": [
+    "cromo"
+   ],
+   "a": {
+    "simbolo": "Cr",
+    "numero_atomico": "24",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Manganês",
+   "t": "elemento químico",
+   "al": [
+    "manganês"
+   ],
+   "a": {
+    "simbolo": "Mn",
+    "numero_atomico": "25",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Ferro",
+   "t": "elemento químico",
+   "al": [
+    "ferro"
+   ],
+   "a": {
+    "simbolo": "Fe",
+    "numero_atomico": "26",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Cobalto",
+   "t": "elemento químico",
+   "al": [
+    "cobalto"
+   ],
+   "a": {
+    "simbolo": "Co",
+    "numero_atomico": "27",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Níquel",
+   "t": "elemento químico",
+   "al": [
+    "níquel"
+   ],
+   "a": {
+    "simbolo": "Ni",
+    "numero_atomico": "28",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Cobre",
+   "t": "elemento químico",
+   "al": [
+    "cobre"
+   ],
+   "a": {
+    "simbolo": "Cu",
+    "numero_atomico": "29",
+    "tabela": "tabela periódica",
+    "descrição": "metal mais usado na fabricação de fios elétricos, por ser ótimo condutor de corrente elétrica"
+   }
+  },
+  {
+   "n": "Zinco",
+   "t": "elemento químico",
+   "al": [
+    "zinco"
+   ],
+   "a": {
+    "simbolo": "Zn",
+    "numero_atomico": "30",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Gálio",
+   "t": "elemento químico",
+   "al": [
+    "gálio"
+   ],
+   "a": {
+    "simbolo": "Ga",
+    "numero_atomico": "31",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Germânio",
+   "t": "elemento químico",
+   "al": [
+    "germânio"
+   ],
+   "a": {
+    "simbolo": "Ge",
+    "numero_atomico": "32",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Arsênio",
+   "t": "elemento químico",
+   "al": [
+    "arsênio"
+   ],
+   "a": {
+    "simbolo": "As",
+    "numero_atomico": "33",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Selênio",
+   "t": "elemento químico",
+   "al": [
+    "selênio"
+   ],
+   "a": {
+    "simbolo": "Se",
+    "numero_atomico": "34",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Bromo",
+   "t": "elemento químico",
+   "al": [
+    "bromo"
+   ],
+   "a": {
+    "simbolo": "Br",
+    "numero_atomico": "35",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Criptônio",
+   "t": "elemento químico",
+   "al": [
+    "criptônio"
+   ],
+   "a": {
+    "simbolo": "Kr",
+    "numero_atomico": "36",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Rubídio",
+   "t": "elemento químico",
+   "al": [
+    "rubídio"
+   ],
+   "a": {
+    "simbolo": "Rb",
+    "numero_atomico": "37",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Estrôncio",
+   "t": "elemento químico",
+   "al": [
+    "estrôncio"
+   ],
+   "a": {
+    "simbolo": "Sr",
+    "numero_atomico": "38",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Ítrio",
+   "t": "elemento químico",
+   "al": [
+    "ítrio"
+   ],
+   "a": {
+    "simbolo": "Y",
+    "numero_atomico": "39",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Zircônio",
+   "t": "elemento químico",
+   "al": [
+    "zircônio"
+   ],
+   "a": {
+    "simbolo": "Zr",
+    "numero_atomico": "40",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Nióbio",
+   "t": "elemento químico",
+   "al": [
+    "nióbio"
+   ],
+   "a": {
+    "simbolo": "Nb",
+    "numero_atomico": "41",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Molibdênio",
+   "t": "elemento químico",
+   "al": [
+    "molibdênio"
+   ],
+   "a": {
+    "simbolo": "Mo",
+    "numero_atomico": "42",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Tecnécio",
+   "t": "elemento químico",
+   "al": [
+    "tecnécio"
+   ],
+   "a": {
+    "simbolo": "Tc",
+    "numero_atomico": "43",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Rutênio",
+   "t": "elemento químico",
+   "al": [
+    "rutênio"
+   ],
+   "a": {
+    "simbolo": "Ru",
+    "numero_atomico": "44",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Ródio",
+   "t": "elemento químico",
+   "al": [
+    "ródio"
+   ],
+   "a": {
+    "simbolo": "Rh",
+    "numero_atomico": "45",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Paládio",
+   "t": "elemento químico",
+   "al": [
+    "paládio"
+   ],
+   "a": {
+    "simbolo": "Pd",
+    "numero_atomico": "46",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Prata",
+   "t": "elemento químico",
+   "al": [
+    "prata"
+   ],
+   "a": {
+    "simbolo": "Ag",
+    "numero_atomico": "47",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Cádmio",
+   "t": "elemento químico",
+   "al": [
+    "cádmio"
+   ],
+   "a": {
+    "simbolo": "Cd",
+    "numero_atomico": "48",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Índio",
+   "t": "elemento químico",
+   "al": [
+    "índio"
+   ],
+   "a": {
+    "simbolo": "In",
+    "numero_atomico": "49",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Estanho",
+   "t": "elemento químico",
+   "al": [
+    "estanho"
+   ],
+   "a": {
+    "simbolo": "Sn",
+    "numero_atomico": "50",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Antimônio",
+   "t": "elemento químico",
+   "al": [
+    "antimônio"
+   ],
+   "a": {
+    "simbolo": "Sb",
+    "numero_atomico": "51",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Telúrio",
+   "t": "elemento químico",
+   "al": [
+    "telúrio"
+   ],
+   "a": {
+    "simbolo": "Te",
+    "numero_atomico": "52",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Iodo",
+   "t": "elemento químico",
+   "al": [
+    "iodo"
+   ],
+   "a": {
+    "simbolo": "I",
+    "numero_atomico": "53",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Xenônio",
+   "t": "elemento químico",
+   "al": [
+    "xenônio"
+   ],
+   "a": {
+    "simbolo": "Xe",
+    "numero_atomico": "54",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Césio",
+   "t": "elemento químico",
+   "al": [
+    "césio"
+   ],
+   "a": {
+    "simbolo": "Cs",
+    "numero_atomico": "55",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Bário",
+   "t": "elemento químico",
+   "al": [
+    "bário"
+   ],
+   "a": {
+    "simbolo": "Ba",
+    "numero_atomico": "56",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Lantânio",
+   "t": "elemento químico",
+   "al": [
+    "lantânio"
+   ],
+   "a": {
+    "simbolo": "La",
+    "numero_atomico": "57",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Cério",
+   "t": "elemento químico",
+   "al": [
+    "cério"
+   ],
+   "a": {
+    "simbolo": "Ce",
+    "numero_atomico": "58",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Praseodímio",
+   "t": "elemento químico",
+   "al": [
+    "praseodímio"
+   ],
+   "a": {
+    "simbolo": "Pr",
+    "numero_atomico": "59",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Neodímio",
+   "t": "elemento químico",
+   "al": [
+    "neodímio"
+   ],
+   "a": {
+    "simbolo": "Nd",
+    "numero_atomico": "60",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Promécio",
+   "t": "elemento químico",
+   "al": [
+    "promécio"
+   ],
+   "a": {
+    "simbolo": "Pm",
+    "numero_atomico": "61",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Samário",
+   "t": "elemento químico",
+   "al": [
+    "samário"
+   ],
+   "a": {
+    "simbolo": "Sm",
+    "numero_atomico": "62",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Európio",
+   "t": "elemento químico",
+   "al": [
+    "európio"
+   ],
+   "a": {
+    "simbolo": "Eu",
+    "numero_atomico": "63",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Gadolínio",
+   "t": "elemento químico",
+   "al": [
+    "gadolínio"
+   ],
+   "a": {
+    "simbolo": "Gd",
+    "numero_atomico": "64",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Térbio",
+   "t": "elemento químico",
+   "al": [
+    "térbio"
+   ],
+   "a": {
+    "simbolo": "Tb",
+    "numero_atomico": "65",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Disprósio",
+   "t": "elemento químico",
+   "al": [
+    "disprósio"
+   ],
+   "a": {
+    "simbolo": "Dy",
+    "numero_atomico": "66",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Hólmio",
+   "t": "elemento químico",
+   "al": [
+    "hólmio"
+   ],
+   "a": {
+    "simbolo": "Ho",
+    "numero_atomico": "67",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Érbio",
+   "t": "elemento químico",
+   "al": [
+    "érbio"
+   ],
+   "a": {
+    "simbolo": "Er",
+    "numero_atomico": "68",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Túlio",
+   "t": "elemento químico",
+   "al": [
+    "túlio"
+   ],
+   "a": {
+    "simbolo": "Tm",
+    "numero_atomico": "69",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Itérbio",
+   "t": "elemento químico",
+   "al": [
+    "itérbio"
+   ],
+   "a": {
+    "simbolo": "Yb",
+    "numero_atomico": "70",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Lutécio",
+   "t": "elemento químico",
+   "al": [
+    "lutécio"
+   ],
+   "a": {
+    "simbolo": "Lu",
+    "numero_atomico": "71",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Háfnio",
+   "t": "elemento químico",
+   "al": [
+    "háfnio"
+   ],
+   "a": {
+    "simbolo": "Hf",
+    "numero_atomico": "72",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Tântalo",
+   "t": "elemento químico",
+   "al": [
+    "tântalo"
+   ],
+   "a": {
+    "simbolo": "Ta",
+    "numero_atomico": "73",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Tungstênio",
+   "t": "elemento químico",
+   "al": [
+    "tungstênio"
+   ],
+   "a": {
+    "simbolo": "W",
+    "numero_atomico": "74",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Rênio",
+   "t": "elemento químico",
+   "al": [
+    "rênio"
+   ],
+   "a": {
+    "simbolo": "Re",
+    "numero_atomico": "75",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Ósmio",
+   "t": "elemento químico",
+   "al": [
+    "ósmio"
+   ],
+   "a": {
+    "simbolo": "Os",
+    "numero_atomico": "76",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Irídio",
+   "t": "elemento químico",
+   "al": [
+    "irídio"
+   ],
+   "a": {
+    "simbolo": "Ir",
+    "numero_atomico": "77",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Platina",
+   "t": "elemento químico",
+   "al": [
+    "platina"
+   ],
+   "a": {
+    "simbolo": "Pt",
+    "numero_atomico": "78",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Ouro",
+   "t": "elemento químico",
+   "al": [
+    "ouro"
+   ],
+   "a": {
+    "simbolo": "Au",
+    "numero_atomico": "79",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Mercúrio",
+   "t": "elemento químico",
+   "al": [
+    "mercúrio"
+   ],
+   "a": {
+    "simbolo": "Hg",
+    "numero_atomico": "80",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Tálio",
+   "t": "elemento químico",
+   "al": [
+    "tálio"
+   ],
+   "a": {
+    "simbolo": "Tl",
+    "numero_atomico": "81",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Chumbo",
+   "t": "elemento químico",
+   "al": [
+    "chumbo"
+   ],
+   "a": {
+    "simbolo": "Pb",
+    "numero_atomico": "82",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Bismuto",
+   "t": "elemento químico",
+   "al": [
+    "bismuto"
+   ],
+   "a": {
+    "simbolo": "Bi",
+    "numero_atomico": "83",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Polônio",
+   "t": "elemento químico",
+   "al": [
+    "polônio"
+   ],
+   "a": {
+    "simbolo": "Po",
+    "numero_atomico": "84",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Astato",
+   "t": "elemento químico",
+   "al": [
+    "astato"
+   ],
+   "a": {
+    "simbolo": "At",
+    "numero_atomico": "85",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Radônio",
+   "t": "elemento químico",
+   "al": [
+    "radônio"
+   ],
+   "a": {
+    "simbolo": "Rn",
+    "numero_atomico": "86",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Frâncio",
+   "t": "elemento químico",
+   "al": [
+    "frâncio"
+   ],
+   "a": {
+    "simbolo": "Fr",
+    "numero_atomico": "87",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Rádio",
+   "t": "elemento químico",
+   "al": [
+    "rádio"
+   ],
+   "a": {
+    "simbolo": "Ra",
+    "numero_atomico": "88",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Actínio",
+   "t": "elemento químico",
+   "al": [
+    "actínio"
+   ],
+   "a": {
+    "simbolo": "Ac",
+    "numero_atomico": "89",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Tório",
+   "t": "elemento químico",
+   "al": [
+    "tório"
+   ],
+   "a": {
+    "simbolo": "Th",
+    "numero_atomico": "90",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Protactínio",
+   "t": "elemento químico",
+   "al": [
+    "protactínio"
+   ],
+   "a": {
+    "simbolo": "Pa",
+    "numero_atomico": "91",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Urânio",
+   "t": "elemento químico",
+   "al": [
+    "urânio"
+   ],
+   "a": {
+    "simbolo": "U",
+    "numero_atomico": "92",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Netúnio",
+   "t": "elemento químico",
+   "al": [
+    "netúnio"
+   ],
+   "a": {
+    "simbolo": "Np",
+    "numero_atomico": "93",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Plutônio",
+   "t": "elemento químico",
+   "al": [
+    "plutônio"
+   ],
+   "a": {
+    "simbolo": "Pu",
+    "numero_atomico": "94",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Amerício",
+   "t": "elemento químico",
+   "al": [
+    "amerício"
+   ],
+   "a": {
+    "simbolo": "Am",
+    "numero_atomico": "95",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Cúrio",
+   "t": "elemento químico",
+   "al": [
+    "cúrio"
+   ],
+   "a": {
+    "simbolo": "Cm",
+    "numero_atomico": "96",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Berquélio",
+   "t": "elemento químico",
+   "al": [
+    "berquélio"
+   ],
+   "a": {
+    "simbolo": "Bk",
+    "numero_atomico": "97",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Califórnio",
+   "t": "elemento químico",
+   "al": [
+    "califórnio"
+   ],
+   "a": {
+    "simbolo": "Cf",
+    "numero_atomico": "98",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Einstênio",
+   "t": "elemento químico",
+   "al": [
+    "einstênio"
+   ],
+   "a": {
+    "simbolo": "Es",
+    "numero_atomico": "99",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Férmio",
+   "t": "elemento químico",
+   "al": [
+    "férmio"
+   ],
+   "a": {
+    "simbolo": "Fm",
+    "numero_atomico": "100",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Mendelévio",
+   "t": "elemento químico",
+   "al": [
+    "mendelévio"
+   ],
+   "a": {
+    "simbolo": "Md",
+    "numero_atomico": "101",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Nobélio",
+   "t": "elemento químico",
+   "al": [
+    "nobélio"
+   ],
+   "a": {
+    "simbolo": "No",
+    "numero_atomico": "102",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Laurêncio",
+   "t": "elemento químico",
+   "al": [
+    "laurêncio"
+   ],
+   "a": {
+    "simbolo": "Lr",
+    "numero_atomico": "103",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Rutherfórdio",
+   "t": "elemento químico",
+   "al": [
+    "rutherfórdio"
+   ],
+   "a": {
+    "simbolo": "Rf",
+    "numero_atomico": "104",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Dúbnio",
+   "t": "elemento químico",
+   "al": [
+    "dúbnio"
+   ],
+   "a": {
+    "simbolo": "Db",
+    "numero_atomico": "105",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Seabórgio",
+   "t": "elemento químico",
+   "al": [
+    "seabórgio"
+   ],
+   "a": {
+    "simbolo": "Sg",
+    "numero_atomico": "106",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Bóhrio",
+   "t": "elemento químico",
+   "al": [
+    "bóhrio"
+   ],
+   "a": {
+    "simbolo": "Bh",
+    "numero_atomico": "107",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Hássio",
+   "t": "elemento químico",
+   "al": [
+    "hássio"
+   ],
+   "a": {
+    "simbolo": "Hs",
+    "numero_atomico": "108",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Meitnério",
+   "t": "elemento químico",
+   "al": [
+    "meitnério"
+   ],
+   "a": {
+    "simbolo": "Mt",
+    "numero_atomico": "109",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Darmstádtio",
+   "t": "elemento químico",
+   "al": [
+    "darmstádtio"
+   ],
+   "a": {
+    "simbolo": "Ds",
+    "numero_atomico": "110",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Roentgênio",
+   "t": "elemento químico",
+   "al": [
+    "roentgênio"
+   ],
+   "a": {
+    "simbolo": "Rg",
+    "numero_atomico": "111",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Copernício",
+   "t": "elemento químico",
+   "al": [
+    "copernício"
+   ],
+   "a": {
+    "simbolo": "Cn",
+    "numero_atomico": "112",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Nihônio",
+   "t": "elemento químico",
+   "al": [
+    "nihônio"
+   ],
+   "a": {
+    "simbolo": "Nh",
+    "numero_atomico": "113",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Fleróvio",
+   "t": "elemento químico",
+   "al": [
+    "fleróvio"
+   ],
+   "a": {
+    "simbolo": "Fl",
+    "numero_atomico": "114",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Moscóvio",
+   "t": "elemento químico",
+   "al": [
+    "moscóvio"
+   ],
+   "a": {
+    "simbolo": "Mc",
+    "numero_atomico": "115",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Livermório",
+   "t": "elemento químico",
+   "al": [
+    "livermório"
+   ],
+   "a": {
+    "simbolo": "Lv",
+    "numero_atomico": "116",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Tennesso",
+   "t": "elemento químico",
+   "al": [
+    "tennesso"
+   ],
+   "a": {
+    "simbolo": "Ts",
+    "numero_atomico": "117",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Oganessônio",
+   "t": "elemento químico",
+   "al": [
+    "oganessônio"
+   ],
+   "a": {
+    "simbolo": "Og",
+    "numero_atomico": "118",
+    "tabela": "tabela periódica"
+   }
+  },
+  {
+   "n": "Lei da gravitação universal",
+   "al": [
+    "gravidade",
+    "lei da gravidade",
+    "gravitação universal",
+    "teoria da gravitação universal",
+    "teoria da gravidade"
+   ],
+   "a": {
+    "autor": "Isaac Newton",
+    "ano": "1687",
+    "descrição": "descrita na obra Principia, explica a queda dos corpos e as órbitas planetárias"
+   },
+   "t": "lei"
+  },
+  {
+   "n": "Teoria da relatividade",
+   "al": [
+    "relatividade",
+    "relatividade geral"
+   ],
+   "a": {
+    "autor": "Albert Einstein",
+    "ano": "1905 (restrita) e 1915 (geral)",
+    "descrição": "revolucionou a noção de espaço, tempo e gravidade"
+   },
+   "t": "teoria"
+  },
+  {
+   "n": "Evolução das espécies",
+   "al": [
+    "evolução",
+    "darwinismo",
+    "seleção natural"
+   ],
+   "a": {
+    "autor": "Charles Darwin",
+    "ano": "1859",
+    "descrição": "apresentada em A Origem das Espécies, com seleção natural"
+   },
+   "t": "teoria"
+  },
+  {
+   "n": "Penicilina",
+   "al": [
+    "penicilina",
+    "antibiótico"
+   ],
+   "a": {
+    "autor": "Alexander Fleming",
+    "ano": "1928",
+    "descrição": "primeiro antibiótico, base da medicina moderna"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Vacina",
+   "al": [
+    "vacina",
+    "vacinação"
+   ],
+   "a": {
+    "autor": "Edward Jenner",
+    "ano": "1796",
+    "descrição": "primeira vacinação contra a varíola, com o vírus da varíola bovina"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Estrutura do DNA",
+   "al": [
+    "dna",
+    "dupla hélice"
+   ],
+   "a": {
+    "autor": "James Watson, Francis Crick, Rosalind Franklin e Maurice Wilkins",
+    "ano": "1953",
+    "descrição": "dupla hélice com pares de bases adenina-timina e citosina-guanina"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Tabela periódica",
+   "al": [
+    "tabela periódica",
+    "tabela periodica"
+   ],
+   "a": {
+    "autor": "Dmitri Mendeleiev",
+    "ano": "1869",
+    "descrição": "organização dos elementos por massa e propriedades, prevendo elementos ainda desconhecidos"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Radioatividade",
+   "al": [
+    "radioatividade",
+    "polônio",
+    "rádio"
+   ],
+   "a": {
+    "autor": "Henri Becquerel, Marie Curie e Pierre Curie",
+    "ano": "1896 a 1898",
+    "descrição": "emissão espontânea de radiação por núcleos instáveis; Marie Curie isolou o polônio e o rádio"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Fissão nuclear",
+   "al": [
+    "fissão nuclear",
+    "fissao nuclear"
+   ],
+   "a": {
+    "autor": "Otto Hahn e Lise Meitner",
+    "ano": "1938",
+    "descrição": "divisão do núcleo atômico, base da energia nuclear"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Teoria do Big Bang",
+   "al": [
+    "big bang",
+    "grande explosão"
+   ],
+   "a": {
+    "autor": "Georges Lemaître (1927) e Edwin Hubble (1929)",
+    "ano": "1927 a 1929",
+    "descrição": "expansão do universo a partir de um estado denso e quente"
+   },
+   "t": "teoria"
+  },
+  {
+   "n": "Buraco negro",
+   "al": [
+    "buracos negros",
+    "buracos negros"
+   ],
+   "a": {
+    "autor": "previsto pela relatividade geral, imagem obtida em 2019",
+    "ano": "2019 (primeira imagem)",
+    "descrição": "região do espaço com gravidade tão intensa que nada escapa, nem a luz; primeira imagem do Event Horizon Telescope"
+   },
+   "t": "teoria"
+  },
+  {
+   "n": "Velocidade da luz",
+   "al": [
+    "velocidade da luz",
+    "c"
+   ],
+   "a": {
+    "valor": "299.792.458 m/s (cerca de 300 mil km/s)",
+    "descrição": "limite de velocidade do universo, denotada por c"
+   },
+   "t": "constante"
+  },
+  {
+   "n": "Ponto de ebulição da água",
+   "al": [
+    "ebulição da água",
+    "fervura da água"
+   ],
+   "a": {
+    "valor": "100 °C ao nível do mar (212 °F)",
+    "descrição": "passagem da água do estado líquido ao gasoso"
+   },
+   "t": "constante"
+  },
+  {
+   "n": "Ponto de congelamento da água",
+   "al": [
+    "congelamento da água"
+   ],
+   "a": {
+    "valor": "0 °C ao nível do mar (32 °F)",
+    "descrição": "passagem da água do estado líquido ao sólido"
+   },
+   "t": "constante"
+  },
+  {
+   "n": "Zero absoluto",
+   "al": [
+    "zero absoluto"
+   ],
+   "a": {
+    "valor": "-273,15 °C ou 0 K",
+    "descrição": "temperatura teórica em que a agitação térmica é mínima"
+   },
+   "t": "constante"
+  },
+  {
+   "n": "Número de Avogadro",
+   "al": [
+    "avogadro",
+    "constante de avogadro"
+   ],
+   "a": {
+    "valor": "6,022 × 10²³ por mol",
+    "descrição": "quantidade de partículas em um mol de substância"
+   },
+   "t": "constante"
+  },
+  {
+   "n": "Fotossíntese",
+   "al": [
+    "fotossíntese",
+    "fotossintese"
+   ],
+   "a": {
+    "autor": "descrita por Jan Ingenhousz",
+    "ano": "1779",
+    "descrição": "conversão de luz, água e gás carbônico em glicose e oxigênio, feita por clorofila"
+   },
+   "t": "processo"
+  },
+  {
+   "n": "Célula",
+   "al": [
+    "célula",
+    "celula"
+   ],
+   "a": {
+    "autor": "Robert Hooke",
+    "ano": "1665",
+    "descrição": "unidade básica da vida, observada pela primeira vez em cortiça"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Circulação sanguínea",
+   "al": [
+    "circulação sanguínea",
+    "circulacao"
+   ],
+   "a": {
+    "autor": "William Harvey",
+    "ano": "1628",
+    "descrição": "o sangue circula pelo corpo impulsionado pelo coração"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Vacina da poliomielite",
+   "al": [
+    "poliomielite",
+    "salk"
+   ],
+   "a": {
+    "autor": "Jonas Salk",
+    "ano": "1955",
+    "descrição": "vacina injetável contra a poliomielite"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Insulina",
+   "al": [
+    "insulina"
+   ],
+   "a": {
+    "autor": "Frederick Banting e Charles Best",
+    "ano": "1921",
+    "descrição": "hormônio que regula a glicose, usado no tratamento da diabetes"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Anestesia",
+   "al": [
+    "anestesia"
+   ],
+   "a": {
+    "autor": "William Morton",
+    "ano": "1846",
+    "descrição": "uso do éter para cirurgias sem dor"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Raio X",
+   "al": [
+    "raio x",
+    "raios x"
+   ],
+   "a": {
+    "autor": "Wilhelm Röntgen",
+    "ano": "1895",
+    "descrição": "radiação capaz de atravessar tecidos, usada em diagnóstico"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Eletricidade (indução)",
+   "al": [
+    "indução eletromagnética",
+    "eletromagnetismo"
+   ],
+   "a": {
+    "autor": "Michael Faraday",
+    "ano": "1831",
+    "descrição": "conversão de magnetismo em eletricidade, base dos geradores"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Eletricidade atmosférica",
+   "al": [
+    "para-raios",
+    "raio"
+   ],
+   "a": {
+    "autor": "Benjamin Franklin",
+    "ano": "1752",
+    "descrição": "experimento com pipa que mostrou que o raio é eletricidade"
+   },
+   "t": "descoberta"
+  },
+  {
+   "n": "Imprensa de tipos móveis",
+   "al": [
+    "imprensa",
+    "gutenberg"
+   ],
+   "a": {
+    "autor": "Johannes Gutenberg",
+    "ano": "1450",
+    "descrição": "revolucionou a difusão de livros na Europa"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Telescópio",
+   "al": [
+    "telescópio",
+    "telescopio"
+   ],
+   "a": {
+    "autor": "Hans Lippershey (1608), aperfeiçoado por Galileu",
+    "ano": "1608",
+    "descrição": "instrumento que ampliou a observação astronômica"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Microscópio",
+   "al": [
+    "microscópio"
+   ],
+   "a": {
+    "autor": "Zacharias Janssen",
+    "ano": "1590",
+    "descrição": "permitiu observar o mundo microscópico"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Bússola",
+   "al": [
+    "bússola",
+    "bussola"
+   ],
+   "a": {
+    "autor": "China antiga",
+    "ano": "século XI",
+    "descrição": "orientação pelo campo magnético da Terra, essencial às navegações"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Prensa (rotativa)",
+   "al": [
+    "prensa rotativa"
+   ],
+   "a": {
+    "autor": "Richard March Hoe",
+    "ano": "1843",
+    "descrição": "permitiu imprimir jornais em grande escala"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Lâmpada incandescente",
+   "al": [
+    "lâmpada",
+    "lampada incandescente"
+   ],
+   "a": {
+    "autor": "Thomas Edison (versão comercial)",
+    "ano": "1879",
+    "descrição": "iluminação elétrica doméstica"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Telefone",
+   "al": [
+    "telefone"
+   ],
+   "a": {
+    "autor": "Alexander Graham Bell",
+    "ano": "1876",
+    "descrição": "transmissão de voz por fios"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Rádio",
+   "al": [
+    "rádio",
+    "radio"
+   ],
+   "a": {
+    "autor": "Guglielmo Marconi",
+    "ano": "1895",
+    "descrição": "transmissão de sinais por ondas eletromagnéticas"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Televisão",
+   "al": [
+    "televisão",
+    "televisao",
+    "tv"
+   ],
+   "a": {
+    "autor": "John Logie Baird (primeira demonstração)",
+    "ano": "1926",
+    "descrição": "transmissão de imagens em movimento"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Avião",
+   "al": [
+    "avião",
+    "aviao",
+    "14-bis",
+    "santos dumont"
+   ],
+   "a": {
+    "autor": "Irmãos Wright",
+    "ano": "1903",
+    "descrição": "primeiro voo motorizado e controlado, em Kitty Hawk; Santos Dumont voou o 14-Bis em 1906"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Automóvel",
+   "al": [
+    "carro",
+    "automóvel",
+    "automovel"
+   ],
+   "a": {
+    "autor": "Karl Benz",
+    "ano": "1886",
+    "descrição": "primeiro carro com motor a combustão interna"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Computador eletrônico ENIAC",
+   "al": [
+    "eniac",
+    "primeiro computador"
+   ],
+   "a": {
+    "autor": "John Mauchly e J. Presper Eckert",
+    "ano": "1946",
+    "descrição": "primeiro computador eletrônico de grande porte, com válvulas"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Transistor",
+   "al": [
+    "transistor"
+   ],
+   "a": {
+    "autor": "John Bardeen, Walter Brattain e William Shockley",
+    "ano": "1947",
+    "descrição": "dispositivo que substituiu as válvulas e fundou a eletrônica moderna"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Circuito integrado",
+   "al": [
+    "chip",
+    "circuito integrado"
+   ],
+   "a": {
+    "autor": "Jack Kilby e Robert Noyce",
+    "ano": "1958",
+    "descrição": "base dos chips e microprocessadores"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "World Wide Web",
+   "al": [
+    "www",
+    "web",
+    "world wide web"
+   ],
+   "a": {
+    "autor": "Tim Berners-Lee",
+    "ano": "1989",
+    "descrição": "a sigla www dos endereços da internet significa World Wide Web, criada por Tim Berners-Lee",
+    "significado": "World Wide Web"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Internet (ARPANET)",
+   "al": [
+    "internet",
+    "arpanet"
+   ],
+   "a": {
+    "autor": "ARPA, projeto do governo dos Estados Unidos",
+    "ano": "1969",
+    "descrição": "primeira rede de pacotes, origem da internet"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Linux",
+   "al": [
+    "linux"
+   ],
+   "a": {
+    "autor": "Linus Torvalds",
+    "ano": "1991",
+    "descrição": "kernel de código aberto que sustenta servidores e o Android"
+   },
+   "t": "software"
+  },
+  {
+   "n": "Python",
+   "al": [
+    "python"
+   ],
+   "a": {
+    "autor": "Guido van Rossum",
+    "ano": "1991",
+    "descrição": "linguagem de programação de alto nível, muito usada em ciência de dados"
+   },
+   "t": "linguagem"
+  },
+  {
+   "n": "Linguagem C",
+   "al": [
+    "linguagem c",
+    "c"
+   ],
+   "a": {
+    "autor": "Dennis Ritchie",
+    "ano": "1972",
+    "descrição": "linguagem que originou C++, Java e sistemas operacionais"
+   },
+   "t": "linguagem"
+  },
+  {
+   "n": "Java",
+   "al": [
+    "java"
+   ],
+   "a": {
+    "autor": "James Gosling (Sun Microsystems)",
+    "ano": "1995",
+    "descrição": "linguagem orientada a objetos multiplataforma"
+   },
+   "t": "linguagem"
+  },
+  {
+   "n": "JavaScript",
+   "al": [
+    "javascript",
+    "js"
+   ],
+   "a": {
+    "autor": "Brendan Eich",
+    "ano": "1995",
+    "descrição": "linguagem que roda nos navegadores e na web"
+   },
+   "t": "linguagem"
+  },
+  {
+   "n": "Apple",
+   "al": [
+    "apple",
+    "macintosh",
+    "iphone"
+   ],
+   "a": {
+    "fundação": "1 de abril de 1976",
+    "sede": "Cupertino, Estados Unidos",
+    "descrição": "empresa fundada por Steve Jobs, Steve Wozniak e Ronald Wayne, criadora do iPhone e do Mac"
+   },
+   "t": "empresa"
+  },
+  {
+   "n": "Microsoft",
+   "al": [
+    "microsoft",
+    "windows"
+   ],
+   "a": {
+    "fundação": "4 de abril de 1975",
+    "sede": "Redmond, Estados Unidos",
+    "descrição": "empresa fundada por Bill Gates e Paul Allen, criadora do Windows"
+   },
+   "t": "empresa"
+  },
+  {
+   "n": "Google",
+   "al": [
+    "google",
+    "android"
+   ],
+   "a": {
+    "fundação": "4 de setembro de 1998",
+    "sede": "Mountain View, Estados Unidos",
+    "descrição": "empresa fundada por Larry Page e Sergey Brin, criadora do buscador e do Android"
+   },
+   "t": "empresa"
+  },
+  {
+   "n": "Amazon",
+   "al": [
+    "amazon"
+   ],
+   "a": {
+    "fundação": "5 de julho de 1994",
+    "sede": "Seattle, Estados Unidos",
+    "descrição": "empresa fundada por Jeff Bezos, de comércio eletrônico e computação em nuvem"
+   },
+   "t": "empresa"
+  },
+  {
+   "n": "Tesla",
+   "al": [
+    "tesla"
+   ],
+   "a": {
+    "fundação": "2003",
+    "sede": "Austin, Estados Unidos",
+    "descrição": "montadora de carros elétricos liderada por Elon Musk"
+   },
+   "t": "empresa"
+  },
+  {
+   "n": "SpaceX",
+   "al": [
+    "spacex",
+    "starship"
+   ],
+   "a": {
+    "fundação": "2002",
+    "sede": "Hawthorne, Estados Unidos",
+    "descrição": "empresa aeroespacial de Elon Musk, pioneira em foguetes reutilizáveis"
+   },
+   "t": "empresa"
+  },
+  {
+   "n": "Inteligência artificial (turing)",
+   "al": [
+    "inteligência artificial",
+    "teste de turing",
+    "turing"
+   ],
+   "a": {
+    "autor": "Alan Turing",
+    "ano": "1950",
+    "descrição": "proposta no artigo \"Computing Machinery and Intelligence\" com o teste de Turing"
+   },
+   "t": "conceito"
+  },
+  {
+   "n": "GPS",
+   "al": [
+    "gps"
+   ],
+   "a": {
+    "autor": "Departamento de Defesa dos Estados Unidos",
+    "ano": "1978 (primeiro satélite)",
+    "descrição": "sistema de posicionamento global por satélite"
+   },
+   "t": "tecnologia"
+  },
+  {
+   "n": "Wi-Fi",
+   "al": [
+    "wifi",
+    "wi-fi"
+   ],
+   "a": {
+    "autor": "IEEE 802.11, com contribuições de Vic Hayes",
+    "ano": "1997",
+    "descrição": "rede local sem fio baseada em ondas de rádio"
+   },
+   "t": "tecnologia"
+  },
+  {
+   "n": "Bluetooth",
+   "al": [
+    "bluetooth"
+   ],
+   "a": {
+    "autor": "Ericsson",
+    "ano": "1994",
+    "descrição": "protocolo de comunicação sem fio de curto alcance, batizado em homenagem ao rei Harald Blåtand"
+   },
+   "t": "tecnologia"
+  },
+  {
+   "n": "USB",
+   "al": [
+    "usb"
+   ],
+   "a": {
+    "autor": "Compaq, Intel, Microsoft e IBM",
+    "ano": "1996",
+    "descrição": "barramento universal para conectar periféricos"
+   },
+   "t": "tecnologia"
+  },
+  {
+   "n": "Bitcoin",
+   "al": [
+    "bitcoin",
+    "criptomoeda",
+    "blockchain"
+   ],
+   "a": {
+    "autor": "identidade pseudônima Satoshi Nakamoto",
+    "ano": "2009",
+    "descrição": "primeira criptomoeda descentralizada, com blockchain"
+   },
+   "t": "tecnologia"
+  },
+  {
+   "n": "Sol",
+   "al": [
+    "sol"
+   ],
+   "a": {
+    "diâmetro": "1.392.700 km",
+    "distância_terra": "cerca de 149,6 milhões de km",
+    "descrição": "estrela central do Sistema Solar, uma anã amarela de tipo espectral G2"
+   },
+   "t": "estrela"
+  },
+  {
+   "n": "Lua",
+   "al": [
+    "lua"
+   ],
+   "a": {
+    "diâmetro": "3.474 km",
+    "distância_terra": "384.400 km",
+    "descrição": "único satélite natural da Terra, com períodos de 27,3 dias"
+   },
+   "t": "satélite"
+  },
+  {
+   "n": "Mercúrio",
+   "al": [
+    "mercurio"
+   ],
+   "a": {
+    "distância_sol": "57,9 milhões de km",
+    "diâmetro": "4.879 km",
+    "luas": "0",
+    "descrição": "menor planeta do Sistema Solar e o mais próximo do Sol"
+   },
+   "t": "planeta"
+  },
+  {
+   "n": "Vênus",
+   "al": [
+    "venus",
+    "planeta mais quente"
+   ],
+   "a": {
+    "distância_sol": "108,2 milhões de km",
+    "diâmetro": "12.104 km",
+    "luas": "0",
+    "descrição": "planeta mais quente do Sistema Solar, com cerca de 464 °C por causa do efeito estufa"
+   },
+   "t": "planeta"
+  },
+  {
+   "n": "Terra",
+   "al": [
+    "terra",
+    "planeta terra",
+    "planeta azul"
+   ],
+   "a": {
+    "distância_sol": "149,6 milhões de km",
+    "diâmetro": "12.742 km",
+    "luas": "1",
+    "descrição": "terceiro planeta a partir do Sol, o único com vida conhecida, conhecido como Planeta Azul",
+    "apelido": "Planeta Azul"
+   },
+   "t": "planeta"
+  },
+  {
+   "n": "Marte",
+   "al": [
+    "marte",
+    "planeta vermelho"
+   ],
+   "a": {
+    "distância_sol": "227,9 milhões de km",
+    "diâmetro": "6.779 km",
+    "luas": "2 (Fobos e Deimos)",
+    "descrição": "quarto planeta, conhecido como planeta vermelho por causa do óxido de ferro"
+   },
+   "t": "planeta"
+  },
+  {
+   "n": "Júpiter",
+   "al": [
+    "jupiter",
+    "maior planeta"
+   ],
+   "a": {
+    "distância_sol": "778,5 milhões de km",
+    "diâmetro": "139.820 km",
+    "luas": "95 confirmadas",
+    "descrição": "maior planeta do Sistema Solar, um gigante gasoso com a Grande Mancha Vermelha"
+   },
+   "t": "planeta"
+  },
+  {
+   "n": "Saturno",
+   "al": [
+    "saturno"
+   ],
+   "a": {
+    "distância_sol": "1,43 bilhão de km",
+    "diâmetro": "116.460 km",
+    "luas": "146 confirmadas",
+    "descrição": "segundo maior planeta, famoso pelos anéis de gelo e rocha"
+   },
+   "t": "planeta"
+  },
+  {
+   "n": "Urano",
+   "al": [
+    "urano"
+   ],
+   "a": {
+    "distância_sol": "2,87 bilhões de km",
+    "diâmetro": "50.724 km",
+    "luas": "27",
+    "descrição": "planeta que gira deitado, com o eixo de rotação muito inclinado, cerca de 98 graus"
+   },
+   "t": "planeta"
+  },
+  {
+   "n": "Netuno",
+   "al": [
+    "netuno"
+   ],
+   "a": {
+    "distância_sol": "4,5 bilhões de km",
+    "diâmetro": "49.244 km",
+    "luas": "14",
+    "descrição": "planeta mais distante do Sol, com ventos de até 2.100 km/h"
+   },
+   "t": "planeta"
+  },
+  {
+   "n": "Plutão",
+   "al": [
+    "plutao"
+   ],
+   "a": {
+    "distância_sol": "5,9 bilhões de km",
+    "diâmetro": "2.377 km",
+    "luas": "5",
+    "descrição": "reclassificado como planeta anão em 2006 pela União Astronômica Internacional"
+   },
+   "t": "planeta anão"
+  },
+  {
+   "n": "Via Láctea",
+   "al": [
+    "via lactea",
+    "nossa galáxia"
+   ],
+   "a": {
+    "diâmetro": "cerca de 100 mil anos-luz",
+    "descrição": "galáxia espiral que abriga o Sistema Solar, com 200 a 400 bilhões de estrelas"
+   },
+   "t": "galáxia"
+  },
+  {
+   "n": "Andrômeda",
+   "al": [
+    "andromeda"
+   ],
+   "a": {
+    "distância": "2,5 milhões de anos-luz",
+    "descrição": "galáxia espiral mais próxima da Via Láctea, visível a olho nu"
+   },
+   "t": "galáxia"
+  },
+  {
+   "n": "Ano-luz",
+   "al": [
+    "ano-luz",
+    "ano luz"
+   ],
+   "a": {
+    "valor": "9,46 trilhões de km",
+    "descrição": "distância percorrida pela luz em um ano"
+   },
+   "t": "unidade"
+  },
+  {
+   "n": "Buraco negro supermassivo Sagitário A*",
+   "al": [
+    "sagitário a",
+    "sagitario a"
+   ],
+   "a": {
+    "distância": "26 mil anos-luz",
+    "descrição": "buracos negros no centro da Via Láctea, com 4 milhões de massas solares"
+   },
+   "t": "astro"
+  },
+  {
+   "n": "Estrela mais próxima do Sol (Proxima Centauri)",
+   "al": [
+    "proxima centauri",
+    "alpha centauri",
+    "estrela mais próxima"
+   ],
+   "a": {
+    "distância": "4,24 anos-luz",
+    "descrição": "anã vermelha do sistema Alpha Centauri, a estrela mais próxima do Sol"
+   },
+   "t": "estrela"
+  },
+  {
+   "n": "Supernova",
+   "al": [
+    "supernova"
+   ],
+   "a": {
+    "descrição": "explosão de uma estrela no fim da vida, que pode brilhar mais que uma galáxia inteira"
+   },
+   "t": "fenômeno"
+  },
+  {
+   "n": "Eclipse solar",
+   "al": [
+    "eclipse solar"
+   ],
+   "a": {
+    "descrição": "ocorre quando a Lua se posiciona entre a Terra e o Sol, cobrindo o disco solar"
+   },
+   "t": "fenômeno"
+  },
+  {
+   "n": "Eclipse lunar",
+   "al": [
+    "eclipse lunar"
+   ],
+   "a": {
+    "descrição": "ocorre quando a Terra fica entre o Sol e a Lua, projetando sua sombra no satélite"
+   },
+   "t": "fenômeno"
+  },
+  {
+   "n": "Estação Espacial Internacional",
+   "al": [
+    "iss",
+    "estação espacial internacional",
+    "estacao espacial"
+   ],
+   "a": {
+    "órbita": "408 km de altitude",
+    "dimensão": "109 metros de comprimento",
+    "descrição": "laboratório orbital ocupado continuamente desde 2000, fruto de cooperação de 15 países"
+   },
+   "t": "estação"
+  }
+ ]
+}

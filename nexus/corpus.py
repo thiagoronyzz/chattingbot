@@ -4,7 +4,9 @@ O corpus é montado a partir de:
   * diálogos de personalidade (persona.DIALOGUES);
   * pares pergunta/resposta da base de conhecimento (data/knowledge.json);
   * exemplos de intenção (data/intents.json) com respostas curtas do domínio;
-  * demonstrações de cálculo no formato exato que o NEXUS usa para responder.
+  * demonstrações de cálculo no formato exato que o NEXUS usa para responder;
+  * pares derivados da base de fatos (data/facts/*.json) — milhares de
+    perguntas factuais com a mesma redação que o motor usa nas respostas.
 
 IMPORTANTE: os fatos de `data/heldout_knowledge.json` são deliberadamente
 excluídos — servem para provar que a camada de recuperação responde sobre
@@ -68,6 +70,39 @@ _INTENT_REPLIES = {
 }
 
 
+def build_fact_pairs(limite: int | None = None) -> List[Tuple[str, str]]:
+    """Pares pergunta→resposta derivados da base de fatos.
+
+    É o que dá ao transformer vocabulário e sintaxe do domínio factual
+    (geografia, história, ciência, cultura), mantendo a memória estatística
+    e a consulta estruturada treinadas na mesma distribuição.
+    """
+    try:
+        from .facts import FactStore, facts_to_documents
+    except Exception:                              # pragma: no cover
+        return []
+    if not (DATA_DIR / "facts").exists():
+        return []
+    store = FactStore()
+    pairs: List[Tuple[str, str]] = []
+    for doc in facts_to_documents(store):
+        pares = [(doc.question, doc.answer)]
+        # variação de superfície: a mesma consulta em outra forma
+        if doc.question.startswith("Qual é "):
+            pares.append((doc.question.replace("Qual é ", "Me diga "), doc.answer))
+        elif doc.question.startswith("Quem "):
+            pares.append((doc.question.replace("Quem ", "Quem foi que "), doc.answer))
+        pairs.extend(pares)
+    for entity in store.entities:
+        desc = entity.get("descricao", "descrição")
+        if desc:
+            pairs.append((f"quem foi {entity.name}", f"{entity.name}: {desc}"))
+            pairs.append((f"o que é {entity.name}", f"{entity.name}: {desc}"))
+    if limite:
+        pairs = pairs[:limite]
+    return pairs
+
+
 def build_pairs(knowledge: Sequence[dict] | None = None,
                 intents: Dict[str, List[str]] | None = None,
                 seed: int = 0) -> List[Tuple[str, str]]:
@@ -96,6 +131,7 @@ def build_pairs(knowledge: Sequence[dict] | None = None,
         ("converta 2 km em metros", "2 × 1000 = 2000. Resposta: 2000 metros"),
     ]
     pairs.extend(demos)
+    pairs.extend(build_fact_pairs())
 
     order = rng.permutation(len(pairs))
     return [pairs[i] for i in order]
@@ -112,7 +148,7 @@ def build_stream(tokenizer: Tokenizer, pairs: Iterable[Tuple[str, str]]) -> np.n
     return np.array(ids, dtype=np.int64)
 
 
-def build_dataset(seed: int = 0, vocab_max: int = 3000,
+def build_dataset(seed: int = 0, vocab_max: int = 8000,
                   min_freq: int = 1) -> Tuple[Tokenizer, np.ndarray, List[Tuple[str, str]]]:
     pairs = build_pairs(seed=seed)
     texts = [p[0] for p in pairs] + [p[1] for p in pairs]

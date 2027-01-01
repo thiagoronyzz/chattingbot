@@ -1,0 +1,2408 @@
+{
+ "categoria": "paises",
+ "entidades": [
+  {
+   "n": "Brasil",
+   "t": "país",
+   "al": [
+    "brazil",
+    "república federativa do brasil"
+   ],
+   "a": {
+    "capital": "Brasília",
+    "moeda": "real (BRL)",
+    "continente": "América do Sul",
+    "idioma": "português"
+   }
+  },
+  {
+   "n": "Argentina",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Buenos Aires",
+    "moeda": "peso argentino",
+    "continente": "América do Sul",
+    "idioma": "espanhol",
+    "descrição": "país da América do Sul famoso pelo tango e pelo futebol, capital Buenos Aires"
+   }
+  },
+  {
+   "n": "Chile",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Santiago",
+    "moeda": "peso chileno",
+    "continente": "América do Sul",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Uruguai",
+   "t": "país",
+   "al": [
+    "uruguay"
+   ],
+   "a": {
+    "capital": "Montevidéu",
+    "moeda": "peso uruguaio",
+    "continente": "América do Sul",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Paraguai",
+   "t": "país",
+   "al": [
+    "paraguay"
+   ],
+   "a": {
+    "capital": "Assunção",
+    "moeda": "guarani",
+    "continente": "América do Sul",
+    "idioma": "espanhol e guarani"
+   }
+  },
+  {
+   "n": "Bolívia",
+   "t": "país",
+   "al": [
+    "bolivia"
+   ],
+   "a": {
+    "capital": "Sucre (La Paz é a sede do governo)",
+    "moeda": "boliviano",
+    "continente": "América do Sul",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Peru",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Lima",
+    "moeda": "sol",
+    "continente": "América do Sul",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Colômbia",
+   "t": "país",
+   "al": [
+    "colombia"
+   ],
+   "a": {
+    "capital": "Bogotá",
+    "moeda": "peso colombiano",
+    "continente": "América do Sul",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Venezuela",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Caracas",
+    "moeda": "bolívar",
+    "continente": "América do Sul",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Equador",
+   "t": "país",
+   "al": [
+    "equador",
+    "ecuador"
+   ],
+   "a": {
+    "capital": "Quito",
+    "moeda": "dólar americano",
+    "continente": "América do Sul",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Guiana",
+   "t": "país",
+   "al": [
+    "guiana inglesa"
+   ],
+   "a": {
+    "capital": "Georgetown",
+    "moeda": "dólar guianense",
+    "continente": "América do Sul",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Suriname",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Paramaribo",
+    "moeda": "dólar surinamês",
+    "continente": "América do Sul",
+    "idioma": "neerlandês"
+   }
+  },
+  {
+   "n": "Estados Unidos",
+   "t": "país",
+   "al": [
+    "eua",
+    "usa",
+    "estados unidos da américa",
+    "america"
+   ],
+   "a": {
+    "capital": "Washington, D.C.",
+    "moeda": "dólar americano",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Canadá",
+   "t": "país",
+   "al": [
+    "canada"
+   ],
+   "a": {
+    "capital": "Ottawa",
+    "moeda": "dólar canadense",
+    "continente": "América",
+    "idioma": "inglês e francês"
+   }
+  },
+  {
+   "n": "México",
+   "t": "país",
+   "al": [
+    "mexico"
+   ],
+   "a": {
+    "capital": "Cidade do México",
+    "moeda": "peso mexicano",
+    "continente": "América",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Guatemala",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Cidade da Guatemala",
+    "moeda": "quetzal",
+    "continente": "América",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Belize",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Belmopan",
+    "moeda": "dólar de Belize",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Honduras",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Tegucigalpa",
+    "moeda": "lempira",
+    "continente": "América",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "El Salvador",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "San Salvador",
+    "moeda": "dólar americano",
+    "continente": "América",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Nicarágua",
+   "t": "país",
+   "al": [
+    "nicaragua"
+   ],
+   "a": {
+    "capital": "Manágua",
+    "moeda": "córdoba",
+    "continente": "América",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Costa Rica",
+   "t": "país",
+   "al": [
+    "san josé"
+   ],
+   "a": {
+    "capital": "São José",
+    "moeda": "colón costarriquenho",
+    "continente": "América",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Panamá",
+   "t": "país",
+   "al": [
+    "panama"
+   ],
+   "a": {
+    "capital": "Cidade do Panamá",
+    "moeda": "balboa",
+    "continente": "América",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Cuba",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Havana",
+    "moeda": "peso cubano",
+    "continente": "América",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Jamaica",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Kingston",
+    "moeda": "dólar jamaicano",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Haiti",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Porto Príncipe",
+    "moeda": "gourde",
+    "continente": "América",
+    "idioma": "francês e crioulo haitiano"
+   }
+  },
+  {
+   "n": "República Dominicana",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Santo Domingo",
+    "moeda": "peso dominicano",
+    "continente": "América",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "Bahamas",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Nassau",
+    "moeda": "dólar bahamense",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Trinidad e Tobago",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Port of Spain",
+    "moeda": "dólar de Trinidad e Tobago",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Barbados",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Bridgetown",
+    "moeda": "dólar de Barbados",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Granada",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "St. George's",
+    "moeda": "dólar do Caribe Oriental",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Santa Lúcia",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Castries",
+    "moeda": "dólar do Caribe Oriental",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "São Vicente e Granadinas",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Kingstown",
+    "moeda": "dólar do Caribe Oriental",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Antígua e Barbuda",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Saint John's",
+    "moeda": "dólar do Caribe Oriental",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Dominica",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Roseau",
+    "moeda": "dólar do Caribe Oriental",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "São Cristóvão e Névis",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Basseterre",
+    "moeda": "dólar do Caribe Oriental",
+    "continente": "América",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Portugal",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Lisboa",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "português"
+   }
+  },
+  {
+   "n": "Espanha",
+   "t": "país",
+   "al": [
+    "españa"
+   ],
+   "a": {
+    "capital": "Madri",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "espanhol"
+   }
+  },
+  {
+   "n": "França",
+   "t": "país",
+   "al": [
+    "franca"
+   ],
+   "a": {
+    "capital": "Paris",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Alemanha",
+   "t": "país",
+   "al": [
+    "germany"
+   ],
+   "a": {
+    "capital": "Berlim",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "alemão"
+   }
+  },
+  {
+   "n": "Itália",
+   "t": "país",
+   "al": [
+    "italia"
+   ],
+   "a": {
+    "capital": "Roma",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "italiano"
+   }
+  },
+  {
+   "n": "Reino Unido",
+   "t": "país",
+   "al": [
+    "uk",
+    "inglaterra",
+    "grã-bretanha",
+    "gra bretanha"
+   ],
+   "a": {
+    "capital": "Londres",
+    "moeda": "libra esterlina",
+    "continente": "Europa",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Irlanda",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Dublin",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "inglês e irlandês"
+   }
+  },
+  {
+   "n": "Países Baixos",
+   "t": "país",
+   "al": [
+    "holanda",
+    "netherlands"
+   ],
+   "a": {
+    "capital": "Amsterdã",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "neerlandês"
+   }
+  },
+  {
+   "n": "Bélgica",
+   "t": "país",
+   "al": [
+    "belgica"
+   ],
+   "a": {
+    "capital": "Bruxelas",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "neerlandês, francês e alemão"
+   }
+  },
+  {
+   "n": "Luxemburgo",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Cidade de Luxemburgo",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "luxemburguês"
+   }
+  },
+  {
+   "n": "Suíça",
+   "t": "país",
+   "al": [
+    "suica"
+   ],
+   "a": {
+    "capital": "Berna",
+    "moeda": "franco suíço",
+    "continente": "Europa",
+    "idioma": "alemão, francês, italiano e romanche"
+   }
+  },
+  {
+   "n": "Áustria",
+   "t": "país",
+   "al": [
+    "austria"
+   ],
+   "a": {
+    "capital": "Viena",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "alemão"
+   }
+  },
+  {
+   "n": "Dinamarca",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Copenhague",
+    "moeda": "coroa dinamarquesa",
+    "continente": "Europa",
+    "idioma": "dinamarquês"
+   }
+  },
+  {
+   "n": "Noruega",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Oslo",
+    "moeda": "coroa norueguesa",
+    "continente": "Europa",
+    "idioma": "norueguês"
+   }
+  },
+  {
+   "n": "Suécia",
+   "t": "país",
+   "al": [
+    "suecia"
+   ],
+   "a": {
+    "capital": "Estocolmo",
+    "moeda": "coroa sueca",
+    "continente": "Europa",
+    "idioma": "sueco"
+   }
+  },
+  {
+   "n": "Finlândia",
+   "t": "país",
+   "al": [
+    "finlandia"
+   ],
+   "a": {
+    "capital": "Helsinque",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "finlandês e sueco"
+   }
+  },
+  {
+   "n": "Islândia",
+   "t": "país",
+   "al": [
+    "islandia"
+   ],
+   "a": {
+    "capital": "Reykjavík",
+    "moeda": "coroa islandesa",
+    "continente": "Europa",
+    "idioma": "islandês"
+   }
+  },
+  {
+   "n": "Polônia",
+   "t": "país",
+   "al": [
+    "polonia"
+   ],
+   "a": {
+    "capital": "Varsóvia",
+    "moeda": "zlóti",
+    "continente": "Europa",
+    "idioma": "polonês"
+   }
+  },
+  {
+   "n": "Chéquia",
+   "t": "país",
+   "al": [
+    "república tcheca",
+    "republica tcheca",
+    "chequia"
+   ],
+   "a": {
+    "capital": "Praga",
+    "moeda": "coroa tcheca",
+    "continente": "Europa",
+    "idioma": "tcheco"
+   }
+  },
+  {
+   "n": "Eslováquia",
+   "t": "país",
+   "al": [
+    "eslovaquia"
+   ],
+   "a": {
+    "capital": "Bratislava",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "eslovaco"
+   }
+  },
+  {
+   "n": "Hungria",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Budapeste",
+    "moeda": "forint",
+    "continente": "Europa",
+    "idioma": "húngaro"
+   }
+  },
+  {
+   "n": "Romênia",
+   "t": "país",
+   "al": [
+    "romenia"
+   ],
+   "a": {
+    "capital": "Bucareste",
+    "moeda": "leu romeno",
+    "continente": "Europa",
+    "idioma": "romeno"
+   }
+  },
+  {
+   "n": "Bulgária",
+   "t": "país",
+   "al": [
+    "bulgaria"
+   ],
+   "a": {
+    "capital": "Sófia",
+    "moeda": "lev",
+    "continente": "Europa",
+    "idioma": "búlgaro"
+   }
+  },
+  {
+   "n": "Grécia",
+   "t": "país",
+   "al": [
+    "grecia"
+   ],
+   "a": {
+    "capital": "Atenas",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "grego"
+   }
+  },
+  {
+   "n": "Croácia",
+   "t": "país",
+   "al": [
+    "croacia"
+   ],
+   "a": {
+    "capital": "Zagreb",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "croata"
+   }
+  },
+  {
+   "n": "Eslovênia",
+   "t": "país",
+   "al": [
+    "eslovenia"
+   ],
+   "a": {
+    "capital": "Liubliana",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "esloveno"
+   }
+  },
+  {
+   "n": "Sérvia",
+   "t": "país",
+   "al": [
+    "servia"
+   ],
+   "a": {
+    "capital": "Belgrado",
+    "moeda": "dinar sérvio",
+    "continente": "Europa",
+    "idioma": "sérvio"
+   }
+  },
+  {
+   "n": "Bósnia e Herzegovina",
+   "t": "país",
+   "al": [
+    "bosnia"
+   ],
+   "a": {
+    "capital": "Sarajevo",
+    "moeda": "marco conversível",
+    "continente": "Europa",
+    "idioma": "bósnio"
+   }
+  },
+  {
+   "n": "Montenegro",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Podgorica",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "montenegrino"
+   }
+  },
+  {
+   "n": "Macedônia do Norte",
+   "t": "país",
+   "al": [
+    "macedonia"
+   ],
+   "a": {
+    "capital": "Skopje",
+    "moeda": "denar",
+    "continente": "Europa",
+    "idioma": "macedônio"
+   }
+  },
+  {
+   "n": "Albânia",
+   "t": "país",
+   "al": [
+    "albania"
+   ],
+   "a": {
+    "capital": "Tirana",
+    "moeda": "lek",
+    "continente": "Europa",
+    "idioma": "albanês"
+   }
+  },
+  {
+   "n": "Kosovo",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Pristina",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "albanês"
+   }
+  },
+  {
+   "n": "Estônia",
+   "t": "país",
+   "al": [
+    "estonia"
+   ],
+   "a": {
+    "capital": "Tallinn",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "estoniano"
+   }
+  },
+  {
+   "n": "Letônia",
+   "t": "país",
+   "al": [
+    "letonia"
+   ],
+   "a": {
+    "capital": "Riga",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "letão"
+   }
+  },
+  {
+   "n": "Lituânia",
+   "t": "país",
+   "al": [
+    "lituania"
+   ],
+   "a": {
+    "capital": "Vilnius",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "lituano"
+   }
+  },
+  {
+   "n": "Bielorrússia",
+   "t": "país",
+   "al": [
+    "belarus"
+   ],
+   "a": {
+    "capital": "Minsk",
+    "moeda": "rublo bielorrusso",
+    "continente": "Europa",
+    "idioma": "bielorrusso"
+   }
+  },
+  {
+   "n": "Ucrânia",
+   "t": "país",
+   "al": [
+    "ucrania"
+   ],
+   "a": {
+    "capital": "Kiev",
+    "moeda": "hryvnia",
+    "continente": "Europa",
+    "idioma": "ucraniano"
+   }
+  },
+  {
+   "n": "Moldávia",
+   "t": "país",
+   "al": [
+    "moldavia"
+   ],
+   "a": {
+    "capital": "Chisinau",
+    "moeda": "leu moldavo",
+    "continente": "Europa",
+    "idioma": "romeno"
+   }
+  },
+  {
+   "n": "Rússia",
+   "t": "país",
+   "al": [
+    "russia"
+   ],
+   "a": {
+    "capital": "Moscou",
+    "moeda": "rublo russo",
+    "continente": "Europa",
+    "idioma": "russo"
+   }
+  },
+  {
+   "n": "Geórgia",
+   "t": "país",
+   "al": [
+    "georgia"
+   ],
+   "a": {
+    "capital": "Tbilisi",
+    "moeda": "lari",
+    "continente": "Europa",
+    "idioma": "georgiano"
+   }
+  },
+  {
+   "n": "Armênia",
+   "t": "país",
+   "al": [
+    "armenia"
+   ],
+   "a": {
+    "capital": "Yerevan",
+    "moeda": "dram",
+    "continente": "Europa",
+    "idioma": "armênio"
+   }
+  },
+  {
+   "n": "Azerbaijão",
+   "t": "país",
+   "al": [
+    "azerbaijao"
+   ],
+   "a": {
+    "capital": "Baku",
+    "moeda": "manat",
+    "continente": "Europa",
+    "idioma": "azerbaijano"
+   }
+  },
+  {
+   "n": "Turquia",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Ancara",
+    "moeda": "lira turca",
+    "continente": "Europa",
+    "idioma": "turco"
+   }
+  },
+  {
+   "n": "Chipre",
+   "t": "país",
+   "al": [
+    "chipre"
+   ],
+   "a": {
+    "capital": "Nicósia",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "grego e turco"
+   }
+  },
+  {
+   "n": "Malta",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "A Valeta",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "maltês e inglês"
+   }
+  },
+  {
+   "n": "Vaticano",
+   "t": "país",
+   "al": [
+    "santa sé"
+   ],
+   "a": {
+    "capital": "Cidade do Vaticano",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "italiano e latim"
+   }
+  },
+  {
+   "n": "San Marino",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "San Marino",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "italiano"
+   }
+  },
+  {
+   "n": "Mônaco",
+   "t": "país",
+   "al": [
+    "monaco"
+   ],
+   "a": {
+    "capital": "Mônaco",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Andorra",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Andorra-a-Velha",
+    "moeda": "euro",
+    "continente": "Europa",
+    "idioma": "catalão"
+   }
+  },
+  {
+   "n": "Liechtenstein",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Vaduz",
+    "moeda": "franco suíço",
+    "continente": "Europa",
+    "idioma": "alemão"
+   }
+  },
+  {
+   "n": "China",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Pequim",
+    "moeda": "renminbi (yuan)",
+    "continente": "Ásia",
+    "idioma": "mandarim"
+   }
+  },
+  {
+   "n": "Japão",
+   "t": "país",
+   "al": [
+    "japao",
+    "tokyo",
+    "terra do sol nascente",
+    "pais do sol nascente"
+   ],
+   "a": {
+    "capital": "Tóquio",
+    "moeda": "iene",
+    "continente": "Ásia",
+    "idioma": "japonês",
+    "apelido": "Terra do Sol Nascente"
+   }
+  },
+  {
+   "n": "Coreia do Sul",
+   "t": "país",
+   "al": [
+    "coreia do sul"
+   ],
+   "a": {
+    "capital": "Seul",
+    "moeda": "won sul-coreano",
+    "continente": "Ásia",
+    "idioma": "coreano"
+   }
+  },
+  {
+   "n": "Coreia do Norte",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Pyongyang",
+    "moeda": "won norte-coreano",
+    "continente": "Ásia",
+    "idioma": "coreano"
+   }
+  },
+  {
+   "n": "Índia",
+   "t": "país",
+   "al": [
+    "india"
+   ],
+   "a": {
+    "capital": "Nova Délhi",
+    "moeda": "rupia indiana",
+    "continente": "Ásia",
+    "idioma": "hindi e inglês"
+   }
+  },
+  {
+   "n": "Paquistão",
+   "t": "país",
+   "al": [
+    "paquistao"
+   ],
+   "a": {
+    "capital": "Islamabad",
+    "moeda": "rupia paquistanesa",
+    "continente": "Ásia",
+    "idioma": "urdu e inglês"
+   }
+  },
+  {
+   "n": "Bangladesh",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Dhaka",
+    "moeda": "taka",
+    "continente": "Ásia",
+    "idioma": "bengali"
+   }
+  },
+  {
+   "n": "Sri Lanka",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Sri Jayawardenepura Kotte",
+    "moeda": "rupia do Sri Lanka",
+    "continente": "Ásia",
+    "idioma": "cingalês e tâmil"
+   }
+  },
+  {
+   "n": "Nepal",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Katmandu",
+    "moeda": "rupia nepalesa",
+    "continente": "Ásia",
+    "idioma": "nepalês"
+   }
+  },
+  {
+   "n": "Butão",
+   "t": "país",
+   "al": [
+    "butao"
+   ],
+   "a": {
+    "capital": "Thimphu",
+    "moeda": "ngultrum",
+    "continente": "Ásia",
+    "idioma": "dzongkha"
+   }
+  },
+  {
+   "n": "Mianmar",
+   "t": "país",
+   "al": [
+    "myanmar",
+    "birmânia"
+   ],
+   "a": {
+    "capital": "Naypyidaw",
+    "moeda": "kyat",
+    "continente": "Ásia",
+    "idioma": "birmanês"
+   }
+  },
+  {
+   "n": "Tailândia",
+   "t": "país",
+   "al": [
+    "tailandia"
+   ],
+   "a": {
+    "capital": "Bangkok",
+    "moeda": "baht",
+    "continente": "Ásia",
+    "idioma": "tailandês"
+   }
+  },
+  {
+   "n": "Vietnã",
+   "t": "país",
+   "al": [
+    "vietna"
+   ],
+   "a": {
+    "capital": "Hanói",
+    "moeda": "dong",
+    "continente": "Ásia",
+    "idioma": "vietnamita"
+   }
+  },
+  {
+   "n": "Camboja",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Phnom Penh",
+    "moeda": "riel",
+    "continente": "Ásia",
+    "idioma": "khmer"
+   }
+  },
+  {
+   "n": "Laos",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Vienciana",
+    "moeda": "kip",
+    "continente": "Ásia",
+    "idioma": "lao"
+   }
+  },
+  {
+   "n": "Malásia",
+   "t": "país",
+   "al": [
+    "malasia"
+   ],
+   "a": {
+    "capital": "Kuala Lumpur",
+    "moeda": "ringgit",
+    "continente": "Ásia",
+    "idioma": "malaio"
+   }
+  },
+  {
+   "n": "Singapura",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Singapura",
+    "moeda": "dólar de Singapura",
+    "continente": "Ásia",
+    "idioma": "inglês, malaio, mandarim e tâmil"
+   }
+  },
+  {
+   "n": "Indonésia",
+   "t": "país",
+   "al": [
+    "indonesia"
+   ],
+   "a": {
+    "capital": "Jacarta",
+    "moeda": "rupia indonésia",
+    "continente": "Ásia",
+    "idioma": "indonésio"
+   }
+  },
+  {
+   "n": "Filipinas",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Manila",
+    "moeda": "peso filipino",
+    "continente": "Ásia",
+    "idioma": "filipino e inglês"
+   }
+  },
+  {
+   "n": "Brunei",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Bandar Seri Begawan",
+    "moeda": "dólar de Brunei",
+    "continente": "Ásia",
+    "idioma": "malaio"
+   }
+  },
+  {
+   "n": "Timor-Leste",
+   "t": "país",
+   "al": [
+    "timor leste"
+   ],
+   "a": {
+    "capital": "Díli",
+    "moeda": "dólar americano",
+    "continente": "Ásia",
+    "idioma": "tétum e português"
+   }
+  },
+  {
+   "n": "Mongólia",
+   "t": "país",
+   "al": [
+    "mongolia"
+   ],
+   "a": {
+    "capital": "Ulan Bator",
+    "moeda": "tugrik",
+    "continente": "Ásia",
+    "idioma": "mongol"
+   }
+  },
+  {
+   "n": "Cazaquistão",
+   "t": "país",
+   "al": [
+    "cazaquistao"
+   ],
+   "a": {
+    "capital": "Astana",
+    "moeda": "tenge",
+    "continente": "Ásia",
+    "idioma": "cazaque e russo"
+   }
+  },
+  {
+   "n": "Uzbequistão",
+   "t": "país",
+   "al": [
+    "uzbequistao"
+   ],
+   "a": {
+    "capital": "Tashkent",
+    "moeda": "som uzbeque",
+    "continente": "Ásia",
+    "idioma": "uzbeque"
+   }
+  },
+  {
+   "n": "Turcomenistão",
+   "t": "país",
+   "al": [
+    "turcomenistao"
+   ],
+   "a": {
+    "capital": "Ashgabat",
+    "moeda": "manat turcomeno",
+    "continente": "Ásia",
+    "idioma": "turcomeno"
+   }
+  },
+  {
+   "n": "Quirguistão",
+   "t": "país",
+   "al": [
+    "quirguistao"
+   ],
+   "a": {
+    "capital": "Bishkek",
+    "moeda": "som quirguiz",
+    "continente": "Ásia",
+    "idioma": "quirguiz"
+   }
+  },
+  {
+   "n": "Tajiquistão",
+   "t": "país",
+   "al": [
+    "tajiquistao"
+   ],
+   "a": {
+    "capital": "Dushanbe",
+    "moeda": "somoni",
+    "continente": "Ásia",
+    "idioma": "tajique"
+   }
+  },
+  {
+   "n": "Afeganistão",
+   "t": "país",
+   "al": [
+    "afeganistao"
+   ],
+   "a": {
+    "capital": "Cabul",
+    "moeda": "afegane",
+    "continente": "Ásia",
+    "idioma": "pachto e dari"
+   }
+  },
+  {
+   "n": "Irã",
+   "t": "país",
+   "al": [
+    "ira"
+   ],
+   "a": {
+    "capital": "Teerã",
+    "moeda": "rial iraniano",
+    "continente": "Ásia",
+    "idioma": "persa"
+   }
+  },
+  {
+   "n": "Iraque",
+   "t": "país",
+   "al": [
+    "iraque"
+   ],
+   "a": {
+    "capital": "Bagdá",
+    "moeda": "dinar iraquiano",
+    "continente": "Ásia",
+    "idioma": "árabe e curdo"
+   }
+  },
+  {
+   "n": "Síria",
+   "t": "país",
+   "al": [
+    "siria"
+   ],
+   "a": {
+    "capital": "Damasco",
+    "moeda": "libra síria",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Líbano",
+   "t": "país",
+   "al": [
+    "libano"
+   ],
+   "a": {
+    "capital": "Beirute",
+    "moeda": "libra libanesa",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Jordânia",
+   "t": "país",
+   "al": [
+    "jordania"
+   ],
+   "a": {
+    "capital": "Amã",
+    "moeda": "dinar jordaniano",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Israel",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Jerusalém (disputada)",
+    "moeda": "novo shekel",
+    "continente": "Ásia",
+    "idioma": "hebraico"
+   }
+  },
+  {
+   "n": "Arábia Saudita",
+   "t": "país",
+   "al": [
+    "arabia saudita"
+   ],
+   "a": {
+    "capital": "Riade",
+    "moeda": "riyal saudita",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Iêmen",
+   "t": "país",
+   "al": [
+    "iemen"
+   ],
+   "a": {
+    "capital": "Sanaa",
+    "moeda": "rial iemenita",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Omã",
+   "t": "país",
+   "al": [
+    "oma"
+   ],
+   "a": {
+    "capital": "Mascate",
+    "moeda": "rial omani",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Emirados Árabes Unidos",
+   "t": "país",
+   "al": [
+    "emirados arabes unidos"
+   ],
+   "a": {
+    "capital": "Abu Dhabi",
+    "moeda": "dirham",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Catar",
+   "t": "país",
+   "al": [
+    "qatar"
+   ],
+   "a": {
+    "capital": "Doha",
+    "moeda": "riyal catariano",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Kuwait",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Cidade do Kuwait",
+    "moeda": "dinar kuwaitiano",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Bahrein",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Manama",
+    "moeda": "dinar bareinita",
+    "continente": "Ásia",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Maldivas",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Malé",
+    "moeda": "rufiyaa",
+    "continente": "Ásia",
+    "idioma": "divehi"
+   }
+  },
+  {
+   "n": "Taiwan",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Taipei",
+    "moeda": "dólar taiwanês",
+    "continente": "Ásia",
+    "idioma": "mandarim"
+   }
+  },
+  {
+   "n": "Egito",
+   "t": "país",
+   "al": [
+    "egypt"
+   ],
+   "a": {
+    "capital": "Cairo",
+    "moeda": "libra egípcia",
+    "continente": "África",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Nigéria",
+   "t": "país",
+   "al": [
+    "nigeria"
+   ],
+   "a": {
+    "capital": "Abuja",
+    "moeda": "naira",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "África do Sul",
+   "t": "país",
+   "al": [
+    "africa do sul"
+   ],
+   "a": {
+    "capital": "Pretória (Cidade do Cabo legislativa, Bloemfontein judicial)",
+    "moeda": "rand",
+    "continente": "África",
+    "idioma": "11 línguas oficiais"
+   }
+  },
+  {
+   "n": "Quênia",
+   "t": "país",
+   "al": [
+    "quenia"
+   ],
+   "a": {
+    "capital": "Nairóbi",
+    "moeda": "xelim queniano",
+    "continente": "África",
+    "idioma": "suaíli e inglês"
+   }
+  },
+  {
+   "n": "Etiópia",
+   "t": "país",
+   "al": [
+    "etiopia"
+   ],
+   "a": {
+    "capital": "Adis Abeba",
+    "moeda": "birr",
+    "continente": "África",
+    "idioma": "amárico"
+   }
+  },
+  {
+   "n": "Argélia",
+   "t": "país",
+   "al": [
+    "argelia"
+   ],
+   "a": {
+    "capital": "Argel",
+    "moeda": "dinar argelino",
+    "continente": "África",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Marrocos",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Rabat",
+    "moeda": "dirham marroquino",
+    "continente": "África",
+    "idioma": "árabe e berbere"
+   }
+  },
+  {
+   "n": "Tunísia",
+   "t": "país",
+   "al": [
+    "tunisia"
+   ],
+   "a": {
+    "capital": "Túnis",
+    "moeda": "dinar tunisiano",
+    "continente": "África",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Líbia",
+   "t": "país",
+   "al": [
+    "libia"
+   ],
+   "a": {
+    "capital": "Trípoli",
+    "moeda": "dinar líbio",
+    "continente": "África",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Sudão",
+   "t": "país",
+   "al": [
+    "sudao"
+   ],
+   "a": {
+    "capital": "Cartum",
+    "moeda": "libra sudanesa",
+    "continente": "África",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Sudão do Sul",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Juba",
+    "moeda": "libra sul-sudanesa",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Gana",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Acra",
+    "moeda": "cedi",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Costa do Marfim",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Yamoussoukro",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Senegal",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Dacar",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Mali",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Bamako",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Níger",
+   "t": "país",
+   "al": [
+    "niger"
+   ],
+   "a": {
+    "capital": "Niamey",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Burkina Faso",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Uagadugu",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Guiné",
+   "t": "país",
+   "al": [
+    "guine"
+   ],
+   "a": {
+    "capital": "Conacri",
+    "moeda": "franco guineense",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Guiné-Bissau",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Bissau",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "português"
+   }
+  },
+  {
+   "n": "Serra Leoa",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Freetown",
+    "moeda": "leone",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Libéria",
+   "t": "país",
+   "al": [
+    "liberia"
+   ],
+   "a": {
+    "capital": "Monróvia",
+    "moeda": "dólar liberiano",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Togo",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Lomé",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Benim",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Porto Novo",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Camarões",
+   "t": "país",
+   "al": [
+    "camaroes"
+   ],
+   "a": {
+    "capital": "Yaoundé",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês e inglês"
+   }
+  },
+  {
+   "n": "Chade",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "N'Djamena",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "árabe e francês"
+   }
+  },
+  {
+   "n": "República Centro-Africana",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Bangui",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "República do Congo",
+   "t": "país",
+   "al": [
+    "congo"
+   ],
+   "a": {
+    "capital": "Brazzaville",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "República Democrática do Congo",
+   "t": "país",
+   "al": [
+    "rd congo",
+    "congo"
+   ],
+   "a": {
+    "capital": "Kinshasa",
+    "moeda": "franco congolês",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Gabão",
+   "t": "país",
+   "al": [
+    "gabao"
+   ],
+   "a": {
+    "capital": "Libreville",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "francês"
+   }
+  },
+  {
+   "n": "Guiné Equatorial",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Malabo",
+    "moeda": "franco CFA",
+    "continente": "África",
+    "idioma": "espanhol, francês e português"
+   }
+  },
+  {
+   "n": "Angola",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Luanda",
+    "moeda": "kwanza",
+    "continente": "África",
+    "idioma": "português"
+   }
+  },
+  {
+   "n": "Moçambique",
+   "t": "país",
+   "al": [
+    "mocambique"
+   ],
+   "a": {
+    "capital": "Maputo",
+    "moeda": "metical",
+    "continente": "África",
+    "idioma": "português"
+   }
+  },
+  {
+   "n": "Zâmbia",
+   "t": "país",
+   "al": [
+    "zambia"
+   ],
+   "a": {
+    "capital": "Lusaka",
+    "moeda": "kwacha",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Zimbábue",
+   "t": "país",
+   "al": [
+    "zimbabue"
+   ],
+   "a": {
+    "capital": "Harare",
+    "moeda": "dólar zimbabuano",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Malaui",
+   "t": "país",
+   "al": [
+    "malawi"
+   ],
+   "a": {
+    "capital": "Lilongwe",
+    "moeda": "kwacha",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Tanzânia",
+   "t": "país",
+   "al": [
+    "tanzania"
+   ],
+   "a": {
+    "capital": "Dodoma",
+    "moeda": "xelim tanzaniano",
+    "continente": "África",
+    "idioma": "suaíli e inglês"
+   }
+  },
+  {
+   "n": "Uganda",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Kampala",
+    "moeda": "xelim ugandense",
+    "continente": "África",
+    "idioma": "inglês e suaíli"
+   }
+  },
+  {
+   "n": "Ruanda",
+   "t": "país",
+   "al": [
+    "rwanda"
+   ],
+   "a": {
+    "capital": "Kigali",
+    "moeda": "franco ruandês",
+    "continente": "África",
+    "idioma": "quiniaruanda, inglês e francês"
+   }
+  },
+  {
+   "n": "Burundi",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Gitega",
+    "moeda": "franco burundinês",
+    "continente": "África",
+    "idioma": "quirundi"
+   }
+  },
+  {
+   "n": "Somália",
+   "t": "país",
+   "al": [
+    "somalia"
+   ],
+   "a": {
+    "capital": "Mogadíscio",
+    "moeda": "xelim somaliano",
+    "continente": "África",
+    "idioma": "somali e árabe"
+   }
+  },
+  {
+   "n": "Djibuti",
+   "t": "país",
+   "al": [
+    "jibuti"
+   ],
+   "a": {
+    "capital": "Djibuti",
+    "moeda": "franco djibutiano",
+    "continente": "África",
+    "idioma": "árabe e francês"
+   }
+  },
+  {
+   "n": "Eritreia",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Asmara",
+    "moeda": "nakfa",
+    "continente": "África",
+    "idioma": "tigrínia e árabe"
+   }
+  },
+  {
+   "n": "Namíbia",
+   "t": "país",
+   "al": [
+    "namibia"
+   ],
+   "a": {
+    "capital": "Windhoek",
+    "moeda": "dólar namibiano",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Botsuana",
+   "t": "país",
+   "al": [
+    "botswana"
+   ],
+   "a": {
+    "capital": "Gaborone",
+    "moeda": "pula",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Lesoto",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Maseru",
+    "moeda": "loti",
+    "continente": "África",
+    "idioma": "sesoto e inglês"
+   }
+  },
+  {
+   "n": "Essuatíni",
+   "t": "país",
+   "al": [
+    "suazilândia",
+    "swazilandia"
+   ],
+   "a": {
+    "capital": "Mbabane",
+    "moeda": "lilangeni",
+    "continente": "África",
+    "idioma": "inglês e suázi"
+   }
+  },
+  {
+   "n": "Madagascar",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Antananarivo",
+    "moeda": "ariary",
+    "continente": "África",
+    "idioma": "malgaxe e francês"
+   }
+  },
+  {
+   "n": "Maurício",
+   "t": "país",
+   "al": [
+    "mauricio"
+   ],
+   "a": {
+    "capital": "Port Louis",
+    "moeda": "rupia mauriciana",
+    "continente": "África",
+    "idioma": "inglês e francês"
+   }
+  },
+  {
+   "n": "Seicheles",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Vitória",
+    "moeda": "rupia seichelense",
+    "continente": "África",
+    "idioma": "crioulo, inglês e francês"
+   }
+  },
+  {
+   "n": "Comores",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Moroni",
+    "moeda": "franco comoriano",
+    "continente": "África",
+    "idioma": "árabe e francês"
+   }
+  },
+  {
+   "n": "Cabo Verde",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Praia",
+    "moeda": "escudo cabo-verdiano",
+    "continente": "África",
+    "idioma": "português"
+   }
+  },
+  {
+   "n": "São Tomé e Príncipe",
+   "t": "país",
+   "al": [
+    "sao tome e principe"
+   ],
+   "a": {
+    "capital": "São Tomé",
+    "moeda": "dobra",
+    "continente": "África",
+    "idioma": "português"
+   }
+  },
+  {
+   "n": "Mauritânia",
+   "t": "país",
+   "al": [
+    "mauritania"
+   ],
+   "a": {
+    "capital": "Nouakchott",
+    "moeda": "ouguiya",
+    "continente": "África",
+    "idioma": "árabe"
+   }
+  },
+  {
+   "n": "Gâmbia",
+   "t": "país",
+   "al": [
+    "gambia"
+   ],
+   "a": {
+    "capital": "Banjul",
+    "moeda": "dalasi",
+    "continente": "África",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Austrália",
+   "t": "país",
+   "al": [
+    "australia"
+   ],
+   "a": {
+    "capital": "Camberra",
+    "moeda": "dólar australiano",
+    "continente": "Oceania",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Nova Zelândia",
+   "t": "país",
+   "al": [
+    "nova zelandia"
+   ],
+   "a": {
+    "capital": "Wellington",
+    "moeda": "dólar neozelandês",
+    "continente": "Oceania",
+    "idioma": "inglês e maori"
+   }
+  },
+  {
+   "n": "Papua-Nova Guiné",
+   "t": "país",
+   "al": [
+    "papua nova guine"
+   ],
+   "a": {
+    "capital": "Port Moresby",
+    "moeda": "kina",
+    "continente": "Oceania",
+    "idioma": "inglês e tok pisin"
+   }
+  },
+  {
+   "n": "Fiji",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Suva",
+    "moeda": "dólar fijiano",
+    "continente": "Oceania",
+    "idioma": "inglês e fijiano"
+   }
+  },
+  {
+   "n": "Ilhas Salomão",
+   "t": "país",
+   "al": [
+    "ilhas salomao"
+   ],
+   "a": {
+    "capital": "Honiara",
+    "moeda": "dólar das Ilhas Salomão",
+    "continente": "Oceania",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Vanuatu",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Port Vila",
+    "moeda": "vatu",
+    "continente": "Oceania",
+    "idioma": "bislama, inglês e francês"
+   }
+  },
+  {
+   "n": "Samoa",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Apia",
+    "moeda": "tala",
+    "continente": "Oceania",
+    "idioma": "samoano e inglês"
+   }
+  },
+  {
+   "n": "Tonga",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Nuku'alofa",
+    "moeda": "pa'anga",
+    "continente": "Oceania",
+    "idioma": "tonganês e inglês"
+   }
+  },
+  {
+   "n": "Kiribati",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Tarawa",
+    "moeda": "dólar australiano",
+    "continente": "Oceania",
+    "idioma": "kiribatiano e inglês"
+   }
+  },
+  {
+   "n": "Micronésia",
+   "t": "país",
+   "al": [
+    "micronesia"
+   ],
+   "a": {
+    "capital": "Palikir",
+    "moeda": "dólar americano",
+    "continente": "Oceania",
+    "idioma": "inglês"
+   }
+  },
+  {
+   "n": "Palau",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Ngerulmud",
+    "moeda": "dólar americano",
+    "continente": "Oceania",
+    "idioma": "palauano e inglês"
+   }
+  },
+  {
+   "n": "Ilhas Marshall",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Majuro",
+    "moeda": "dólar americano",
+    "continente": "Oceania",
+    "idioma": "marshalês e inglês"
+   }
+  },
+  {
+   "n": "Nauru",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Yaren (sem capital oficial)",
+    "moeda": "dólar australiano",
+    "continente": "Oceania",
+    "idioma": "nauruano"
+   }
+  },
+  {
+   "n": "Tuvalu",
+   "t": "país",
+   "al": [],
+   "a": {
+    "capital": "Funafuti",
+    "moeda": "dólar australiano",
+    "continente": "Oceania",
+    "idioma": "tuvaluano"
+   }
+  }
+ ]
+}

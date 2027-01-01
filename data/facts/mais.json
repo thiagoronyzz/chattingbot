@@ -1,0 +1,843 @@
+{
+ "categoria": "mais",
+ "entidades": [
+  {
+   "n": "Carlos Drummond de Andrade",
+   "al": [
+    "drummond",
+    "carlos drummond"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1902",
+    "morte": "1987",
+    "obras": "Sentimento do Mundo (1940) e No Meio do Caminho",
+    "descrição": "poeta mineiro de Itabira, autor de Sentimento do Mundo e do poema No Meio do Caminho, marco do modernismo"
+   },
+   "t": "poeta"
+  },
+  {
+   "n": "Sentimento do Mundo",
+   "al": [
+    "sentimento do mundo"
+   ],
+   "a": {
+    "autor": "Carlos Drummond de Andrade",
+    "ano": "1940",
+    "descrição": "livro de poemas de Drummond, com o poema No Meio do Caminho"
+   },
+   "t": "obra literária"
+  },
+  {
+   "n": "Castro Alves",
+   "al": [
+    "castro alves",
+    "poeta dos escravos"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1847",
+    "morte": "1871",
+    "descrição": "poeta baiano abolicionista, conhecido como o poeta dos escravos, autor de O Navio Negreiro"
+   },
+   "t": "poeta"
+  },
+  {
+   "n": "O Navio Negreiro",
+   "al": [
+    "navio negreiro"
+   ],
+   "a": {
+    "autor": "Castro Alves",
+    "ano": "1869",
+    "descrição": "poema abolicionista que denuncia o tráfico de escravizados"
+   },
+   "t": "poema"
+  },
+  {
+   "n": "Gonçalves Dias",
+   "al": [
+    "goncalves dias"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1823",
+    "morte": "1864",
+    "descrição": "poeta romântico autor de Canção do Exílio, com o verso \"Minha terra tem palmeiras\""
+   },
+   "t": "poeta"
+  },
+  {
+   "n": "Canção do Exílio",
+   "al": [
+    "cancao do exilio"
+   ],
+   "a": {
+    "autor": "Gonçalves Dias",
+    "ano": "1843",
+    "descrição": "poema romântico com o verso \"Minha terra tem palmeiras, onde canta a sabiá\""
+   },
+   "t": "poema"
+  },
+  {
+   "n": "Olavo Bilac",
+   "al": [
+    "olavo bilac"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1865",
+    "morte": "1918",
+    "descrição": "poeta parnasiano, autor da letra do Hino à Bandeira"
+   },
+   "t": "poeta"
+  },
+  {
+   "n": "Manuel Bandeira",
+   "al": [
+    "manuel bandeira"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1886",
+    "morte": "1968",
+    "descrição": "poeta modernista autor de Vou-me Embora pra Pasárgada"
+   },
+   "t": "poeta"
+  },
+  {
+   "n": "João Cabral de Melo Neto",
+   "al": [
+    "joao cabral"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1920",
+    "morte": "1999",
+    "descrição": "poeta pernambucano autor de Morte e Vida Severina"
+   },
+   "t": "poeta"
+  },
+  {
+   "n": "Fernando Pessoa",
+   "al": [
+    "fernando pessoa",
+    "heteronimos"
+   ],
+   "a": {
+    "nacionalidade": "Portugal",
+    "nascimento": "1888",
+    "morte": "1935",
+    "descrição": "poeta português dos heterônimos Álvaro de Campos, Ricardo Reis e Alberto Caeiro"
+   },
+   "t": "poeta"
+  },
+  {
+   "n": "Álvaro de Campos",
+   "al": [
+    "alvaro de campos"
+   ],
+   "a": {
+    "autor": "Fernando Pessoa",
+    "descrição": "heterônimo futurista de Fernando Pessoa, autor de Ode Triunfal"
+   },
+   "t": "heterônimo"
+  },
+  {
+   "n": "Ricardo Reis",
+   "al": [
+    "ricardo reis"
+   ],
+   "a": {
+    "autor": "Fernando Pessoa",
+    "descrição": "heterônimo clássico de Fernando Pessoa, autor de odes"
+   },
+   "t": "heterônimo"
+  },
+  {
+   "n": "Érico Veríssimo",
+   "al": [
+    "erico verissimo"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1905",
+    "morte": "1975",
+    "descrição": "escritor gaúcho autor de O Tempo e o Vento"
+   },
+   "t": "escritor"
+  },
+  {
+   "n": "O Tempo e o Vento",
+   "al": [
+    "tempo e o vento"
+   ],
+   "a": {
+    "autor": "Érico Veríssimo",
+    "ano": "1949",
+    "descrição": "trilogia sobre a formação do Rio Grande do Sul"
+   },
+   "t": "obra literária"
+  },
+  {
+   "n": "Lima Barreto",
+   "al": [
+    "lima barreto"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1881",
+    "morte": "1922",
+    "descrição": "autor de Triste Fim de Policarpo Quaresma, crítico do Rio de Janeiro republicano"
+   },
+   "t": "escritor"
+  },
+  {
+   "n": "Triste Fim de Policarpo Quaresma",
+   "al": [
+    "policarpo quaresma"
+   ],
+   "a": {
+    "autor": "Lima Barreto",
+    "ano": "1915",
+    "descrição": "romance sobre um nacionalista ingênuo"
+   },
+   "t": "obra literária"
+  },
+  {
+   "n": "José Lins do Rego",
+   "al": [
+    "jose lins do rego"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1901",
+    "morte": "1957",
+    "descrição": "autor de Menino de Engenho, do ciclo da cana-de-açúcar"
+   },
+   "t": "escritor"
+  },
+  {
+   "n": "Cecília Meireles",
+   "al": [
+    "cecilia meireles"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1901",
+    "morte": "1964",
+    "descrição": "poeta e educadora autora de Ou Isto ou Aquilo e Romanceiro da Inconfidência"
+   },
+   "t": "poeta"
+  },
+  {
+   "n": "Anita Malfatti",
+   "al": [
+    "anita malfatti"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1889",
+    "morte": "1964",
+    "descrição": "pintora modernista de O Homem Amarelo, participante da Semana de 22"
+   },
+   "t": "pintora"
+  },
+  {
+   "n": "Di Cavalcanti",
+   "al": [
+    "di cavalcanti"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1897",
+    "morte": "1976",
+    "descrição": "modernista carioca que retratou a boemia e o samba"
+   },
+   "t": "pintor"
+  },
+  {
+   "n": "Ariano Suassuna",
+   "al": [
+    "ariano suassuna"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1927",
+    "morte": "2014",
+    "descrição": "autor de O Auto da Compadecida, do movimento armorial"
+   },
+   "t": "escritor"
+  },
+  {
+   "n": "Rocha sedimentar",
+   "al": [
+    "sedimentar",
+    "rochas sedimentares"
+   ],
+   "a": {
+    "descrição": "rocha formada pelo acúmulo e compactação de camadas de sedimentos ao longo do tempo, como calcário e arenito"
+   },
+   "t": "rocha"
+  },
+  {
+   "n": "Rocha ígnea",
+   "al": [
+    "magmatica",
+    "rochas igneas"
+   ],
+   "a": {
+    "descrição": "rocha formada pelo resfriamento do magma ou da lava, como basalto e granito"
+   },
+   "t": "rocha"
+  },
+  {
+   "n": "Rocha metamórfica",
+   "al": [
+    "metamorfica",
+    "rochas metamorficas"
+   ],
+   "a": {
+    "descrição": "rocha transformada por calor e pressão, como mármore e gnaisse"
+   },
+   "t": "rocha"
+  },
+  {
+   "n": "Granito",
+   "al": [
+    "granito"
+   ],
+   "a": {
+    "descrição": "rocha ígnea intrusiva muito usada na construção civil"
+   },
+   "t": "rocha"
+  },
+  {
+   "n": "Basalto",
+   "al": [
+    "basalto"
+   ],
+   "a": {
+    "descrição": "rocha ígnea extrusiva escura, formada por lava resfriada"
+   },
+   "t": "rocha"
+  },
+  {
+   "n": "Calcário",
+   "al": [
+    "calcario"
+   ],
+   "a": {
+    "descrição": "rocha sedimentar de carbonato de cálcio, matéria-prima do cimento"
+   },
+   "t": "rocha"
+  },
+  {
+   "n": "Mármore",
+   "al": [
+    "marmore"
+   ],
+   "a": {
+    "descrição": "rocha metamórfica originada do calcário, usada em esculturas"
+   },
+   "t": "rocha"
+  },
+  {
+   "n": "Arenito",
+   "al": [
+    "arenito"
+   ],
+   "a": {
+    "descrição": "rocha sedimentar formada por grãos de areia compactados"
+   },
+   "t": "rocha"
+  },
+  {
+   "n": "Diamante",
+   "al": [
+    "diamante"
+   ],
+   "a": {
+    "dureza": "10",
+    "descrição": "mineral mais duro da natureza, nota 10 na escala de Mohs, forma alotrópica do carbono"
+   },
+   "t": "mineral"
+  },
+  {
+   "n": "Talco",
+   "al": [
+    "talco"
+   ],
+   "a": {
+    "dureza": "1",
+    "descrição": "mineral mais macio, nota 1 na escala de Mohs"
+   },
+   "t": "mineral"
+  },
+  {
+   "n": "Placa tectônica",
+   "al": [
+    "placa tectonica",
+    "tectonica de placas"
+   ],
+   "a": {
+    "descrição": "blocos da crosta terrestre que se movem e causam terremotos e vulcões"
+   },
+   "t": "conceito"
+  },
+  {
+   "n": "Terremoto",
+   "al": [
+    "terremoto",
+    "abalo sismico"
+   ],
+   "a": {
+    "descrição": "vibração da crosta terrestre medida pela escala Richter, causada pelo movimento de placas"
+   },
+   "t": "fenômeno"
+  },
+  {
+   "n": "Tsunami",
+   "al": [
+    "tsunami",
+    "maremoto"
+   ],
+   "a": {
+    "descrição": "onda gigante provocada por terremotos ou erupções no fundo do mar"
+   },
+   "t": "fenômeno"
+  },
+  {
+   "n": "Crosta terrestre",
+   "al": [
+    "crosta terrestre"
+   ],
+   "a": {
+    "descrição": "camada mais externa da Terra, onde vivemos, com espessura de 5 a 70 km"
+   },
+   "t": "camada"
+  },
+  {
+   "n": "Manto",
+   "al": [
+    "manto terrestre"
+   ],
+   "a": {
+    "descrição": "camada intermediária da Terra, com magma que alimenta vulcões"
+   },
+   "t": "camada"
+  },
+  {
+   "n": "Núcleo da Terra",
+   "al": [
+    "nucleo da terra"
+   ],
+   "a": {
+    "descrição": "centro da Terra, com ferro e níquel, e temperatura acima de 5.000 °C"
+   },
+   "t": "camada"
+  },
+  {
+   "n": "James Naismith",
+   "al": [
+    "naismith",
+    "criador do basquete"
+   ],
+   "a": {
+    "nacionalidade": "Canadá",
+    "nascimento": "1861",
+    "morte": "1939",
+    "descrição": "criador do basquete em 1891, usando cestas de pêssego em Springfield, Estados Unidos"
+   },
+   "t": "esportista"
+  },
+  {
+   "n": "Basquete",
+   "al": [
+    "basquete",
+    "basketball"
+   ],
+   "a": {
+    "origem": "Estados Unidos",
+    "criador": "James Naismith",
+    "ano": "1891",
+    "descrição": "esporte criado em 1891 por James Naismith, com cinco jogadores por equipe e uma cesta"
+   },
+   "t": "esporte"
+  },
+  {
+   "n": "Futebol",
+   "al": [
+    "futebol",
+    "football"
+   ],
+   "a": {
+    "origem": "Inglaterra",
+    "ano": "1863",
+    "descrição": "esporte cujas primeiras regras oficiais surgiram na Inglaterra em 1863, com a Football Association, em Londres"
+   },
+   "t": "esporte"
+  },
+  {
+   "n": "Regras do futebol",
+   "al": [
+    "regras do futebol",
+    "futebol moderno"
+   ],
+   "a": {
+    "origem": "Inglaterra",
+    "ano": "1863",
+    "descrição": "as primeiras regras oficiais do futebol moderno foram escritas na Inglaterra, pela Football Association, fundada em Londres em 1863"
+   },
+   "t": "regra"
+  },
+  {
+   "n": "Vôlei",
+   "al": [
+    "volei",
+    "volleyball"
+   ],
+   "a": {
+    "origem": "Estados Unidos",
+    "criador": "William Morgan",
+    "ano": "1895",
+    "descrição": "esporte criado por William Morgan em 1895, com rede e seis jogadores por lado"
+   },
+   "t": "esporte"
+  },
+  {
+   "n": "Pierre de Coubertin",
+   "al": [
+    "coubertin"
+   ],
+   "a": {
+    "nacionalidade": "França",
+    "nascimento": "1863",
+    "morte": "1937",
+    "descrição": "idealizador dos Jogos Olímpicos modernos, em 1896"
+   },
+   "t": "esportista"
+  },
+  {
+   "n": "Maratona",
+   "al": [
+    "maratona"
+   ],
+   "a": {
+    "origem": "Grécia",
+    "distância": "42,195 km",
+    "descrição": "prova de 42,195 km inspirada na corrida de Fidípides de Maratona a Atenas"
+   },
+   "t": "prova"
+  },
+  {
+   "n": "Pelé (esporte)",
+   "al": [
+    "pele"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1940",
+    "morte": "2022",
+    "descrição": "único tricampeão mundial, eleito Atleta do Século pelo COI"
+   },
+   "t": "futebolista"
+  },
+  {
+   "n": "Deserto de Gobi",
+   "al": [
+    "gobi",
+    "deserto de gobi"
+   ],
+   "a": {
+    "local": "entre a China e a Mongólia",
+    "área": "cerca de 1,3 milhão de km²",
+    "descrição": "grande deserto frio da Ásia Central, entre a China e a Mongólia, com invernos rigorosos e neve"
+   },
+   "t": "deserto"
+  },
+  {
+   "n": "Deserto do Atacama (Chile)",
+   "al": [
+    "atacama chile"
+   ],
+   "a": {
+    "local": "Chile",
+    "descrição": "deserto não polar mais árido do mundo, no norte do Chile, com áreas sem chuva por décadas"
+   },
+   "t": "deserto"
+  },
+  {
+   "n": "Deserto da Arábia",
+   "al": [
+    "deserto da arabia"
+   ],
+   "a": {
+    "local": "Oriente Médio",
+    "área": "cerca de 2,3 milhões de km²",
+    "descrição": "grande deserto de areia que cobre a península Arábica"
+   },
+   "t": "deserto"
+  },
+  {
+   "n": "Deserto do Kalahari",
+   "al": [
+    "kalahari"
+   ],
+   "a": {
+    "local": "sul da África",
+    "descrição": "deserto de savana no Botsuana, Namíbia e África do Sul"
+   },
+   "t": "deserto"
+  },
+  {
+   "n": "Deserto de Sonora",
+   "al": [
+    "sonora"
+   ],
+   "a": {
+    "local": "Estados Unidos e México",
+    "descrição": "deserto quente do sudoeste norte-americano, com cactos saguaro"
+   },
+   "t": "deserto"
+  },
+  {
+   "n": "Fronteiras do Brasil",
+   "al": [
+    "fronteiras do brasil",
+    "quais paises nao fazem fronteira com o brasil"
+   ],
+   "a": {
+    "descrição": "o Brasil faz fronteira com 10 países e não faz fronteira com Chile e Equador, os dois únicos da América do Sul fora da lista"
+   },
+   "t": "fronteira"
+  },
+  {
+   "n": "Amazônia Legal",
+   "al": [
+    "amazonia legal"
+   ],
+   "a": {
+    "local": "Brasil",
+    "descrição": "área de 5 milhões de km² que abrange nove estados brasileiros, onde está a maior floresta tropical do mundo"
+   },
+   "t": "região"
+  },
+  {
+   "n": "Cerrado (savana)",
+   "al": [
+    "cerrado savana"
+   ],
+   "a": {
+    "local": "Brasil central",
+    "descrição": "savana brasileira com árvores retorcidas e grande biodiversidade, ameaçada pelo agronegócio"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Caatinga (sertão)",
+   "al": [
+    "caatinga sertao",
+    "vegetacao de espinhos"
+   ],
+   "a": {
+    "local": "sertão nordestino",
+    "descrição": "bioma de vegetação de espinhos, xerófila, adaptada à seca do sertão nordestino"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Pantanal (planícies)",
+   "al": [
+    "pantanal planicies",
+    "planicies alagadas"
+   ],
+   "a": {
+    "local": "Centro-Oeste do Brasil",
+    "descrição": "planícies alagadas do Centro-Oeste com enorme diversidade de aves, como tuiuiús e araras"
+   },
+   "t": "bioma"
+  },
+  {
+   "n": "Oceano Ártico (frio)",
+   "al": [
+    "artico frio",
+    "menor oceano"
+   ],
+   "a": {
+    "local": "Polo Norte",
+    "descrição": "menor e mais frio dos oceanos, coberto de gelo durante quase todo o ano"
+   },
+   "t": "oceano"
+  },
+  {
+   "n": "Bossa nova",
+   "al": [
+    "bossa nova"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "ano": "1958",
+    "descrição": "estilo musical brasileiro surgido no fim dos anos 1950, que mistura samba com jazz, com João Gilberto e Tom Jobim"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Samba",
+   "al": [
+    "samba"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "descrição": "gênero musical afro-brasileiro nascido no Rio de Janeiro, com ritmo binário e rodas de percussão"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Choro",
+   "al": [
+    "choro",
+    "chorinho"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "descrição": "gênero instrumental brasileiro do século XIX, com flauta, cavaquinho e violão"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Frevo",
+   "al": [
+    "frevo"
+   ],
+   "a": {
+    "origem": "Pernambuco",
+    "descrição": "ritmo de carnaval pernambucano com passos acrobáticos, Patrimônio da Humanidade",
+    "estado": "Pernambuco"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Maracatu",
+   "al": [
+    "maracatu"
+   ],
+   "a": {
+    "origem": "Pernambuco",
+    "descrição": "ritmo afro-brasileiro de cortejo carnavalesco, com tambores e personagens"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Axé",
+   "al": [
+    "axe"
+   ],
+   "a": {
+    "origem": "Bahia",
+    "descrição": "ritmo baiano de carnaval, com percussão e coreografia"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Forró",
+   "al": [
+    "forro",
+    "forro pe de serra"
+   ],
+   "a": {
+    "origem": "Nordeste do Brasil",
+    "descrição": "ritmo nordestino de dança, com sanfona, zabumba e triângulo, de Luiz Gonzaga ao pé-de-serra"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "MPB",
+   "al": [
+    "mpb",
+    "musica popular brasileira"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "ano": "1965",
+    "descrição": "música popular brasileira, surgida nos festivais dos anos 1960 com Chico Buarque e Elis Regina"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Tropicália",
+   "al": [
+    "tropicalismo",
+    "tropicalia"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "ano": "1967",
+    "descrição": "movimento musical e cultural de Caetano Veloso e Gilberto Gil, com o disco Tropicália"
+   },
+   "t": "movimento"
+  },
+  {
+   "n": "Rock brasileiro",
+   "al": [
+    "rock nacional",
+    "br rock"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "ano": "1982",
+    "descrição": "rock nacional dos anos 1980, com Legião Urbana, Titãs e Barão Vermelho"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Jazz",
+   "al": [
+    "jazz"
+   ],
+   "a": {
+    "origem": "Estados Unidos",
+    "descrição": "gênero afro-americano de improvisação, nascido em Nova Orleans"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Rock",
+   "al": [
+    "rock and roll",
+    "rock'n'roll"
+   ],
+   "a": {
+    "origem": "Estados Unidos",
+    "ano": "1950",
+    "descrição": "gênero nascido do blues e do country nos anos 1950, com Elvis Presley"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Reggae",
+   "al": [
+    "reggae"
+   ],
+   "a": {
+    "origem": "Jamaica",
+    "ano": "1960",
+    "descrição": "gênero jamaicano de ritmo sincopado, com Bob Marley"
+   },
+   "t": "gênero musical"
+  },
+  {
+   "n": "Hip hop",
+   "al": [
+    "hip hop",
+    "rap"
+   ],
+   "a": {
+    "origem": "Estados Unidos",
+    "ano": "1970",
+    "descrição": "cultura musical nascida no Bronx, com rap, DJ e breakdance"
+   },
+   "t": "gênero musical"
+  }
+ ]
+}

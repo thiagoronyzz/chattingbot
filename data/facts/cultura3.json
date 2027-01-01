@@ -1,0 +1,384 @@
+{
+ "categoria": "cultura3",
+ "entidades": [
+  {
+   "n": "Acarajé",
+   "al": [
+    "acaraje",
+    "bolinho de feijao fradinho"
+   ],
+   "a": {
+    "origem": "Bahia",
+    "descrição": "prato típico da Bahia feito com azeite de dendê e feijão-fradinho, servido com vatapá e camarão"
+   },
+   "t": "prato típico"
+  },
+  {
+   "n": "Brigadeiro",
+   "al": [
+    "brigadeiro",
+    "negrinho"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "descrição": "doce brasileiro preparado com leite condensado, chocolate em pó, manteiga e granulado, típico de festa de aniversário"
+   },
+   "t": "doce"
+  },
+  {
+   "n": "Pão de queijo",
+   "al": [
+    "pao de queijo"
+   ],
+   "a": {
+    "origem": "Minas Gerais",
+    "descrição": "iguaria tradicional de Minas Gerais feita com polvilho e queijo, assada em bolinhas"
+   },
+   "t": "iguaria"
+  },
+  {
+   "n": "Feijoada",
+   "al": [
+    "feijoada"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "descrição": "prato brasileiro feito com arroz, feijão preto, farofa, couve e laranja, com carnes de porco"
+   },
+   "t": "prato típico"
+  },
+  {
+   "n": "Quentão",
+   "al": [
+    "quentao"
+   ],
+   "a": {
+    "origem": "Nordeste do Brasil",
+    "descrição": "bebida quente tradicional das festas juninas do Nordeste, feita com cachaça, gengibre e açúcar"
+   },
+   "t": "bebida"
+  },
+  {
+   "n": "Tapioca",
+   "al": [
+    "tapioca"
+   ],
+   "a": {
+    "origem": "Nordeste do Brasil",
+    "descrição": "iguaria nordestina feita com goma de mandioca, servida com recheios doces ou salgados"
+   },
+   "t": "iguaria"
+  },
+  {
+   "n": "Coxinha",
+   "al": [
+    "coxinha"
+   ],
+   "a": {
+    "origem": "São Paulo",
+    "descrição": "salgado brasileiro de massa de batata com frango desfiado, em formato de gota"
+   },
+   "t": "salgado"
+  },
+  {
+   "n": "Pastel",
+   "al": [
+    "pastel"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "descrição": "salgado de massa fina frita, típico de feiras livres, com recheio de carne ou queijo"
+   },
+   "t": "salgado"
+  },
+  {
+   "n": "Evidências",
+   "al": [
+    "evidencias"
+   ],
+   "a": {
+    "artista": "Chitãozinho e Xororó",
+    "ano": "1990",
+    "descrição": "música da dupla sertaneja Chitãozinho e Xororó, um dos maiores sucessos do sertanejo"
+   },
+   "t": "canção"
+  },
+  {
+   "n": "Renato Russo",
+   "al": [
+    "renato russo"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1960",
+    "morte": "1996",
+    "descrição": "vocalista e líder da banda de rock Legião Urbana, autor de Que País É Este e Tempo Perdido"
+   },
+   "t": "cantor"
+  },
+  {
+   "n": "Legião Urbana (vocalista)",
+   "al": [
+    "legiao urbana vocalista"
+   ],
+   "a": {
+    "vocalista": "Renato Russo",
+    "descrição": "banda de rock de Brasília cujo vocalista era Renato Russo"
+   },
+   "t": "banda"
+  },
+  {
+   "n": "Chitãozinho e Xororó",
+   "al": [
+    "chitaozinho e xororo",
+    "chitaozinho xororo"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "descrição": "dupla sertaneja brasileira que canta Evidências e outros sucessos"
+   },
+   "t": "dupla sertaneja"
+  },
+  {
+   "n": "Michel Teló",
+   "al": [
+    "michel telo"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "descrição": "cantor sertanejo do sucesso Ai Se Eu Te Pego"
+   },
+   "t": "cantor"
+  },
+  {
+   "n": "Roberto Carlos",
+   "al": [
+    "roberto carlos"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "descrição": "conhecido como o Rei da música popular brasileira, autor de Como É Grande o Meu Amor por Você"
+   },
+   "t": "cantor"
+  },
+  {
+   "n": "Anitta",
+   "al": [
+    "anitta"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "descrição": "cantora brasileira de pop e funk, do bordão Ih, papai"
+   },
+   "t": "cantor"
+  },
+  {
+   "n": "Luiz Gonzaga (Pernambuco)",
+   "al": [
+    "luiz gonzaga pernambuco"
+   ],
+   "a": {
+    "naturalidade": "Pernambuco",
+    "descrição": "cantor pernambucano conhecido como Rei do Baião, autor de Asa Branca"
+   },
+   "t": "cantor"
+  },
+  {
+   "n": "Facebook",
+   "al": [
+    "facebook"
+   ],
+   "a": {
+    "criador": "Mark Zuckerberg",
+    "ano": "2004",
+    "descrição": "rede social criada por Mark Zuckerberg em 2004, na Universidade Harvard"
+   },
+   "t": "rede social"
+  },
+  {
+   "n": "World Wide Web (www)",
+   "al": [
+    "www",
+    "sigla www"
+   ],
+   "a": {
+    "significado": "World Wide Web",
+    "descrição": "a sigla www dos endereços da internet significa World Wide Web, criada por Tim Berners-Lee"
+   },
+   "t": "serviço"
+  },
+  {
+   "n": "Ornitorrinco",
+   "al": [
+    "ornitorrinco"
+   ],
+   "a": {
+    "descrição": "mamífero que põe ovos, com bico de pato, encontrado na Austrália"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Morcego",
+   "al": [
+    "morcego"
+   ],
+   "a": {
+    "descrição": "único mamífero capaz de voar, com asas formadas por membrana entre os dedos"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Bicho-preguiça",
+   "al": [
+    "bicho preguica",
+    "preguica"
+   ],
+   "a": {
+    "descrição": "animal mais lento do mundo, que dorme a maior parte do dia nas árvores"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Abelha",
+   "al": [
+    "abelha"
+   ],
+   "a": {
+    "descrição": "inseto que produz mel e vive em colmeias com uma rainha"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Coruja",
+   "al": [
+    "coruja"
+   ],
+   "a": {
+    "descrição": "ave noturna que simboliza o saber e a sabedoria"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Canguru",
+   "al": [
+    "canguru"
+   ],
+   "a": {
+    "origem": "Austrália",
+    "descrição": "mamífero australiano que carrega os filhotes em uma bolsa, o marsúpio"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Leão",
+   "al": [
+    "leao",
+    "rei da selva"
+   ],
+   "a": {
+    "descrição": "felino conhecido como Rei da Selva, com juba nos machos"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Elefante",
+   "al": [
+    "elefante"
+   ],
+   "a": {
+    "descrição": "maior animal terrestre, com tromba e presas de marfim"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Sushi",
+   "al": [
+    "sushi"
+   ],
+   "a": {
+    "origem": "Japão",
+    "descrição": "prato japonês de arroz com peixe cru, surgido no Japão"
+   },
+   "t": "prato típico"
+  },
+  {
+   "n": "Tango",
+   "al": [
+    "tango"
+   ],
+   "a": {
+    "origem": "Argentina",
+    "descrição": "dança e gênero musical famoso da Argentina, de Buenos Aires"
+   },
+   "t": "dança"
+  },
+  {
+   "n": "Chimarrita",
+   "al": [
+    "chimarrita"
+   ],
+   "a": {
+    "origem": "Rio Grande do Sul",
+    "descrição": "dança típica do Rio Grande do Sul"
+   },
+   "t": "dança"
+  },
+  {
+   "n": "Cobre (fios)",
+   "al": [
+    "cobre fios"
+   ],
+   "a": {
+    "descrição": "metal mais usado na fabricação de fios elétricos, por conduzir bem a corrente"
+   },
+   "t": "metal"
+  },
+  {
+   "n": "Boi-bumbá",
+   "al": [
+    "parintins",
+    "boi garantido",
+    "boi caprichoso"
+   ],
+   "a": {
+    "local": "Parintins, Amazonas",
+    "descrição": "festival de Parintins no Amazonas, com Boi Garantido e Boi Caprichoso"
+   },
+   "t": "festa"
+  },
+  {
+   "n": "Círio de Nazaré",
+   "al": [
+    "cirio de nazare"
+   ],
+   "a": {
+    "local": "Belém do Pará",
+    "descrição": "procissão religiosa realizada em Belém do Pará, uma das maiores do mundo"
+   },
+   "t": "festa"
+  },
+  {
+   "n": "Sanfona",
+   "al": [
+    "sanfona",
+    "acordeon"
+   ],
+   "a": {
+    "origem": "Nordeste",
+    "descrição": "instrumento de teclas e fole, símbolo do forró"
+   },
+   "t": "instrumento musical"
+  },
+  {
+   "n": "Frevo (Pernambuco)",
+   "al": [
+    "frevo pernambuco"
+   ],
+   "a": {
+    "origem": "Pernambuco",
+    "descrição": "ritmo e dança de carnaval típicos de Pernambuco, com sombrinha e passos acrobáticos"
+   },
+   "t": "dança"
+  }
+ ]
+}

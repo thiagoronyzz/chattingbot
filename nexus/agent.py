@@ -27,6 +27,7 @@ import numpy as np
 from . import persona
 from .config import ARTIFACT_DIR, CHECKPOINT_PATH, METRICS_PATH, VOCAB_PATH, ModelConfig
 from .corpus import load_heldout, load_knowledge
+from .facts import FactStore, facts_to_documents
 from .intent import SoftmaxIntentClassifier
 from .kb import Document, KnowledgeBase
 from .model import TransformerLM
@@ -100,6 +101,12 @@ class Nexus:
         self.memory = KnowledgeBase.from_json(DATA_DIR / "knowledge.json")
         for d in self.heldout.docs:
             self.memory.add([d])
+
+        # Base de fatos estruturada (entidade -> atributos) e documentos
+        # derivados dela, para a recuperação estatística ver a mesma informação.
+        self.facts = FactStore()
+        self._fact_docs = facts_to_documents(self.facts)
+        self.memory.add(self._fact_docs)
         self.intent = self._load_intent()
         self.metrics = self._load_metrics()
         self._dialog = {k.lower().strip(" ?.!,"): v for k, v in persona.DIALOGUES}
@@ -177,7 +184,32 @@ class Nexus:
                                 conf, question, intent, t0, solution=sol,
                                 answer_value=sol.value)
 
-        # 3) recuperação de memória
+        # 3) consulta estruturada na base de fatos (entidade + relação)
+        hit = self.facts.lookup(question)
+        if hit is not None and hit.score >= 0.70:
+            text = self.facts.compose(hit)
+            tamanho = (f"{self.facts.size():,}".replace(",", ".")
+                       + " entidades / "
+                       + f"{self.facts.n_facts():,}".replace(",", ".")
+                       + " fatos")
+            provenance = (f"\n\n_Base de fatos internos: {hit.entity.categoria} · "
+                          f"{tamanho}_")
+            conf = float(np.clip(0.72 + 0.27 * hit.score, 0.0, 0.99))
+            return self._finish(text + provenance, "base de fatos", conf, question,
+                                intent, t0, answer_value=hit.value,
+                                extra={"fact": {
+                                    "entity": hit.entity.name,
+                                    "type": hit.entity.tipo,
+                                    "relation": hit.relation,
+                                    "value": hit.value,
+                                    "reverse": hit.reverse,
+                                    "score": round(hit.score, 3),
+                                    "steps": hit.steps,
+                                }},
+                                reasoning_steps=hit.steps,
+                                reasoning_method="consulta estruturada (entidade + relação)")
+
+        # 4) recuperação de memória
         docs, probs, rinfo = self._retrieve(question)
         best_prob = float(probs[0]) if len(probs) else 0.0
         best_raw = float(rinfo.get("best_raw", 0.0))
@@ -194,13 +226,13 @@ class Nexus:
                                 retrieval=(docs, probs, rinfo),
                                 answer_value=doc.answer)
 
-        # 4) respostas sociais previstas pelo classificador
+        # 5) respostas sociais previstas pelo classificador
         if intent.label in PERSONA_INTENTS and intent.prob >= 0.45:
             text = self._persona_reply(intent.label, question)
             return self._finish(text, "diálogo", float(min(0.95, intent.prob + 0.3)),
                                 question, intent, t0, retrieval=(docs, probs, rinfo))
 
-        # 5) geração do transformer — liberada apenas se a pergunta está "no domínio"
+        # 6) geração do transformer — liberada apenas se a pergunta está "no domínio"
         if use_language_model:
             ppl_q = self._prompt_perplexity(question)
             if ppl_q <= self.domain_threshold:
@@ -290,7 +322,9 @@ class Nexus:
     def _finish(self, text: str, route: str, confidence: float, question: str,
                 intent, t0: float, solution: Optional[Solution] = None,
                 retrieval=None, generation=None, answer_value=None,
-                extra: Optional[Dict[str, Any]] = None) -> Answer:
+                extra: Optional[Dict[str, Any]] = None,
+                reasoning_steps: Optional[List[str]] = None,
+                reasoning_method: Optional[str] = None) -> Answer:
         diag: Dict[str, Any] = {
             "intent": {
                 "label": intent.label,
@@ -302,6 +336,14 @@ class Nexus:
             "latency_ms": round((time.perf_counter() - t0) * 1000, 2),
             "question": question,
         }
+        if reasoning_steps is not None:
+            diag["reasoning"] = {
+                "intent": "fato",
+                "method": reasoning_method or "consulta estruturada",
+                "verified": True,
+                "steps": reasoning_steps,
+                "value": answer_value,
+            }
         if solution is not None:
             diag["reasoning"] = {
                 "intent": solution.intent,
@@ -345,6 +387,9 @@ class Nexus:
             "params": self.model.num_params if self._model else None,
             "vocab": len(self.tokenizer) if self._tokenizer else None,
             "knowledge_docs": self.kb.size(),
+            "fact_entities": self.facts.size(),
+            "fact_total": self.facts.n_facts(),
+            "fact_docs": len(self._fact_docs),
             "heldout_docs": self.heldout.size(),
             "memory_total": self.memory.size(),
             "intents": len(self.intent.classes),

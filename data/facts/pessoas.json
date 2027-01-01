@@ -1,0 +1,1658 @@
+{
+ "categoria": "pessoas",
+ "entidades": [
+  {
+   "n": "Deodoro da Fonseca",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1889-1891",
+    "numero": "1",
+    "nota": "militar, primeiro presidente do Brasil"
+   }
+  },
+  {
+   "n": "Floriano Peixoto",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1891-1894",
+    "numero": "2",
+    "nota": "militar, consolidou a República"
+   }
+  },
+  {
+   "n": "Prudente de Morais",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1894-1898",
+    "numero": "3",
+    "nota": "primeiro presidente civil"
+   }
+  },
+  {
+   "n": "Campos Sales",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1898-1902",
+    "numero": "4",
+    "nota": "política dos governadores"
+   }
+  },
+  {
+   "n": "Rodrigues Alves",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1902-1906",
+    "numero": "5",
+    "nota": "reforma sanitária do Rio de Janeiro"
+   }
+  },
+  {
+   "n": "Afonso Pena",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1906-1909",
+    "numero": "6",
+    "nota": "morreu no cargo"
+   }
+  },
+  {
+   "n": "Nilo Peçanha",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1909-1910",
+    "numero": "7",
+    "nota": "assumiu com a morte de Afonso Pena"
+   }
+  },
+  {
+   "n": "Hermes da Fonseca",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1910-1914",
+    "numero": "8",
+    "nota": "militar"
+   }
+  },
+  {
+   "n": "Venceslau Brás",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1914-1918",
+    "numero": "9",
+    "nota": "governou durante a Primeira Guerra"
+   }
+  },
+  {
+   "n": "Epitácio Pessoa",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1919-1922",
+    "numero": "10",
+    "nota": "representou o Brasil em Versalhes"
+   }
+  },
+  {
+   "n": "Artur Bernardes",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1922-1926",
+    "numero": "11",
+    "nota": "governo marcado pelo tenentismo"
+   }
+  },
+  {
+   "n": "Washington Luís",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1926-1930",
+    "numero": "12",
+    "nota": "deposto pela Revolução de 1930"
+   }
+  },
+  {
+   "n": "Getúlio Vargas",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1930-1945",
+    "numero": "13",
+    "nota": "Revolução de 1930, Estado Novo e criação da CLT"
+   }
+  },
+  {
+   "n": "Eurico Gaspar Dutra",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1946-1951",
+    "numero": "14",
+    "nota": "militar, governo do Plano SALTE"
+   }
+  },
+  {
+   "n": "Getúlio Vargas (2º mandato)",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1951-1954",
+    "numero": "15",
+    "nota": "voltou pelo voto e se suicidou no cargo"
+   }
+  },
+  {
+   "n": "Juscelino Kubitschek",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1956-1961",
+    "numero": "16",
+    "nota": "construiu Brasília, com o plano de metas \"50 anos em 5\""
+   }
+  },
+  {
+   "n": "Jânio Quadros",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1961",
+    "numero": "17",
+    "nota": "renunciou após sete meses"
+   }
+  },
+  {
+   "n": "João Goulart",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1961-1964",
+    "numero": "18",
+    "nota": "deposto pelo golpe militar de 1964"
+   }
+  },
+  {
+   "n": "Castelo Branco",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1964-1967",
+    "numero": "19",
+    "nota": "primeiro presidente do regime militar"
+   }
+  },
+  {
+   "n": "Costa e Silva",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1967-1969",
+    "numero": "20",
+    "nota": "AI-5 em 1968"
+   }
+  },
+  {
+   "n": "Emílio Médici",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1969-1974",
+    "numero": "21",
+    "nota": "anos de chumbo e milagre econômico"
+   }
+  },
+  {
+   "n": "Ernesto Geisel",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1974-1979",
+    "numero": "22",
+    "nota": "início da abertura política"
+   }
+  },
+  {
+   "n": "João Figueiredo",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1979-1985",
+    "numero": "23",
+    "nota": "último presidente militar"
+   }
+  },
+  {
+   "n": "José Sarney",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1985-1990",
+    "numero": "24",
+    "nota": "primeiro civil após a ditadura, Constituição de 1988"
+   }
+  },
+  {
+   "n": "Fernando Collor",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1990-1992",
+    "numero": "25",
+    "nota": "primeiro presidente eleito por voto direto após 1960, sofreu impeachment"
+   }
+  },
+  {
+   "n": "Itamar Franco",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1992-1995",
+    "numero": "26",
+    "nota": "Plano Real"
+   }
+  },
+  {
+   "n": "Fernando Henrique Cardoso",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "1995-2003",
+    "numero": "27",
+    "nota": "Plano Real e estabilização econômica"
+   }
+  },
+  {
+   "n": "Luiz Inácio Lula da Silva",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "2003-2011",
+    "numero": "28",
+    "nota": "operário e sindicalista, criou o Bolsa Família"
+   }
+  },
+  {
+   "n": "Dilma Rousseff",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "2011-2016",
+    "numero": "29",
+    "nota": "primeira mulher presidenta, sofreu impeachment"
+   }
+  },
+  {
+   "n": "Michel Temer",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "2016-2019",
+    "numero": "30",
+    "nota": "assumiu após o impeachment de Dilma"
+   }
+  },
+  {
+   "n": "Jair Bolsonaro",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "2019-2023",
+    "numero": "31",
+    "nota": "militar e deputado por 27 anos"
+   }
+  },
+  {
+   "n": "Luiz Inácio Lula da Silva (3º mandato)",
+   "t": "presidente do Brasil",
+   "al": [],
+   "a": {
+    "cargo": "presidente do Brasil",
+    "mandato": "2023-atual",
+    "numero": "32",
+    "nota": "voltou ao poder em 2023"
+   }
+  },
+  {
+   "n": "George Washington",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1789-1797",
+    "numero": "1",
+    "nota": "primeiro presidente e herói da independência"
+   }
+  },
+  {
+   "n": "John Adams",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1797-1801",
+    "numero": "2",
+    "nota": "federalista"
+   }
+  },
+  {
+   "n": "Thomas Jefferson",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1801-1809",
+    "numero": "3",
+    "nota": "autor da Declaração de Independência"
+   }
+  },
+  {
+   "n": "James Madison",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1809-1817",
+    "numero": "4",
+    "nota": "pai da Constituição"
+   }
+  },
+  {
+   "n": "James Monroe",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1817-1825",
+    "numero": "5",
+    "nota": "Doutrina Monroe"
+   }
+  },
+  {
+   "n": "John Quincy Adams",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1825-1829",
+    "numero": "6",
+    "nota": "filho de John Adams"
+   }
+  },
+  {
+   "n": "Andrew Jackson",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1829-1837",
+    "numero": "7",
+    "nota": "herói da batalha de Nova Orleans"
+   }
+  },
+  {
+   "n": "Abraham Lincoln",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1861-1865",
+    "numero": "16",
+    "nota": "preservou a União e aboliu a escravidão, assassinado em 1865"
+   }
+  },
+  {
+   "n": "Ulysses Grant",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1869-1877",
+    "numero": "18",
+    "nota": "general da Guerra Civil"
+   }
+  },
+  {
+   "n": "Theodore Roosevelt",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1901-1909",
+    "numero": "26",
+    "nota": "corrida do Big Stick e Canal do Panamá"
+   }
+  },
+  {
+   "n": "Woodrow Wilson",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1913-1921",
+    "numero": "28",
+    "nota": "liderou a criação da Liga das Nações"
+   }
+  },
+  {
+   "n": "Franklin D. Roosevelt",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1933-1945",
+    "numero": "32",
+    "nota": "New Deal e Segunda Guerra Mundial, único eleito quatro vezes"
+   }
+  },
+  {
+   "n": "Harry Truman",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1945-1953",
+    "numero": "33",
+    "nota": "decidiu os bombardeios de Hiroshima e Nagasaki"
+   }
+  },
+  {
+   "n": "Dwight Eisenhower",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1953-1961",
+    "numero": "34",
+    "nota": "general da Segunda Guerra"
+   }
+  },
+  {
+   "n": "John F. Kennedy",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1961-1963",
+    "numero": "35",
+    "nota": "crise dos mísseis e corrida espacial, assassinado em Dallas"
+   }
+  },
+  {
+   "n": "Lyndon Johnson",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1963-1969",
+    "numero": "36",
+    "nota": "programa Great Society e guerra do Vietnã"
+   }
+  },
+  {
+   "n": "Richard Nixon",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1969-1974",
+    "numero": "37",
+    "nota": "renunciou por causa do escândalo Watergate"
+   }
+  },
+  {
+   "n": "Jimmy Carter",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1977-1981",
+    "numero": "39",
+    "nota": "acordos de Camp David"
+   }
+  },
+  {
+   "n": "Ronald Reagan",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1981-1989",
+    "numero": "40",
+    "nota": "final da Guerra Fria"
+   }
+  },
+  {
+   "n": "George H. W. Bush",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1989-1993",
+    "numero": "41",
+    "nota": "Guerra do Golfo"
+   }
+  },
+  {
+   "n": "Bill Clinton",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "1993-2001",
+    "numero": "42",
+    "nota": "boom econômico dos anos 1990"
+   }
+  },
+  {
+   "n": "George W. Bush",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "2001-2009",
+    "numero": "43",
+    "nota": "guerra ao terror após o 11 de setembro"
+   }
+  },
+  {
+   "n": "Barack Obama",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "2009-2017",
+    "numero": "44",
+    "nota": "primeiro presidente negro dos Estados Unidos"
+   }
+  },
+  {
+   "n": "Donald Trump",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "2017-2021",
+    "numero": "45",
+    "nota": "empresário e apresentador de TV"
+   }
+  },
+  {
+   "n": "Joe Biden",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "2021-2025",
+    "numero": "46",
+    "nota": "ex-vice de Obama"
+   }
+  },
+  {
+   "n": "Donald Trump (2º mandato)",
+   "t": "presidente dos Estados Unidos",
+   "al": [],
+   "a": {
+    "cargo": "presidente dos Estados Unidos",
+    "mandato": "2025-atual",
+    "numero": "47",
+    "nota": "voltou ao poder em 2025"
+   }
+  },
+  {
+   "n": "Albert Einstein",
+   "t": "cientista",
+   "al": [
+    "einstein"
+   ],
+   "a": {
+    "nacionalidade": "Alemanha (naturalizado americano)",
+    "nascimento": "1879",
+    "morte": "1955",
+    "descrição": "físico da relatividade e do E=mc², Nobel de Física de 1921"
+   }
+  },
+  {
+   "n": "Isaac Newton",
+   "t": "cientista",
+   "al": [
+    "newton"
+   ],
+   "a": {
+    "nacionalidade": "Inglaterra",
+    "nascimento": "1643",
+    "morte": "1727",
+    "descrição": "formulou as leis do movimento e a lei da gravitação universal, inspirado pela queda de uma maçã"
+   }
+  },
+  {
+   "n": "Charles Darwin",
+   "t": "cientista",
+   "al": [
+    "darwin"
+   ],
+   "a": {
+    "nacionalidade": "Inglaterra",
+    "nascimento": "1809",
+    "morte": "1882",
+    "descrição": "naturalista da teoria da evolução por seleção natural"
+   }
+  },
+  {
+   "n": "Marie Curie",
+   "t": "cientista",
+   "al": [
+    "marie curie",
+    "madame curie"
+   ],
+   "a": {
+    "nacionalidade": "Polônia (naturalizada francesa)",
+    "nascimento": "1867",
+    "morte": "1934",
+    "descrição": "primeira mulher a ganhar um Prêmio Nobel (Física em 1903) e primeira pessoa com dois Nobéis em áreas diferentes (Química em 1911), descobriu o polônio e o rádio"
+   }
+  },
+  {
+   "n": "Galileu Galilei",
+   "t": "cientista",
+   "al": [
+    "galileu",
+    "galileo"
+   ],
+   "a": {
+    "nacionalidade": "Itália",
+    "nascimento": "1564",
+    "morte": "1642",
+    "descrição": "aperfeiçoou o telescópio e defendeu o heliocentrismo"
+   }
+  },
+  {
+   "n": "Nicolau Copérnico",
+   "t": "cientista",
+   "al": [
+    "copernico",
+    "copérnico"
+   ],
+   "a": {
+    "nacionalidade": "Polônia",
+    "nascimento": "1473",
+    "morte": "1543",
+    "descrição": "propôs o modelo heliocêntrico do Sistema Solar"
+   }
+  },
+  {
+   "n": "Nikola Tesla",
+   "t": "cientista",
+   "al": [
+    "tesla"
+   ],
+   "a": {
+    "nacionalidade": "Sérvia (naturalizado americano)",
+    "nascimento": "1856",
+    "morte": "1943",
+    "descrição": "pioneiro da corrente alternada e do motor de indução"
+   }
+  },
+  {
+   "n": "Stephen Hawking",
+   "t": "cientista",
+   "al": [
+    "hawking"
+   ],
+   "a": {
+    "nacionalidade": "Inglaterra",
+    "nascimento": "1942",
+    "morte": "2018",
+    "descrição": "físico dos buracos negros e autor de Uma Breve História do Tempo"
+   }
+  },
+  {
+   "n": "Alan Turing",
+   "t": "cientista",
+   "al": [
+    "turing"
+   ],
+   "a": {
+    "nacionalidade": "Inglaterra",
+    "nascimento": "1912",
+    "morte": "1954",
+    "descrição": "pai da computação e decifrador do código Enigma na Segunda Guerra"
+   }
+  },
+  {
+   "n": "Ada Lovelace",
+   "t": "cientista",
+   "al": [
+    "ada lovelace"
+   ],
+   "a": {
+    "nacionalidade": "Inglaterra",
+    "nascimento": "1815",
+    "morte": "1852",
+    "descrição": "primeira programadora, escreveu o primeiro algoritmo para a máquina analítica"
+   }
+  },
+  {
+   "n": "Grace Hopper",
+   "t": "cientista",
+   "al": [
+    "grace hopper"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1906",
+    "morte": "1992",
+    "descrição": "criadora do compilador e precursora do COBOL"
+   }
+  },
+  {
+   "n": "Rosalind Franklin",
+   "t": "cientista",
+   "al": [
+    "rosalind franklin"
+   ],
+   "a": {
+    "nacionalidade": "Inglaterra",
+    "nascimento": "1920",
+    "morte": "1958",
+    "descrição": "obteve a fotografia 51 que revelou a estrutura do DNA"
+   }
+  },
+  {
+   "n": "Katherine Johnson",
+   "t": "cientista",
+   "al": [
+    "katherine johnson"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1918",
+    "morte": "2020",
+    "descrição": "matemática da NASA que calculou trajetórias das missões Mercury e Apollo"
+   }
+  },
+  {
+   "n": "Santos Dumont",
+   "t": "inventor",
+   "al": [
+    "santos dumont",
+    "santos dumont"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1873",
+    "morte": "1932",
+    "descrição": "pioneiro da aviação, voou com o 14-Bis em Paris em 1906"
+   }
+  },
+  {
+   "n": "Oswaldo Cruz",
+   "t": "médico",
+   "al": [
+    "oswaldo cruz"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1872",
+    "morte": "1917",
+    "descrição": "combateu a febre amarela e a varíola no Rio de Janeiro"
+   }
+  },
+  {
+   "n": "Carlos Chagas",
+   "t": "médico",
+   "al": [
+    "carlos chagas"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1879",
+    "morte": "1934",
+    "descrição": "descobriu a doença de Chagas e seu vetor, o barbeiro"
+   }
+  },
+  {
+   "n": "Vital Brazil",
+   "t": "médico",
+   "al": [
+    "vital brazil"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1865",
+    "morte": "1950",
+    "descrição": "criador do soro antiofídico no Instituto Butantan"
+   }
+  },
+  {
+   "n": "Paulo Freire",
+   "t": "educador",
+   "al": [
+    "paulo freire"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1921",
+    "morte": "1997",
+    "descrição": "autor de Pedagogia do Oprimido, patrono da educação brasileira"
+   }
+  },
+  {
+   "n": "Machado de Assis",
+   "t": "escritor",
+   "al": [
+    "machado de assis"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1839",
+    "morte": "1908",
+    "descrição": "maior escritor brasileiro, fundador da Academia Brasileira de Letras"
+   }
+  },
+  {
+   "n": "João Guimarães Rosa",
+   "t": "escritor",
+   "al": [
+    "guimaraes rosa"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1908",
+    "morte": "1967",
+    "descrição": "autor de Grande Sertão: Veredas e inovador da linguagem literária"
+   }
+  },
+  {
+   "n": "Clarice Lispector",
+   "t": "escritora",
+   "al": [
+    "clarice lispector"
+   ],
+   "a": {
+    "nacionalidade": "Brasil (nascida na Ucrânia)",
+    "nascimento": "1920",
+    "morte": "1977",
+    "descrição": "autora de A Hora da Estrela e A Paixão Segundo G.H."
+   }
+  },
+  {
+   "n": "Jorge Amado",
+   "t": "escritor",
+   "al": [
+    "jorge amado"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1912",
+    "morte": "2001",
+    "descrição": "autor de Gabriela, Cravo e Canela e Capitães da Areia"
+   }
+  },
+  {
+   "n": "Graciliano Ramos",
+   "t": "escritor",
+   "al": [
+    "graciliano ramos"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1892",
+    "morte": "1953",
+    "descrição": "autor de Vidas Secas e São Bernardo"
+   }
+  },
+  {
+   "n": "Tarsila do Amaral",
+   "t": "pintora",
+   "al": [
+    "tarsila do amaral",
+    "tarsila"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1886",
+    "morte": "1973",
+    "descrição": "pintora modernista do Abaporu, ícone da Semana de 22"
+   }
+  },
+  {
+   "n": "Cândido Portinari",
+   "t": "pintor",
+   "al": [
+    "portinari",
+    "candido portinari"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1903",
+    "morte": "1962",
+    "descrição": "pintor de Retirantes e dos painéis Guerra e Paz da ONU"
+   }
+  },
+  {
+   "n": "Leonardo da Vinci",
+   "t": "artista",
+   "al": [
+    "leonardo da vinci",
+    "da vinci"
+   ],
+   "a": {
+    "nacionalidade": "Itália",
+    "nascimento": "1452",
+    "morte": "1519",
+    "descrição": "gênio do Renascimento, autor da Mona Lisa e da Última Ceia"
+   }
+  },
+  {
+   "n": "Michelangelo",
+   "t": "artista",
+   "al": [
+    "michelangelo"
+   ],
+   "a": {
+    "nacionalidade": "Itália",
+    "nascimento": "1475",
+    "morte": "1564",
+    "descrição": "escultor do Davi e pintor do teto da Capela Sistina"
+   }
+  },
+  {
+   "n": "Pablo Picasso",
+   "t": "artista",
+   "al": [
+    "picasso"
+   ],
+   "a": {
+    "nacionalidade": "Espanha",
+    "nascimento": "1881",
+    "morte": "1973",
+    "descrição": "criador do cubismo e autor de Guernica"
+   }
+  },
+  {
+   "n": "Vincent van Gogh",
+   "t": "artista",
+   "al": [
+    "van gogh"
+   ],
+   "a": {
+    "nacionalidade": "Países Baixos",
+    "nascimento": "1853",
+    "morte": "1890",
+    "descrição": "pós-impressionista autor de Noite Estrelada e dos Girassóis"
+   }
+  },
+  {
+   "n": "William Shakespeare",
+   "t": "escritor",
+   "al": [
+    "shakespeare"
+   ],
+   "a": {
+    "nacionalidade": "Inglaterra",
+    "nascimento": "1564",
+    "morte": "1616",
+    "descrição": "dramaturgo de Romeu e Julieta, Hamlet e Macbeth"
+   }
+  },
+  {
+   "n": "Ludwig van Beethoven",
+   "t": "músico",
+   "al": [
+    "beethoven"
+   ],
+   "a": {
+    "nacionalidade": "Alemanha",
+    "nascimento": "1770",
+    "morte": "1827",
+    "descrição": "compositor da Nona Sinfonia, compôs mesmo surdo"
+   }
+  },
+  {
+   "n": "Nelson Mandela",
+   "t": "político",
+   "al": [
+    "mandela",
+    "nelson mandela"
+   ],
+   "a": {
+    "nacionalidade": "África do Sul",
+    "nascimento": "1918",
+    "morte": "2013",
+    "descrição": "líder contra o apartheid e primeiro presidente negro da África do Sul, Nobel da Paz de 1993"
+   }
+  },
+  {
+   "n": "Mahatma Gandhi",
+   "t": "político",
+   "al": [
+    "gandhi"
+   ],
+   "a": {
+    "nacionalidade": "Índia",
+    "nascimento": "1869",
+    "morte": "1948",
+    "descrição": "líder da independência indiana pela não violência"
+   }
+  },
+  {
+   "n": "Martin Luther King",
+   "t": "ativista",
+   "al": [
+    "martin luther king",
+    "luther king",
+    "king"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1929",
+    "morte": "1968",
+    "descrição": "líder dos direitos civis, autor de \"I Have a Dream\", Nobel da Paz de 1964"
+   }
+  },
+  {
+   "n": "Malala Yousafzai",
+   "t": "ativista",
+   "al": [
+    "malala"
+   ],
+   "a": {
+    "nacionalidade": "Paquistão",
+    "nascimento": "1997",
+    "descrição": "mais jovem Nobel da Paz (2014), defensora da educação de meninas"
+   }
+  },
+  {
+   "n": "Winston Churchill",
+   "t": "político",
+   "al": [
+    "churchill"
+   ],
+   "a": {
+    "nacionalidade": "Reino Unido",
+    "nascimento": "1874",
+    "morte": "1965",
+    "descrição": "primeiro-ministro britânico na Segunda Guerra Mundial"
+   }
+  },
+  {
+   "n": "Napoleão Bonaparte",
+   "t": "político",
+   "al": [
+    "napoleao",
+    "napoleão bonaparte"
+   ],
+   "a": {
+    "nacionalidade": "França (nascido na Córsega)",
+    "nascimento": "1769",
+    "morte": "1821",
+    "descrição": "imperador francês e autor do Código Civil, derrotado em Waterloo em 1815"
+   }
+  },
+  {
+   "n": "Júlio César",
+   "t": "político",
+   "al": [
+    "julio cesar",
+    "júlio césar"
+   ],
+   "a": {
+    "nacionalidade": "Roma Antiga",
+    "nascimento": "100 a.C.",
+    "morte": "44 a.C.",
+    "descrição": "general e ditador romano, assassinado no Senado nos idos de março"
+   }
+  },
+  {
+   "n": "Cleópatra",
+   "t": "rainha",
+   "al": [
+    "cleopatra"
+   ],
+   "a": {
+    "nacionalidade": "Egito Ptolomaico",
+    "nascimento": "69 a.C.",
+    "morte": "30 a.C.",
+    "descrição": "última faraó do Egito, aliada de Júlio César e Marco Antônio"
+   }
+  },
+  {
+   "n": "Alexandre o Grande",
+   "t": "rei",
+   "al": [
+    "alexandre o grande"
+   ],
+   "a": {
+    "nacionalidade": "Macedônia",
+    "nascimento": "356 a.C.",
+    "morte": "323 a.C.",
+    "descrição": "criou um império que ia da Grécia à Índia"
+   }
+  },
+  {
+   "n": "Elizabeth II",
+   "t": "rainha",
+   "al": [
+    "elizabeth ii",
+    "rainha elizabeth"
+   ],
+   "a": {
+    "nacionalidade": "Reino Unido",
+    "nascimento": "1926",
+    "morte": "2022",
+    "descrição": "rainha por 70 anos, o reinado mais longo da história britânica"
+   }
+  },
+  {
+   "n": "Dom Pedro I",
+   "t": "imperador",
+   "al": [
+    "dom pedro i",
+    "pedro i"
+   ],
+   "a": {
+    "nacionalidade": "Portugal e Brasil",
+    "nascimento": "1798",
+    "morte": "1834",
+    "descrição": "proclamou a independência do Brasil em 1822 e foi o primeiro imperador"
+   }
+  },
+  {
+   "n": "Dom Pedro II",
+   "t": "imperador",
+   "al": [
+    "dom pedro ii",
+    "pedro ii"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1825",
+    "morte": "1891",
+    "descrição": "imperador mais famoso do Brasil, que governou de 1840 a 1889 e foi deposto pela Proclamação da República"
+   }
+  },
+  {
+   "n": "Princesa Isabel",
+   "t": "princesa",
+   "al": [
+    "princesa isabel",
+    "isabel"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1846",
+    "morte": "1921",
+    "descrição": "assinou a Lei Áurea em 1888, abolindo a escravidão"
+   }
+  },
+  {
+   "n": "Tiradentes",
+   "t": "ativista",
+   "al": [
+    "tiradentes",
+    "joaquim josé da silva xavier"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1746",
+    "morte": "1792",
+    "descrição": "líder da Inconfidência Mineira, enforcado em 21 de abril de 1792"
+   }
+  },
+  {
+   "n": "Zumbi dos Palmares",
+   "t": "ativista",
+   "al": [
+    "zumbi",
+    "zumbi dos palmares"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1655",
+    "morte": "1695",
+    "descrição": "líder do Quilombo dos Palmares, símbolo da resistência negra"
+   }
+  },
+  {
+   "n": "Chico Mendes",
+   "t": "ativista",
+   "al": [
+    "chico mendes"
+   ],
+   "a": {
+    "nacionalidade": "Brasil",
+    "nascimento": "1944",
+    "morte": "1988",
+    "descrição": "seringueiro e líder sindical assassinado no Acre, defensor da floresta"
+   }
+  },
+  {
+   "n": "Steve Jobs",
+   "t": "empresário",
+   "al": [
+    "steve jobs",
+    "jobs"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1955",
+    "morte": "2011",
+    "descrição": "cofundador da Apple, criador do iPhone e do Mac"
+   }
+  },
+  {
+   "n": "Bill Gates",
+   "t": "empresário",
+   "al": [
+    "bill gates"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1955",
+    "descrição": "cofundador da Microsoft e filantropo"
+   }
+  },
+  {
+   "n": "Elon Musk",
+   "t": "empresário",
+   "al": [
+    "elon musk",
+    "musk"
+   ],
+   "a": {
+    "nacionalidade": "África do Sul (naturalizado americano)",
+    "nascimento": "1971",
+    "descrição": "fundador da SpaceX e CEO da Tesla, dono do X"
+   }
+  },
+  {
+   "n": "Jeff Bezos",
+   "t": "empresário",
+   "al": [
+    "bezos",
+    "jeff bezos"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1964",
+    "descrição": "fundador da Amazon"
+   }
+  },
+  {
+   "n": "Mark Zuckerberg",
+   "t": "empresário",
+   "al": [
+    "zuckerberg",
+    "mark zuckerberg"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1984",
+    "descrição": "empresário que criou o Facebook em 2004, na Universidade Harvard"
+   }
+  },
+  {
+   "n": "Tim Berners-Lee",
+   "t": "cientista",
+   "al": [
+    "tim berners-lee",
+    "berners-lee"
+   ],
+   "a": {
+    "nacionalidade": "Inglaterra",
+    "nascimento": "1955",
+    "descrição": "inventor da World Wide Web em 1989"
+   }
+  },
+  {
+   "n": "Linus Torvalds",
+   "t": "programador",
+   "al": [
+    "linus torvalds",
+    "torvalds"
+   ],
+   "a": {
+    "nacionalidade": "Finlândia (naturalizado americano)",
+    "nascimento": "1969",
+    "descrição": "criador do kernel Linux e do Git"
+   }
+  },
+  {
+   "n": "Guido van Rossum",
+   "t": "programador",
+   "al": [
+    "guido van rossum"
+   ],
+   "a": {
+    "nacionalidade": "Países Baixos",
+    "nascimento": "1956",
+    "descrição": "criador da linguagem Python"
+   }
+  },
+  {
+   "n": "Dennis Ritchie",
+   "t": "programador",
+   "al": [
+    "dennis ritchie"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1941",
+    "morte": "2011",
+    "descrição": "criador da linguagem C e coautor do Unix"
+   }
+  },
+  {
+   "n": "Alexander Fleming",
+   "t": "cientista",
+   "al": [
+    "fleming",
+    "alexander fleming"
+   ],
+   "a": {
+    "nacionalidade": "Escócia",
+    "nascimento": "1881",
+    "morte": "1955",
+    "descrição": "descobriu a penicilina em 1928, Nobel de Medicina de 1945"
+   }
+  },
+  {
+   "n": "Edward Jenner",
+   "t": "médico",
+   "al": [
+    "jenner",
+    "edward jenner"
+   ],
+   "a": {
+    "nacionalidade": "Inglaterra",
+    "nascimento": "1749",
+    "morte": "1823",
+    "descrição": "criou a primeira vacina, contra a varíola, em 1796"
+   }
+  },
+  {
+   "n": "Jonas Salk",
+   "t": "médico",
+   "al": [
+    "jonas salk",
+    "salk"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1914",
+    "morte": "1995",
+    "descrição": "desenvolveu a vacina contra a poliomielite em 1955"
+   }
+  },
+  {
+   "n": "Irmãos Wright",
+   "t": "inventores",
+   "al": [
+    "irmaos wright",
+    "wright"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1867 e 1871",
+    "morte": "1912 e 1948",
+    "descrição": "Orville e Wilbur Wright realizaram o primeiro voo motorizado em 1903"
+   }
+  },
+  {
+   "n": "Gutenberg",
+   "t": "inventor",
+   "al": [
+    "gutenberg",
+    "johannes gutenberg"
+   ],
+   "a": {
+    "nacionalidade": "Alemanha",
+    "nascimento": "1400 (aprox.)",
+    "morte": "1468",
+    "descrição": "inventou a imprensa de tipos móveis por volta de 1450"
+   }
+  },
+  {
+   "n": "Karl Benz",
+   "t": "inventor",
+   "al": [
+    "karl benz",
+    "benz"
+   ],
+   "a": {
+    "nacionalidade": "Alemanha",
+    "nascimento": "1844",
+    "morte": "1929",
+    "descrição": "construiu o primeiro automóvel com motor a combustão em 1886"
+   }
+  },
+  {
+   "n": "Guglielmo Marconi",
+   "t": "inventor",
+   "al": [
+    "marconi"
+   ],
+   "a": {
+    "nacionalidade": "Itália",
+    "nascimento": "1874",
+    "morte": "1937",
+    "descrição": "pioneiro do rádio, Nobel de Física de 1909"
+   }
+  },
+  {
+   "n": "Alexander Graham Bell",
+   "t": "inventor",
+   "al": [
+    "graham bell",
+    "bell"
+   ],
+   "a": {
+    "nacionalidade": "Escócia (naturalizado americano)",
+    "nascimento": "1847",
+    "morte": "1922",
+    "descrição": "patenteou o telefone em 1876"
+   }
+  },
+  {
+   "n": "Thomas Edison",
+   "t": "inventor",
+   "al": [
+    "edison",
+    "thomas edison"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos",
+    "nascimento": "1847",
+    "morte": "1931",
+    "descrição": "desenvolveu a lâmpada incandescente comercial e o fonógrafo"
+   }
+  },
+  {
+   "n": "James Watson e Francis Crick",
+   "t": "cientistas",
+   "al": [
+    "watson e crick",
+    "watson",
+    "crick"
+   ],
+   "a": {
+    "nacionalidade": "Estados Unidos e Inglaterra",
+    "nascimento": "1928 e 1916",
+    "descrição": "propuseram a dupla hélice do DNA em 1953, com dados de Rosalind Franklin"
+   }
+  },
+  {
+   "n": "Dmitri Mendeleiev",
+   "t": "cientista",
+   "al": [
+    "mendeleiev",
+    "mendeleev"
+   ],
+   "a": {
+    "nacionalidade": "Rússia",
+    "nascimento": "1834",
+    "morte": "1907",
+    "descrição": "criou a tabela periódica dos elementos em 1869"
+   }
+  },
+  {
+   "n": "Sigmund Freud",
+   "t": "psicanalista",
+   "al": [
+    "freud"
+   ],
+   "a": {
+    "nacionalidade": "Áustria",
+    "nascimento": "1856",
+    "morte": "1939",
+    "descrição": "pai da psicanálise e do inconsciente"
+   }
+  },
+  {
+   "n": "Karl Marx",
+   "t": "filósofo",
+   "al": [
+    "marx",
+    "karl marx"
+   ],
+   "a": {
+    "nacionalidade": "Alemanha",
+    "nascimento": "1818",
+    "morte": "1883",
+    "descrição": "autor de O Capital e do Manifesto Comunista, com Engels"
+   }
+  },
+  {
+   "n": "Friedrich Nietzsche",
+   "t": "filósofo",
+   "al": [
+    "nietzsche"
+   ],
+   "a": {
+    "nacionalidade": "Alemanha",
+    "nascimento": "1844",
+    "morte": "1900",
+    "descrição": "autor de Assim Falou Zaratustra e da ideia do super-homem"
+   }
+  },
+  {
+   "n": "Immanuel Kant",
+   "t": "filósofo",
+   "al": [
+    "kant"
+   ],
+   "a": {
+    "nacionalidade": "Prússia",
+    "nascimento": "1724",
+    "morte": "1804",
+    "descrição": "autor das Críticas da Razão Pura e Prática"
+   }
+  },
+  {
+   "n": "Platão",
+   "t": "filósofo",
+   "al": [
+    "platao"
+   ],
+   "a": {
+    "nacionalidade": "Grécia Antiga",
+    "nascimento": "427 a.C.",
+    "morte": "347 a.C.",
+    "descrição": "discípulo de Sócrates e mestre de Aristóteles, fundador da Academia"
+   }
+  },
+  {
+   "n": "Aristóteles",
+   "t": "filósofo",
+   "al": [
+    "aristoteles"
+   ],
+   "a": {
+    "nacionalidade": "Grécia Antiga",
+    "nascimento": "384 a.C.",
+    "morte": "322 a.C.",
+    "descrição": "filósofo da lógica e da ética, tutor de Alexandre o Grande"
+   }
+  },
+  {
+   "n": "Sócrates",
+   "t": "filósofo",
+   "al": [
+    "socrates"
+   ],
+   "a": {
+    "nacionalidade": "Grécia Antiga",
+    "nascimento": "470 a.C.",
+    "morte": "399 a.C.",
+    "descrição": "filósofo do diálogo e da maiêutica, condenado a beber cicuta"
+   }
+  },
+  {
+   "n": "Pitágoras",
+   "t": "matemático",
+   "al": [
+    "pitagoras"
+   ],
+   "a": {
+    "nacionalidade": "Grécia Antiga",
+    "nascimento": "570 a.C.",
+    "morte": "495 a.C.",
+    "descrição": "autor do teorema das relações métricas no triângulo retângulo"
+   }
+  },
+  {
+   "n": "Arquimedes",
+   "t": "matemático",
+   "al": [
+    "arquimedes"
+   ],
+   "a": {
+    "nacionalidade": "Siracusa",
+    "nascimento": "287 a.C.",
+    "morte": "212 a.C.",
+    "descrição": "formulou o princípio do empuxo e a alavanca"
+   }
+  }
+ ]
+}

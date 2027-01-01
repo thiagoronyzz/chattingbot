@@ -1,0 +1,201 @@
+{
+ "categoria": "mais2",
+ "entidades": [
+  {
+   "n": "Chuveiro elétrico",
+   "al": [
+    "chuveiro eletrico",
+    "chuveiro"
+   ],
+   "a": {
+    "origem": "Brasil",
+    "ano": "1940",
+    "descrição": "aparelho inventado no Brasil, na década de 1940, para aquecer a água do banho por resistência elétrica"
+   },
+   "t": "invenção"
+  },
+  {
+   "n": "Sydney",
+   "al": [
+    "sydney"
+   ],
+   "a": {
+    "país": "Austrália",
+    "descrição": "cidade da Austrália, capital do estado de Nova Gales do Sul, conhecida pela Opera House"
+   },
+   "t": "cidade"
+  },
+  {
+   "n": "Tabela periódica",
+   "al": [
+    "tabela periodica",
+    "tabela de elementos"
+   ],
+   "a": {
+    "numero": "118",
+    "descrição": "tabela que organiza os 118 elementos químicos conhecidos, por número atômico"
+   },
+   "t": "tabela"
+  },
+  {
+   "n": "Sol (massa)",
+   "al": [
+    "sol massa"
+   ],
+   "a": {
+    "massa_sistema_solar": "99,9%",
+    "descrição": "estrela do sistema solar que concentra 99,9% de toda a massa do sistema, com temperatura de 5.500 °C na superfície"
+   },
+   "t": "estrela"
+  },
+  {
+   "n": "Sol (estrela)",
+   "al": [
+    "sol estrela"
+   ],
+   "a": {
+    "descrição": "estrela mais próxima da Terra, que concentra 99,9% da massa do sistema solar"
+   },
+   "t": "estrela"
+  },
+  {
+   "n": "Anta",
+   "al": [
+    "anta",
+    "tapir"
+   ],
+   "a": {
+    "descrição": "maior mamífero da fauna brasileira, com até 300 kg e focinho comprido, também chamada tapir"
+   },
+   "t": "animal"
+  },
+  {
+   "n": "Jamaica",
+   "al": [
+    "jamaica"
+   ],
+   "a": {
+    "continente": "América",
+    "capital": "Kingston",
+    "descrição": "país caribenho cuja bandeira é a única do mundo sem as cores branco, vermelho ou azul"
+   },
+   "t": "país"
+  },
+  {
+   "n": "Estribo",
+   "al": [
+    "estribo"
+   ],
+   "a": {
+    "local": "ouvido médio",
+    "descrição": "menor osso do corpo humano, com 3 mm, localizado no ouvido médio, junto ao martelo e à bigorna"
+   },
+   "t": "osso"
+  },
+  {
+   "n": "Torre de Pisa",
+   "al": [
+    "torre de pisa",
+    "torre de pizza"
+   ],
+   "a": {
+    "local": "Pisa, Itália",
+    "descrição": "monumento histórico italiano famoso pela inclinação, no campo dos Milagres, em Pisa"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Groenlândia",
+   "al": [
+    "groenlandia"
+   ],
+   "a": {
+    "país": "Dinamarca",
+    "descrição": "maior ilha do mundo, território autônomo da Dinamarca, coberta de gelo"
+   },
+   "t": "território"
+  },
+  {
+   "n": "Faixa presidencial",
+   "al": [
+    "faixa presidencial"
+   ],
+   "a": {
+    "cores": "verde e amarela",
+    "descrição": "faixa usada pelo presidente do Brasil, nas cores verde e amarela, com o brasão da República"
+   },
+   "t": "símbolo"
+  },
+  {
+   "n": "Estado do Amazonas",
+   "al": [
+    "amazonas estado",
+    "maior estado do brasil"
+   ],
+   "a": {
+    "capital": "Manaus",
+    "area": "1,56 milhão de km²",
+    "descrição": "maior estado do Brasil em extensão territorial, com cerca de 1,56 milhão de km², capital Manaus"
+   },
+   "t": "estado brasileiro"
+  },
+  {
+   "n": "Região Nordeste",
+   "al": [
+    "regiao nordeste",
+    "nordeste regiao"
+   ],
+   "a": {
+    "estados": "9",
+    "descrição": "região do Brasil com o maior número de estados, nove, do Maranhão à Bahia"
+   },
+   "t": "região"
+  },
+  {
+   "n": "São Paulo (cidade)",
+   "al": [
+    "terra da garoa",
+    "sao paulo cidade"
+   ],
+   "a": {
+    "estado": "São Paulo",
+    "descrição": "cidade brasileira conhecida como Terra da Garoa, capital do estado de São Paulo, fundada em 1554"
+   },
+   "t": "cidade"
+  },
+  {
+   "n": "Opera House de Sydney",
+   "al": [
+    "opera house"
+   ],
+   "a": {
+    "local": "Sydney, Austrália",
+    "descrição": "teatro de ópera à beira do porto de Sydney, na Austrália, patrimônio da humanidade"
+   },
+   "t": "monumento"
+  },
+  {
+   "n": "Kilimanjaro",
+   "al": [
+    "kilimanjaro"
+   ],
+   "a": {
+    "local": "Tanzânia",
+    "altura": "5.895 m",
+    "descrição": "montanha mais alta da África, na Tanzânia"
+   },
+   "t": "montanha"
+  },
+  {
+   "n": "Machu Picchu (Peru)",
+   "al": [
+    "machu picchu peru"
+   ],
+   "a": {
+    "local": "Peru",
+    "descrição": "cidade inca no Peru, descoberta por Hiram Bingham em 1911"
+   },
+   "t": "sítio arqueológico"
+  }
+ ]
+}

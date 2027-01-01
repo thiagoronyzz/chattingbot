@@ -18,6 +18,7 @@ import eval.reference as ref
 from eval.grader import extract_answer, grade
 from eval.questions import generate_questions
 from nexus.kb import KnowledgeBase
+from nexus.tokenizer import strip_accents
 from nexus.reasoning import fmt, parse_number, solve
 
 
@@ -212,13 +213,18 @@ class TestAgent(unittest.TestCase):
     def test_routes(self):
         cases = [
             ("Quanto é 15% de 2480?", "raciocínio simbólico"),
-            ("Qual é a capital da Islândia?", "recuperação de memória"),
+            ("Qual é a capital da Islândia?", "base de fatos"),
             ("Bom dia!", "diálogo"),
         ]
         for q, route in cases:
             ans = self.agent.ask(q)
             self.assertEqual(ans.route, route, q)
             self.assertGreater(ans.confidence, 0.5, q)
+
+    def test_capital_answer_is_correct(self):
+        ans = self.agent.ask("Qual é a capital da Islândia?")
+        self.assertIn("reykjavik", ans.text.lower().replace("í", "i").replace("é", "e"))
+        self.assertEqual(ans.diagnostics["reasoning"]["intent"], "fato")
 
     def test_refuses_unknown(self):
         ans = self.agent.ask("Qual é a minha receita favorita de bolo de cenoura?")
@@ -285,6 +291,68 @@ class TestQuestionGenerator(unittest.TestCase):
                 if sol is None:
                     misses.append(q["question"])
         self.assertEqual(misses, [], f"perguntas sem solver: {misses[:5]}")
+
+
+class TestFactStore(unittest.TestCase):
+    """A base de fatos precisa resolver entidade+relação, inversa, superlativo,
+    "primeiros" e busca textual — sempre por cálculo interno, nunca por tabela
+    de perguntas prontas."""
+
+    @classmethod
+    def setUpClass(cls):
+        from nexus.facts import FactStore
+        cls.facts = FactStore()
+
+    def answer(self, pergunta):
+        hit = self.facts.lookup(pergunta)
+        self.assertIsNotNone(hit, pergunta)
+        return f"{hit.entity.name} {hit.value}".lower(), hit
+
+    def test_entity_relation(self):
+        valor, _ = self.answer("Qual é a capital da França?")
+        self.assertIn("paris", valor)
+
+    def test_reverse_lookup(self):
+        valor, hit = self.answer("Qual rio atravessa a cidade de Paris?")
+        self.assertIn("sena", valor)
+        self.assertTrue(hit.reverse)
+
+    def test_alias_com_palavras_intercaladas(self):
+        valor, _ = self.answer("Em que país foi realizada a Copa do Mundo de futebol de 1950?")
+        self.assertIn("brasil", valor)
+
+    def test_busca_textual_por_tipo(self):
+        valor, _ = self.answer(
+            "Qual prato típico da Bahia é feito com azeite de dendê e feijão-fradinho?")
+        self.assertIn("acaraje", strip_accents(valor))
+
+    def test_superlativo(self):
+        hit = self.facts.lookup("Qual é o maior mamífero do mundo?")
+        self.assertIsNotNone(hit)
+        self.assertIn("baleia", f"{hit.entity.name} {hit.value}".lower())
+
+    def test_primeira_mulher_nobel(self):
+        hit = self.facts.lookup("Quem foi a primeira mulher a receber um Prêmio Nobel?")
+        self.assertIsNotNone(hit)
+        self.assertIn("curie", f"{hit.entity.name} {hit.value}".lower())
+
+    def test_base_tem_milhares_de_fatos(self):
+        self.assertGreater(self.facts.size(), 1200)
+        self.assertGreater(self.facts.n_facts(), 4000)
+
+
+class TestQuizSets(unittest.TestCase):
+    """As três rodadas de 30 perguntas colhidas na internet devem fechar 30/30."""
+
+    def test_rodadas_completas(self):
+        from eval.quiz import run
+        for nome in ("rodada01.json", "rodada02.json", "rodada03.json"):
+            caminho = ROOT / "eval" / "quiz_sets" / nome
+            dados = json.loads(caminho.read_text(encoding="utf-8"))
+            self.assertEqual(len(dados["perguntas"]), 30, nome)
+            resultado = run(caminho, verbose=False)
+            self.assertEqual(resultado["acertos"], 30,
+                             f"{nome}: {[r for r in resultado['resultados'] if not r['ok']]}")
 
 
 if __name__ == "__main__":

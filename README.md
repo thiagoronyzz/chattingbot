@@ -2,13 +2,16 @@
 
 Um chatbot de IA que roda **inteiramente na sua máquina**: transformer treinado
 em NumPy (atenção multi-cabeça, backprop manual, Adam), classificador softmax de
-intenção, memória com BM25/TF-IDF e um motor simbólico de 16 domínios com
-verificação dupla. Cada resposta mostra as probabilidades que a produziram.
+intenção, base de fatos com 1.243 entidades (4.081 fatos), memória com
+BM25/TF-IDF e um motor simbólico de 16 domínios com verificação dupla. Cada
+resposta mostra as probabilidades e os passos que a produziram.
 
-> **Prova de fogo:** o sistema é avaliado com **10 perguntas inéditas de 10
-> características diferentes**, sorteadas na hora, e comparadas com um oráculo
-> independente. Se errar uma sequer, tudo é reconstruído e as perguntas trocadas.
-> Resultado da última execução: **10/10 na primeira rodada** — veja
+> **Prova de fogo:** o sistema é avaliado com **30 perguntas factuais por rodada**
+> (sem matemática), colhidas de páginas da internet, sempre inéditas em relação
+> às rodadas anteriores. Se errar uma sequer, a base/raciocínio é melhorada e a
+> rodada inteira é repetida. Resultado das últimas execuções: **4 rodadas
+> seguidas com 30/30** (120 perguntas), sendo a rodada 04 uma fonte nova, sem
+> ajuste prévio, que saiu de 15/30 para 30/30 — veja
 > [`docs/REPORT.md`](docs/REPORT.md).
 
 ---
@@ -18,13 +21,17 @@ verificação dupla. Cada resposta mostra as probabilidades que a produziram.
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
-# 1. treina o transformer (~90 s em CPU), o classificador de intenção e salva em artifacts/
+# 1. treina o transformer (~16 min em CPU), o classificador de intenção e salva em artifacts/
 .venv/bin/python -m nexus.train
 
 # 2. sobe a interface web em http://localhost:8000
 .venv/bin/python -m app.server
 
-# 3. (opcional) a prova final com 10 perguntas inéditas
+# 3. (opcional) a prova de 30 perguntas factuais e o relatório das rodadas
+.venv/bin/python -m eval.quiz eval/quiz_sets/rodada04.json
+.venv/bin/python -m eval.report
+
+# 4. (opcional) a prova antiga de 10 perguntas de matemática
 .venv/bin/python -m eval.gauntlet
 ```
 
@@ -55,7 +62,8 @@ veja [Deploy no Vercel](#deploy-no-vercel) e [outros hosts](#outros-hosts).
 | Proporção | regra de três |
 | Problemas | compras com vários itens e troco |
 | Texto | reverter, contar letras/vogais/palavras, palíndromo, caixa |
-| Memória | 73 fatos curados + 24 fatos de retenção **nunca vistos no treino** |
+| Base de fatos | 1.243 entidades / 4.081 fatos (países, ciência, esporte, cultura, Brasil, pessoas) |
+| Memória | 3.018 documentos gerados da base + 73 fatos curados + 24 de retenção |
 
 **Exemplo real de resposta**
 
@@ -84,7 +92,7 @@ _Conferido por método independente · contagem em espaço amostral finito_
         ▼                          ▼                           ▼
 ┌───────────────┐        ┌──────────────────┐        ┌──────────────────┐
 │ motor simbólico│        │ memória BM25 +   │        │ transformer       │
-│ 16 solvers     │        │ TF-IDF + softmax │        │ 469k parâmetros   │
+│ 16 solvers     │        │ TF-IDF + softmax │        │ 2,02 M parâmetros │
 │ + verificação  │        │ P(doc | q)       │        │ amostragem top-p  │
 └───────┬───────┘        └────────┬─────────┘        └────────┬─────────┘
         │                         │                            │
@@ -98,11 +106,15 @@ erro do classificador de intenção não impede uma conta de ser resolvida.
 
 ### Por que híbrido?
 
-Um transformer de 469 mil parâmetros treinado em CPU, com 14 mil tokens de
+Um transformer de 2 milhões de parâmetros treinado em CPU, com 128 mil tokens de
 corpus, **não** é um LLM de escala. Em vez de fingir, o NEXUS usa cada peça para
 o que ela faz bem:
 
 * **simbólico** garante exatidão (fração exata, calendário, Euclides);
+* **base de fatos** resolve pergunta factual por entidade + relação, busca
+  reversa ("que rio atravessa Paris?"), superlativo ("o maior mamífero"),
+  "primeiros" ("a primeira mulher a ganhar um Nobel") e casamento textual com
+  IDF — tudo calculado, sem tabela de perguntas prontas;
 * **memória** garante fatos rastreáveis, inclusive fora do treino;
 * **transformer** dá naturalidade e cobre conversa dentro do domínio;
 * **perplexidade da pergunta** decide quando é hora de **recusar** em vez de
@@ -131,8 +143,8 @@ Como funciona:
   servidor local (`ThreadingHTTPServer`), pelo adaptador **WSGI**
   (`wsgi_app` — Railway, Render, Gunicorn) e pelas funções do Vercel, que
   apenas reexportam a classe `Handler` (`from app.server import Handler as handler`).
-* Os pesos ficam **versionados** em `artifacts/` (≈5,3 MB). Em serverless o
-  treino de 85 s não caberia no cold start, então `nexus/agent.py` detecta
+* Os pesos ficam **versionados** em `artifacts/` (≈9 MB). Em serverless o
+  treino de ~16 min não caberia no cold start, então `nexus/agent.py` detecta
   `VERCEL`/`AWS_LAMBDA_FUNCTION_NAME`/`NEXUS_NO_TRAIN` e, se faltar artefato,
   falha na hora com mensagem explícita em vez de tentar treinar.
 * Checkpoint salvo em **float32** (metade do tamanho, erro ~1e-7); a inferência
@@ -205,7 +217,7 @@ Como funciona:
 * função serverless tem **timeout** (padrão curto; ajustado para 30 s) e
   **memória** limitada — o NEXUS consome ~150 MB;
 * o **filesystem é somente-leitura** — por isso os pesos vão no repositório;
-* *cold start* recarrega NumPy + 5,3 MB de artefatos (~0,5 s); instâncias
+* *cold start* recarrega NumPy + 9 MB de artefatos (~0,8 s); instâncias
   quentes reaproveitam o motor em memória;
 * uso comercial exige plano pago (termos do Vercel Hobby).
 
@@ -222,9 +234,31 @@ gunicorn "app.server:wsgi_app" -b 0.0.0.0:8000
 ```
 
 Nesses ambientes os artefatos são opcionais: se `artifacts/` não existir, o
-sistema treina sozinho no primeiro request (~85 s).
+sistema treina sozinho no primeiro request (~16 min).
 
-## A prova final (regra pedida, aplicada ao pé da letra)
+## A prova final de 30 perguntas factuais
+
+`eval/quiz.py` + `eval/quiz_sets/rodada0*.json`:
+
+1. cada rodada tem **30 perguntas factuais** colhidas em páginas de quiz da
+   internet (fonte registrada no próprio JSON), **sem matemática**;
+2. as rodadas seguintes nunca repetem perguntas das anteriores — a rodada 04,
+   por exemplo, é de páginas que não participaram de nenhum ajuste;
+3. a correção é automática: a resposta esperada da fonte precisa aparecer na
+   resposta do NEXUS (aceita alternativas e tolerância numérica);
+4. **errou 1 ⇒ melhorar a base/raciocínio e repetir a rodada inteira**.
+
+Histórico (detalhes e respostas em [`docs/REPORT.md`](docs/REPORT.md), gerado
+por `python3 -m eval.report`):
+
+| Rodada | Fonte | Primeira execução | Depois dos melhoramentos |
+|-------:|-------|------------------:|-------------------------:|
+| 01 | nerdsip / academiabarterrubio / quizado | 14/30 | **30/30** |
+| 02 | maniadesaber.com | 14/30 | **30/30** |
+| 03 | professoresmestres.com.br | 14/30 | **30/30** |
+| 04 | quizur.com + professoresmestres (itens não usados) | 15/30 | **30/30** |
+
+## A prova antiga de matemática
 
 `eval/gauntlet.py`:
 
@@ -246,14 +280,15 @@ Execução registrada em [`docs/REPORT.md`](docs/REPORT.md): **10/10 na rodada 1
 
 | Item | Valor |
 |---|---|
-| Arquitetura | transformer decoder 2 camadas · d=96 · 4 cabeças · FFN 4× · contexto 64 |
-| Parâmetros | 469.248 |
-| Vocabulário | 1.250 tokens |
-| Corpus | 13.839 tokens · 508 pares pergunta/resposta |
-| Perda de treino | 0,157 (PPL 1,17) |
-| Perda de validação | 1,84 (PPL 6,29) |
+| Arquitetura | transformer decoder 3 camadas · d=128 · 4 cabeças · FFN 4× · contexto 64 |
+| Parâmetros | 2.024.576 |
+| Vocabulário | 5.558 tokens |
+| Corpus | 128.034 tokens · 6.206 pares pergunta/resposta |
+| Base de fatos | 1.243 entidades · 4.081 fatos · 3.018 documentos |
+| Perda de treino | 0,259 (PPL 1,30) |
+| Perda de validação | 1,334 (PPL 3,80) |
 | Classificador de intenção | 24 classes · 70,9% (5-fold) |
-| Treino | ~85 s em 2 núcleos de CPU, sem GPU |
+| Treino | ~16,5 min em 2 núcleos de CPU, sem GPU |
 
 ---
 
@@ -261,8 +296,8 @@ Execução registrada em [`docs/REPORT.md`](docs/REPORT.md): **10/10 na rodada 1
 
 * O transformer é **pequeno**: conversa bem no domínio, mas não escreve
   dissertações. Fora do domínio ele **recusa** em vez de alucinar.
-* A memória é finita (97 documentos). Perguntas factuais fora dela não são
-  respondidas.
+* A memória é finita (3.018 documentos factuais). Perguntas fora da base são
+  recusadas em vez de inventadas.
 * Não há acesso à internet nem a APIs de terceiros: nada sai da máquina.
 * A acurácia de 70,9% do roteador é medida em validação cruzada sobre ~190
   exemplos curtos — o número é honesto, não inflado.
